@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Whole window",
+    "board": "ATTCTTATCAAACTTACTCATCATATACTACTCATTCAAACTATTCTTA",
+    "minimum": 0,
+    "count": 1
+  },
+  {
+    "name": "Two chips",
+    "board": "ATCCTTATCAAACTTACTCATCATATACTACTCATTCAATCTATTCTTA",
+    "minimum": 2,
+    "count": 1
+  },
+  {
+    "name": "Split panes",
+    "board": "ATTCTTATCAAACTTACCCATCACAAACTACACATTCAAACTATTCTTA",
+    "minimum": 2,
+    "count": 2
+  },
+  {
+    "name": "Half and half",
+    "board": "AAAAAAAAAAAAAAAAAAAAAAAAATTTTTTTTTTTTTTTTTTTTTTTT",
+    "minimum": 24,
+    "count": 512
+  }
+]

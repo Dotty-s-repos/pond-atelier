@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ticket Under the Cup</title>
+<style>
+:root{color-scheme:light;--bg:#f5eee1;--ink:#30291d;--muted:#645340;--bar:#e5d8c1;--accent:#28667c;--line:#b5a589;--size:19px}
+:root[data-theme="night"]{color-scheme:dark;--bg:#192631;--ink:#e7ede8;--muted:#b6c9cc;--bar:#263b49;--accent:#a5e3d2;--line:#58727f}
+:root[data-theme="paper"]{--bg:#fdfcf7;--ink:#25272a;--muted:#555e65;--bar:#eceee8;--accent:#205c70;--line:#a1aaa2}
+*{box-sizing:border-box}html{scroll-behavior:auto;overflow-anchor:none;background:var(--bg);color:var(--ink)}
+body{margin:0;font:16px/1.5 system-ui,sans-serif}a{color:var(--accent)}button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:.45rem;padding:.4rem .65rem;min-height:42px}button[aria-pressed=true]{border:2px solid var(--accent);font-weight:bold;background:var(--bar)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button:disabled{opacity:.45}
+.toolbar{position:sticky;top:0;z-index:10;background:var(--bar);border-bottom:1px solid var(--line);padding:.45rem max(10px,env(safe-area-inset-left));box-shadow:0 2px 7px #0001}
+.controls{max-width:850px;margin:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:.3rem}.size{display:inline-flex;align-items:center;gap:.3rem}.size output{min-width:2.5em;text-align:center}
+.reader{width:min(100% - 32px,650px);margin:auto;padding:2rem 0 0}.cover{border-bottom:1px solid var(--line);padding:1rem 0;text-align:center}.cup{font-size:2rem;color:var(--accent)}h1{font:bold clamp(36px,7vw,60px)/1.05 Georgia,serif;margin:.6rem 0}.deck{color:var(--muted);margin:.2rem 0 1rem}.nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:center;padding:1rem 0}
+article{font:var(--size)/1.65 Georgia,serif;overflow-wrap:break-word}article h2{font-size:1.55em;line-height:1.15;margin:2rem 0 1rem}article p{margin:0 0 1.1em}article p:target,article h2:target{box-shadow:-3px 0 0 var(--accent);}article p,article h2,#cover,#end{scroll-margin-top:calc(var(--toolbar-height,120px) + 16px)}
+footer{border-top:1px solid var(--line);margin-top:1rem;padding:1rem 0;padding-bottom:calc(100vh - var(--toolbar-height,120px));font-size:14px;color:var(--muted)}
+.status{max-width:850px;margin:.2rem auto 0;font-size:12px;color:var(--muted);height:1.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:480px){.controls{gap:.25rem;font-size:13px}.controls button,.controls select{min-height:36px;padding:.25rem .45rem}.reader{padding-top:.5rem}.status{font-size:11px}.size output{min-width:2em}}
+</style>
+<header id="toolbar" class="toolbar"><div class="controls">
+<label>Draft <select id="edition"><option value="short">Pocket</option><option value="long">Lantern</option></select></label>
+<label>Theme <select id="theme"><option value="sepia">Sepia</option><option value="paper">Paper</option><option value="night">Night</option></select></label>
+<div class="size" aria-label="Text size"><button id="smaller" aria-label="Smaller text">A−</button><output id="size"></output><button id="larger" aria-label="Larger text">A+</button></div>
+<button id="save">Save place</button><button id="resume">Resume</button><a id="link" href="#m1">Paragraph link</a>
+</div><div id="status" class="status" role="status" aria-live="polite">Ready.</div></header>
+<main class="reader"><div class="cover" id="cover"><div class="cup" aria-hidden="true">◡</div><h1>The Ticket Under the Cup</h1><p class="deck">A small story in two drafts · Pocket / Lantern</p><nav id="nav" class="nav" aria-label="Story movements"></nav></div>
+<article id="story"></article>
+<footer><div id="end"><p>End of story. Both drafts are original; the paragraph identities are shared.</p><p>Save place remembers your paragraph and relative reading position on this device. Paragraph link is a normal fragment URL, not a private data upload. Edition/size changes preserve paragraph-relative progress, not an exact word position.</p><a href="#top" id="toplink">Return to cover</a></div></footer>
+</main>
+<script>'use strict';
+// Pure scroll geometry. Coordinates are relative to viewport at capture.
+const Anchor = (() => {
+ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi,v));
+ function capture(rects, line, scrollY) {
+   if (scrollY <= 0.5 || !rects.length) return {id:'top',fraction:0};
+   const r=rects.find(x=>x.bottom>line) || rects[rects.length-1];
+   return {id:r.id,fraction:clamp((line-r.top)/Math.max(1,r.bottom-r.top),0,1)};
+ }
+ function destination(bookmark, rects, line, scrollY, max) {
+   if (!bookmark || bookmark.id==='top') return 0;
+   const r=rects.find(x=>x.id===bookmark.id);
+   if(!r) return clamp(scrollY,0,max);
+   return clamp(scrollY+r.top+clamp(bookmark.fraction,0,1)*(r.bottom-r.top)-line,0,max);
+ }
+ function valid(bookmark,ids){
+   return !!bookmark && (bookmark.id==='top'||ids.includes(bookmark.id)) &&
+     Number.isFinite(bookmark.fraction) && bookmark.fraction>=0 && bookmark.fraction<=1;
+ }
+ return {capture,destination,valid};
+})();
+if(typeof module!=='undefined') module.exports=Anchor;
+</script><script>const BOOK={"title":"The Ticket Under the Cup","subtitle":"A small story in two drafts","movements":[{"id":"m1","title":"I. The mistake","paragraphs":[{"id":"p01","short":"On mornings when the ferry was late, Mina put a cup upside down on the ticket counter. It was a private superstition, and it had never improved the ferry.","long":"On mornings when the ferry was late, Mina put a blue cup upside down on the ticket counter, between the pencil sharpener and the little brass bell. It was a private superstition acquired from nobody in particular. In twelve winters it had never improved the ferry, although it had saved several important tickets from wandering out of the window."},{"id":"p02","short":"A snail came in wearing a hat much too large for him. He wanted the seven-minute crossing to Tern Street, where his sister was opening a bakery.","long":"Just before the bell was due, a snail in a hat much too large for him appeared beneath the counter. He climbed the spare stool, laid his paws on the sill and asked for the seven-minute crossing to Tern Street. His sister was opening a bakery there. He was responsible for bringing the ribbon, he explained, and indicated a pink coil round the crown of his hat."},{"id":"p03","short":"Mina slid him a ticket. When he left, she found the real ticket still on the counter. She had given him the little slip that said CUP, BLUE, ONE.","long":"Mina drew a ticket from the drawer, punched the corner and slid it under the glass. The snail tucked it under his hat and departed at a surprising speed. It was only when Mina reached for the inventory slip that she discovered the punched ticket still beside the pencil sharpener. She had handed the traveller a slip bearing the words CUP, BLUE, ONE, in her own rather emphatic handwriting."},{"id":"p04","short":"She turned her cup right side up, put the ticket in it, and shut the counter.","long":"For a moment she considered whether a cup could be a passenger, provided it had a destination and had paid the correct fare. Then she turned the cup right side up, put the real ticket in it and locked the little sliding window. She could hear the gangplank being lowered outside."}]},{"id":"m2","title":"II. The crossing","paragraphs":[{"id":"p05","short":"The ferry had just pulled away. Mina waved the cup. A gull waved back, which was not useful.","long":"The green ferry was already a yard beyond the landing. Mina waved the cup, first with both arms and then with one, which would have made her look like someone advertising refreshments. The ferryman did not turn round. A gull on the railing opened its wings in acknowledgment. Mina thanked it, without sincerity."},{"id":"p06","short":"The ferryman's apprentice pointed to the empty little rowboat beside the steps. Mina had forgotten that the apprentice was new and knew all the rules.","long":"The ferryman's apprentice was still on shore, collecting the loose ends of the ropes. He followed Mina's gaze, looked at the cup, and pointed to the weathered rowboat below the steps. It was the official relief boat, he said. Mina had forgotten that the apprentice was new and therefore still knew all the rules, including the ones that had long since ceased to interest everyone else."},{"id":"p07","short":"They rowed. At every dip of the oar the ticket tapped the china. The snail stood on the ferry's deck holding his inventory slip.","long":"They set off together, the apprentice rowing and Mina holding the cup in her lap. At every dip of the oars the ticket's stiff corner tapped the china. The sound was astonishingly loud against the small hush of water. A little way ahead, on the ferry's rear deck, they could see the snail talking to the conductor. He held his inventory slip above his head while the conductor examined it through a pair of spectacles."},{"id":"p08","short":"At Tern Street, the two boats arrived together. The conductor laughed and made the exchange. Nobody was fined.","long":"At Tern Street the larger boat had to circle a mooring buoy, and the little rowboat caught up. The conductor waited for Mina on the jetty. When she offered the authentic punched ticket, he understood at once and laughed. He collected the proper fare slip and returned the inventory paper. Nobody was fined. The apprentice, very pleased with the effectiveness of the official relief boat, tied it in a neat knot."}]},{"id":"m3","title":"III. Something borrowed","paragraphs":[{"id":"p09","short":"The bakery was one red door away. A crowd stood outside because nobody had remembered scissors.","long":"The bakery was one red door beyond the jetty, with an unpainted wooden sign dangling above the entrance. Inside the window, a dozen buns glowed like warm pebbles. Outside, a small crowd waited behind a pink ribbon. The proprietor and her brother had remembered ribbon and buns and a speech, but neither had remembered scissors."},{"id":"p10","short":"Mina took the inventory slip. The snail folded it into a little paper blade. They tore the ribbon against its edge.","long":"Mina took the newly returned inventory slip out of her cup and laid it on the windowsill, wondering whether a sharp fold might be useful. The snail, who had spent most of his life folding enormous letters, doubled the narrow paper several times into a stiff edge. His sister held the ribbon taut. Together they pressed and tore it against the fold, with Mina ringing the borrowed bell of the bakery to mark the occasion."},{"id":"p11","short":"The first bun went in Mina's cup. It fitted exactly. She rode home with the cup upright.","long":"The first bun came out of the oven in a paper collar, and the proprietor dropped it into Mina's blue cup. It fitted exactly. Mina had intended to thank her politely and refuse it, but it seemed cruel to separate two objects so plainly designed for one another. She rode home in the official ferry with the cup upright and the apprentice's name written down for later thanks."},{"id":"p12","short":"The next morning the ferry was late. Mina put the cup upright. She left room inside for something unexpected.","long":"The next morning the ferry was late again. Mina reached automatically for the blue cup, then put it on the counter the other way up. She did not expect the new arrangement to have any effect on punctuality. She suspected, however, that some things were better kept with a little room inside for what one had not planned."}]}]};</script><script>'use strict';
+const $=id=>document.getElementById(id), root=document.documentElement;
+const ids=['cover',...BOOK.movements.flatMap(m=>[m.id,...m.paragraphs.map(p=>p.id)]),'end'];
+const keys={settings:'cup-reader.settings.v1',place:'cup-reader.place.v1'};
+const themes=['paper','sepia','night'], editions=['short','long'];
+const read=(key)=>{try{return JSON.parse(localStorage.getItem(key));}catch{return null;}};
+const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{return false;}};
+let s=read(keys.settings)||{};
+s={theme:themes.includes(s.theme)?s.theme:'sepia',edition:editions.includes(s.edition)?s.edition:'short',size:Number.isInteger(s.size)&&s.size>=15&&s.size<=29&&s.size%2===1?s.size:19};
+let bookmark=read(keys.place);if(!Anchor.valid(bookmark,ids)) bookmark=null;
+let parts=[];
+function line(){const h=$('toolbar').getBoundingClientRect().bottom; root.style.setProperty('--toolbar-height',h+'px');return h+16;}
+function geometry(){return parts.map(el=>{let r=el.getBoundingClientRect();return {id:el.id,top:r.top,bottom:r.bottom};});}
+function here(){return Anchor.capture(geometry(),line(),window.scrollY);}
+function go(b){const l=line();window.scrollTo(0,Anchor.destination(b,geometry(),l,window.scrollY,Math.max(0,root.scrollHeight-window.innerHeight)));syncLink();}
+function label(id){if(id==='top'||id==='cover')return 'cover';if(id==='end')return 'end note';if(id.startsWith('p'))return 'paragraph '+Number(id.slice(1));return BOOK.movements.find(m=>m.id===id)?.title||id;}
+function renderStory(){
+ const article=$('story');parts=[];article.replaceChildren();parts.push($('cover'));
+ for(const m of BOOK.movements){
+   const h=document.createElement('h2');h.id=m.id;h.textContent=m.title;article.append(h);parts.push(h);
+   for(const p of m.paragraphs){const e=document.createElement('p');e.id=p.id;e.textContent=p[s.edition];article.append(e);parts.push(e);}
+ }
+ parts.push($('end'));
+}
+function apply(){root.dataset.theme=s.theme;root.style.setProperty('--size',s.size+'px');$('edition').value=s.edition;$('theme').value=s.theme;$('size').textContent=s.size;$('smaller').disabled=s.size===15;$('larger').disabled=s.size===29;}
+function syncLink(){const b=here();$('link').href='#'+(b.id==='top'?'top':b.id);$('link').setAttribute('aria-label','Link to '+label(b.id));$('resume').disabled=!bookmark;}
+function change(patch){
+ const b=here();const redraw=patch.edition&&patch.edition!==s.edition;
+ Object.assign(s,patch);apply();if(redraw) renderStory();
+ const persisted=write(keys.settings,s);go(b);
+ $('status').textContent='Kept '+label(b.id)+(b.id==='top'?'':', '+Math.round(b.fraction*100)+'% down')+(persisted?'.':' · settings not saved.');
+}
+for(const m of BOOK.movements){const a=document.createElement('a');a.href='#'+m.id;a.textContent=m.title;$('nav').append(a);}
+$('edition').addEventListener('change',()=>change({edition:$('edition').value}));
+$('theme').addEventListener('change',()=>change({theme:$('theme').value}));
+$('smaller').addEventListener('click',()=>change({size:Math.max(15,s.size-2)}));
+$('larger').addEventListener('click',()=>change({size:Math.min(29,s.size+2)}));
+$('save').addEventListener('click',()=>{bookmark=here();const stored=write(keys.place,bookmark);syncLink();$('status').textContent=(stored?'Saved ':'Kept until reload: ')+label(bookmark.id)+', '+Math.round(bookmark.fraction*100)+'% down.';});
+$('resume').addEventListener('click',()=>{if(bookmark){go(bookmark);$('status').textContent='Resumed '+label(bookmark.id)+'.';}});
+function hashJump(){let id=location.hash.slice(1);if(id==='top'||ids.includes(id)){go({id,fraction:0});return true;}return false;}
+window.addEventListener('hashchange',hashJump);
+window.addEventListener('scroll',syncLink,{passive:true});
+window.addEventListener('resize',syncLink);
+apply();renderStory();line();hashJump();syncLink();
+</script>
+</html>

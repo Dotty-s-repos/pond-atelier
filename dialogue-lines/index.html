@@ -1,0 +1,551 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dialogue Lines — pocket pixel lettering</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eddf;color:#273f39;font:16px system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 16px 45px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.05;letter-spacing:-.04em}p{line-height:1.55}header small{font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:#63533d}.panel{padding:20px;background:#fffcf0;border:2px solid #879688;border-radius:14px;margin:18px 0;box-shadow:0 4px #c7d1bd}label{font-weight:650}textarea{font:inherit;width:100%;padding:12px;min-height:8em;background:#fff;color:#273f39;border:1px solid #626f64;border-radius:8px;resize:vertical}button,input,select{font:inherit}button{border:1px solid #557064;border-radius:8px;background:#f4f8ed;color:#273f39;padding:10px;min-height:44px;cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a26517;outline-offset:3px}button:hover:not(:disabled){background:#d2e2ca}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px;margin-top:16px}input[type=range]{width:100%;accent-color:#3e725b}output{font-variant-numeric:tabular-nums}.preview{padding:12px;background:#365648;border:5px solid #273f39;border-radius:10px}.preview svg{display:block;width:100%;height:auto;max-height:420px;background:#e5f2b9}.strip{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}.strip span{flex:1;text-align:center;min-width:100px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3eedf;border-radius:6px;padding:12px;font:inherit}small{display:block;line-height:1.5}details{margin:1rem 0}a{color:#235f4c}#error{color:#9c3429;font-weight:bold}
+</style>
+<main><header><small>Pond Typesetter / Dialogue experiment</small><h1>Dialogue Lines</h1><p>The frog has something to say. Give it a smaller pixel box; see how many pages the same speech needs. The original words stay intact.</p></header>
+<section class="panel"><label for="speech">Dialogue</label><textarea id="speech" maxlength="4000" spellcheck="false">THE LAST FERRY LEAVES WHEN THE LANTERN TURNS GREEN. THE FROG HAS PACKED A VERY SMALL UMBRELLA.
+PLEASE CHECK THE LOST-AND-FOUND BEFORE YOU GO!</textarea><small>Spaces and line breaks are preserved. The pixel font displays letters in uppercase and replaces unsupported glyphs with ?, but the transcript retains the original text.</small>
+<div class="grid"><div><label for="w">Box width <output id="wv"></output></label><input id="w" type="range" min="23" max="180" value="131"></div><div><label for="h">Box height <output id="hv"></output></label><input id="h" type="range" min="7" max="70" value="34"></div><div><label for="gap">Letter gap <output id="gv"></output></label><input id="gap" type="range" min="0" max="3" value="1"></div><div><label for="lg">Line gap <output id="lv"></output></label><input id="lg" type="range" min="0" max="4" value="2"></div></div><div id="error" role="alert"></div></section>
+<section class="panel"><div class="preview" id="art" aria-hidden="true"></div><div class="strip"><button id="prev">← Previous</button><span id="status" aria-live="polite"></span><button id="next">Next →</button></div><div id="fit"></div><h2>Current page transcript</h2><pre id="transcript"></pre><details><summary>All dialogue, unchanged</summary><pre id="full"></pre></details><small id="warn"></small></section>
+<section class="panel"><h2>How it fits</h2><p>Every glyph is 5 by 7 pixels. Spaces consume a glyph cell too. Soft breaks prefer the last space that fits; very long words break at a glyph boundary. Every hard newline and every character is represented in the source ranges. The page transcript is selectable text, not an image.</p><p><a href="pager.js">Reusable paginator</a> · <a href="font.json">Editable bitmap font</a> · <a href="README.md">Source and checks</a></p></section></main>
+<script>"use strict";
+const PondType=(()=>{
+const WIDTH=5,HEIGHT=7,MAX_CHARS=240,MAX_LINES=12,MAX_GAP=5;
+const keys="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789?!.,-:/+ ";
+const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+function integer(n,lo,hi,name){if(!Number.isInteger(n)||n<lo||n>hi)throw RangeError(name);return n;}
+function readFont(data){
+ const o=typeof data==="string"?JSON.parse(data):data;
+ if(!o||o.version!==1||!o.glyphs||typeof o.glyphs!=="object"||Array.isArray(o.glyphs))throw TypeError("Invalid font");
+ const glyphs=Object.create(null);
+ if(Object.keys(o.glyphs).length!==keys.length)throw TypeError("Incorrect glyph count");
+ for(const k of keys){
+   const g=o.glyphs[k];
+   if(!own(o.glyphs,k)||!Array.isArray(g)||g.length!==HEIGHT||!g.every(r=>typeof r==="string"&&/^[01]{5}$/.test(r)))throw TypeError("Invalid glyph "+k);
+   glyphs[k]=g.slice();
+ }
+ return {version:1,glyphs};
+}
+function serialize(font){return JSON.stringify(readFont(font),null,2)+"\n";}
+function setPixel(font,key,x,y,ink){
+ const f=readFont(font);if(!keys.includes(key)||key.length!==1)throw RangeError("Glyph");
+ integer(x,0,4,"column");integer(y,0,6,"row");if(typeof ink!=="boolean")throw TypeError("Ink");
+ const row=f.glyphs[key][y];f.glyphs[key][y]=row.slice(0,x)+(ink?"1":"0")+row.slice(x+1);return f;
+}
+function layout(font,text,gap=1,lineGap=2,align="left"){
+ const f=readFont(font);
+ if(typeof text!=="string")throw TypeError("Text");
+ integer(gap,0,MAX_GAP,"Letter gap");integer(lineGap,0,MAX_GAP,"Line gap");
+ if(!["left","center","right"].includes(align))throw RangeError("Alignment");
+ const lines=text.replace(/\r\n?/g,"\n").split("\n").map(l=>Array.from(l).map(c=>/[a-z]/.test(c)?c.toUpperCase():c));
+ if(lines.length>MAX_LINES||lines.reduce((n,l)=>n+l.length,0)>MAX_CHARS)throw RangeError("Maximum 240 characters and 12 lines");
+ const widths=lines.map(l=>l.length?l.length*WIDTH+(l.length-1)*gap:0);
+ const width=Math.max(1,...widths),height=lines.length*HEIGHT+(lines.length-1)*lineGap;
+ const rows=Array.from({length:height},()=>Array(width).fill("0"));let replacements=0;
+ for(let i=0;i<lines.length;i++){
+   const spare=width-widths[i],x0=align==="right"?spare:align==="center"?Math.floor(spare/2):0;
+   for(let j=0;j<lines[i].length;j++){
+     let k=lines[i][j];if(!own(f.glyphs,k)){k="?";replacements++}
+     for(let y=0;y<HEIGHT;y++)for(let x=0;x<WIDTH;x++)if(f.glyphs[k][y][x]==="1")rows[i*(HEIGHT+lineGap)+y][x0+j*(WIDTH+gap)+x]="1";
+   }
+ }
+ return {width,height,rows:rows.map(r=>r.join("")),replacements,widths};
+}
+function validateRaster(r){
+ if(!r||!Number.isInteger(r.width)||r.width<1||r.width>MAX_CHARS*(WIDTH+MAX_GAP)||!Number.isInteger(r.height)||r.height<HEIGHT||r.height>MAX_LINES*(HEIGHT+MAX_GAP)||!Array.isArray(r.rows)||r.rows.length!==r.height||!r.rows.every(x=>typeof x==="string"&&x.length===r.width&&/^[01]+$/.test(x)))throw TypeError("Invalid raster");
+}
+function ascii(r){validateRaster(r);return r.rows.map(x=>x.replace(/0/g," ").replace(/1/g,"#")).join("\n")+"\n";}
+function svg(r,scale=8,ink="#174f43",paper="#fff7df"){
+ validateRaster(r);integer(scale,1,32,"Scale");
+ for(const c of [ink,paper])if(typeof c!=="string"||!/^#[0-9a-fA-F]{6}$/.test(c))throw TypeError("Use six-digit hex colors");
+ const parts=[];for(let y=0;y<r.height;y++)for(let x=0;x<r.width;){if(r.rows[y][x]==="0"){x++;continue}let end=x+1;while(end<r.width&&r.rows[y][end]==="1")end++;parts.push('<rect x="'+x+'" y="'+y+'" width="'+(end-x)+'" height="1"/>');x=end;}
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="'+r.width*scale+'" height="'+r.height*scale+'" viewBox="0 0 '+r.width+' '+r.height+'" shape-rendering="crispEdges"><rect width="'+r.width+'" height="'+r.height+'" fill="'+paper+'"/><g fill="'+ink+'">'+parts.join("")+'</g></svg>\n';
+}
+return {keys,readFont,serialize,setPixel,layout,ascii,svg};
+})();if(typeof module!=="undefined")module.exports=PondType;
+</script><script>"use strict";
+const DialogueLines=(()=>{
+  const type=typeof PondType==="undefined"?require("./model.js"):PondType;
+  function paginate(text,width=167,height=34,gap=1,lineGap=2){
+    const integer=(n,a,b)=>Number.isInteger(n)&&n>=a&&n<=b;
+    if(typeof text!=="string"||!integer(width,5,180)||!integer(height,7,70)||!integer(gap,0,3)||!integer(lineGap,0,4))throw RangeError("Invalid text or box dimensions");
+    const source=text.replace(/\r\n?/g,"\n"), chars=Array.from(source);
+    if(chars.length>2000)throw RangeError("Maximum 2,000 characters");
+    const columns=Math.min(30,Math.floor((width+gap)/(5+gap)));
+    const rows=Math.min(8,Math.floor((height+lineGap)/(7+lineGap)));
+    const lines=[];
+    // Source offsets refer to Unicode code points, not UTF-16 code units.
+    // A hard newline belongs to the preceding line. Soft wraps consume no
+    // additional characters. Spaces, including those at breaks, are retained.
+    let start=0;
+    for(;;){
+      const e=chars.indexOf("\n",start),stop=e<0?chars.length:e;
+      if(start===stop)lines.push({from:start,to:stop+(e>=0?1:0),text:"",break:e>=0?"hard":"end"});
+      else{
+        let i=start;
+        while(i<stop){
+          let j=Math.min(i+columns,stop);
+          if(j<stop){
+            for(let k=j-1;k>i;k--)if(chars[k]===" "){j=k+1;break}
+          }
+          const atEnd=j===stop;
+          lines.push({from:i,to:j+(atEnd&&e>=0?1:0),text:chars.slice(i,j).join(""),break:atEnd?(e>=0?"hard":"end"):"soft"});
+          i=j;
+        }
+      }
+      if(e<0)break;
+      start=e+1;
+    }
+    const pages=[];
+    for(let i=0;i<lines.length;i+=rows){
+      const page=lines.slice(i,i+rows);
+      const from=page[0].from,to=page.at(-1).to;
+      pages.push({from,to,lines:page,transcript:chars.slice(from,to).join("")});
+    }
+    return {width,height,gap,lineGap,columns,rows,pages,source};
+  }
+  function bitmap(font,plan,index){
+    if(!Number.isInteger(index)||index<0||index>=plan.pages.length)throw RangeError("Invalid page");
+    const page=plan.pages[index];
+    const r=type.layout(font,page.lines.map(l=>l.text).join("\n"),plan.gap,plan.lineGap);
+    if(r.width>plan.width||r.height>plan.height)throw Error("Layout exceeded box");
+    const rows=r.rows.map(x=>x.padEnd(plan.width,"0"));
+    while(rows.length<plan.height)rows.push("0".repeat(plan.width));
+    return {width:plan.width,height:plan.height,rows,replacements:r.replacements};
+  }
+  return {paginate,bitmap};
+})();
+if(typeof module!=="undefined")module.exports=DialogueLines;
+</script><script>const FONT={
+  "version": 1,
+  "glyphs": {
+    "A": [
+      "01110",
+      "10001",
+      "10001",
+      "11111",
+      "10001",
+      "10001",
+      "10001"
+    ],
+    "B": [
+      "11110",
+      "10001",
+      "10001",
+      "11110",
+      "10001",
+      "10001",
+      "11110"
+    ],
+    "C": [
+      "01111",
+      "10000",
+      "10000",
+      "10000",
+      "10000",
+      "10000",
+      "01111"
+    ],
+    "D": [
+      "11110",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "11110"
+    ],
+    "E": [
+      "11111",
+      "10000",
+      "10000",
+      "11110",
+      "10000",
+      "10000",
+      "11111"
+    ],
+    "F": [
+      "11111",
+      "10000",
+      "10000",
+      "11110",
+      "10000",
+      "10000",
+      "10000"
+    ],
+    "G": [
+      "01111",
+      "10000",
+      "10000",
+      "10111",
+      "10001",
+      "10001",
+      "01111"
+    ],
+    "H": [
+      "10001",
+      "10001",
+      "10001",
+      "11111",
+      "10001",
+      "10001",
+      "10001"
+    ],
+    "I": [
+      "11111",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "11111"
+    ],
+    "J": [
+      "00111",
+      "00010",
+      "00010",
+      "00010",
+      "10010",
+      "10010",
+      "01100"
+    ],
+    "K": [
+      "10001",
+      "10010",
+      "10100",
+      "11000",
+      "10100",
+      "10010",
+      "10001"
+    ],
+    "L": [
+      "10000",
+      "10000",
+      "10000",
+      "10000",
+      "10000",
+      "10000",
+      "11111"
+    ],
+    "M": [
+      "10001",
+      "11011",
+      "10101",
+      "10101",
+      "10001",
+      "10001",
+      "10001"
+    ],
+    "N": [
+      "10001",
+      "11001",
+      "11001",
+      "10101",
+      "10011",
+      "10011",
+      "10001"
+    ],
+    "O": [
+      "01110",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "01110"
+    ],
+    "P": [
+      "11110",
+      "10001",
+      "10001",
+      "11110",
+      "10000",
+      "10000",
+      "10000"
+    ],
+    "Q": [
+      "01110",
+      "10001",
+      "10001",
+      "10001",
+      "10101",
+      "10010",
+      "01101"
+    ],
+    "R": [
+      "11110",
+      "10001",
+      "10001",
+      "11110",
+      "10100",
+      "10010",
+      "10001"
+    ],
+    "S": [
+      "01111",
+      "10000",
+      "10000",
+      "01110",
+      "00001",
+      "00001",
+      "11110"
+    ],
+    "T": [
+      "11111",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "00100"
+    ],
+    "U": [
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "01110"
+    ],
+    "V": [
+      "10001",
+      "10001",
+      "10001",
+      "10001",
+      "01010",
+      "01010",
+      "00100"
+    ],
+    "W": [
+      "10001",
+      "10001",
+      "10001",
+      "10101",
+      "10101",
+      "11011",
+      "10001"
+    ],
+    "X": [
+      "10001",
+      "10001",
+      "01010",
+      "00100",
+      "01010",
+      "10001",
+      "10001"
+    ],
+    "Y": [
+      "10001",
+      "10001",
+      "01010",
+      "00100",
+      "00100",
+      "00100",
+      "00100"
+    ],
+    "Z": [
+      "11111",
+      "00001",
+      "00010",
+      "00100",
+      "01000",
+      "10000",
+      "11111"
+    ],
+    "0": [
+      "01110",
+      "10001",
+      "10011",
+      "10101",
+      "11001",
+      "10001",
+      "01110"
+    ],
+    "1": [
+      "00100",
+      "01100",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "01110"
+    ],
+    "2": [
+      "01110",
+      "10001",
+      "00001",
+      "00010",
+      "00100",
+      "01000",
+      "11111"
+    ],
+    "3": [
+      "11110",
+      "00001",
+      "00001",
+      "01110",
+      "00001",
+      "00001",
+      "11110"
+    ],
+    "4": [
+      "00010",
+      "00110",
+      "01010",
+      "10010",
+      "11111",
+      "00010",
+      "00010"
+    ],
+    "5": [
+      "11111",
+      "10000",
+      "10000",
+      "11110",
+      "00001",
+      "00001",
+      "11110"
+    ],
+    "6": [
+      "01111",
+      "10000",
+      "10000",
+      "11110",
+      "10001",
+      "10001",
+      "01110"
+    ],
+    "7": [
+      "11111",
+      "00001",
+      "00010",
+      "00100",
+      "01000",
+      "01000",
+      "01000"
+    ],
+    "8": [
+      "01110",
+      "10001",
+      "10001",
+      "01110",
+      "10001",
+      "10001",
+      "01110"
+    ],
+    "9": [
+      "01110",
+      "10001",
+      "10001",
+      "01111",
+      "00001",
+      "00001",
+      "11110"
+    ],
+    "?": [
+      "01110",
+      "10001",
+      "00001",
+      "00010",
+      "00100",
+      "00000",
+      "00100"
+    ],
+    "!": [
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "00100",
+      "00000",
+      "00100"
+    ],
+    ".": [
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00110",
+      "00110"
+    ],
+    ",": [
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00110",
+      "00110",
+      "00100"
+    ],
+    "-": [
+      "00000",
+      "00000",
+      "00000",
+      "01110",
+      "00000",
+      "00000",
+      "00000"
+    ],
+    ":": [
+      "00000",
+      "00110",
+      "00110",
+      "00000",
+      "00110",
+      "00110",
+      "00000"
+    ],
+    "/": [
+      "00001",
+      "00001",
+      "00010",
+      "00100",
+      "01000",
+      "10000",
+      "10000"
+    ],
+    "+": [
+      "00000",
+      "00100",
+      "00100",
+      "11111",
+      "00100",
+      "00100",
+      "00000"
+    ],
+    " ": [
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00000",
+      "00000"
+    ]
+  }
+}
+;</script>
+<script>
+const $=x=>document.getElementById(x);let plan,page=0;
+function show(reset=false){
+ try{
+ const next=DialogueLines.paginate($("speech").value,+$("w").value,+$("h").value,+$("gap").value,+$("lg").value);
+ plan=next;page=reset?0:Math.min(page,plan.pages.length-1);
+ for(const [id,out] of [["w","wv"],["h","hv"],["gap","gv"],["lg","lv"]])$(out).textContent=$(id).value+" px";
+ const r=DialogueLines.bitmap(FONT,plan,page);
+ const rects=[];for(let y=0;y<r.height;y++)for(let x=0;x<r.width;x++)if(r.rows[y][x]==="1")rects.push('<rect x="'+x+'" y="'+y+'" width="1" height="1"/>');
+ $("art").innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+r.width+' '+r.height+'" shape-rendering="crispEdges"><rect width="'+r.width+'" height="'+r.height+'" fill="#e5f2b9"/><g fill="#204936">'+rects.join("")+'</g></svg>';
+ $("transcript").textContent=plan.pages[page].transcript;$("full").textContent=plan.source;
+ $("status").textContent="Page "+(page+1)+" of "+plan.pages.length;
+ $("fit").textContent=plan.columns+" glyph cells × "+plan.rows+" lines per page.";
+ $("warn").textContent=r.replacements?r.replacements+" unsupported glyph(s) shown as ? on this page.":"All glyphs supported on this page.";
+ $("prev").disabled=page===0;$("next").disabled=page===plan.pages.length-1;$("error").textContent="";
+ }catch(e){plan=null;page=0;for(const id of ["art","transcript","full","status","fit","warn"])$(id).textContent="";$("prev").disabled=true;$("next").disabled=true;$("error").textContent=e.message;}
+}
+for(const id of ["speech","w","h","gap","lg"])$(id).addEventListener("input",()=>show(true));
+$("prev").addEventListener("click",()=>{if(page>0){page--;show()}});
+$("next").addEventListener("click",()=>{if(plan&&page+1<plan.pages.length){page++;show()}});
+show(true);
+</script></html>

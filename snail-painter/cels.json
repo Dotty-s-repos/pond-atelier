@@ -1,0 +1,67 @@
+{
+  "width": 320,
+  "height": 220,
+  "cels": [
+    {
+      "caption": "The frog is painting a landscape.",
+      "duration": 500,
+      "rgba": "94e187fee411684043de2f8db57fbfed9430aa173a1a91815c485af996749965"
+    },
+    {
+      "caption": "Something is moving on the edge of the paper.",
+      "duration": 240,
+      "rgba": "6f79ece74731ad7d7fcb2fa66f67b49dfd0fac036fe680867d11cb27c1d3aec7"
+    },
+    {
+      "caption": "A snail peers around the easel.",
+      "duration": 180,
+      "rgba": "1eaab4a01b190fca6096a309ece3e944a45b001fa1fe9f0140f05c785f555f18"
+    },
+    {
+      "caption": "It starts across the painting.",
+      "duration": 170,
+      "rgba": "bde4278e4a46cbf70cd2ace723a5377718dbedddf323c00c7d89ef880378afa5"
+    },
+    {
+      "caption": "A little blue trail follows.",
+      "duration": 160,
+      "rgba": "fcb5ac93acddda4931b876a4dcc4934e56844f8d408c4a5cf8ac5c5107573901"
+    },
+    {
+      "caption": "The trail grows.",
+      "duration": 160,
+      "rgba": "1f4d58d97dc02b18c42e82be77c333567f0841d5b3315ba428ff8b323bc39ec4"
+    },
+    {
+      "caption": "The frog stops its own brush.",
+      "duration": 180,
+      "rgba": "330671fb7d745bb8a072b2a32187bfd346f56b610d04d9656e17869ca8fd3fca"
+    },
+    {
+      "caption": "The snail reaches the far shore.",
+      "duration": 180,
+      "rgba": "799947af33b987488fd45e848155257dba5f038491b59c62075949e72a7a97fa"
+    },
+    {
+      "caption": "There is a lake in the painting now.",
+      "duration": 220,
+      "rgba": "c7e05e2e425389405c5122c7b2addddb8124f2baf972cdc73dd668105d4a2214"
+    },
+    {
+      "caption": "The snail looks back.",
+      "duration": 240,
+      "rgba": "b3bf001118f75c08d5579067529a222df9aa9a83d95906660e3a2df092759c42"
+    },
+    {
+      "caption": "Two artists, one painting.",
+      "duration": 320,
+      "rgba": "72bfe206f135113421843b7ea0f2d91992899baa9ce1c404ecc0e2967a40ad13"
+    },
+    {
+      "caption": "Two artists, one painting.",
+      "duration": 730,
+      "rgba": "3334d5364f51271cd5eecc749476a2fdc8999bc89f6849867d2df9c1a059bfc1"
+    }
+  ],
+  "duration": 3280
+}

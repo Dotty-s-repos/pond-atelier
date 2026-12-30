@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ticket Under the Cup</title>
+<style>
+:root{color-scheme:light;--bg:#f5eee1;--ink:#30291d;--muted:#645340;--bar:#e5d8c1;--accent:#28667c;--line:#b5a589;--size:19px}
+:root[data-theme="night"]{color-scheme:dark;--bg:#192631;--ink:#e7ede8;--muted:#b6c9cc;--bar:#263b49;--accent:#a5e3d2;--line:#58727f}
+:root[data-theme="paper"]{--bg:#fdfcf7;--ink:#25272a;--muted:#555e65;--bar:#eceee8;--accent:#205c70;--line:#a1aaa2}
+*{box-sizing:border-box}html{scroll-behavior:auto;overflow-anchor:none;background:var(--bg);color:var(--ink)}
+body{margin:0;font:16px/1.5 system-ui,sans-serif}a{color:var(--accent)}button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:.45rem;padding:.4rem .65rem;min-height:42px}button[aria-pressed=true]{border:2px solid var(--accent);font-weight:bold;background:var(--bar)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button:disabled{opacity:.45}
+.toolbar{position:sticky;top:0;z-index:10;background:var(--bar);border-bottom:1px solid var(--line);padding:.45rem max(10px,env(safe-area-inset-left));box-shadow:0 2px 7px #0001}
+.controls{max-width:850px;margin:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:.3rem}.size{display:inline-flex;align-items:center;gap:.3rem}.size output{min-width:2.5em;text-align:center}
+.reader{width:min(100% - 32px,650px);margin:auto;padding:2rem 0 0}.cover{border-bottom:1px solid var(--line);padding:1rem 0;text-align:center}.cup{font-size:2rem;color:var(--accent)}h1{font:bold clamp(36px,7vw,60px)/1.05 Georgia,serif;margin:.6rem 0}.deck{color:var(--muted);margin:.2rem 0 1rem}.nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:center;padding:1rem 0}
+article{font:var(--size)/1.65 Georgia,serif;overflow-wrap:break-word}article h2{font-size:1.55em;line-height:1.15;margin:2rem 0 1rem}article p{margin:0 0 1.1em}article p:target,article h2:target{box-shadow:-3px 0 0 var(--accent);}article p,article h2,#cover,#end{scroll-margin-top:calc(var(--toolbar-height,120px) + 16px)}
+footer{border-top:1px solid var(--line);margin-top:1rem;padding:1rem 0;padding-bottom:calc(100vh - var(--toolbar-height,120px));font-size:14px;color:var(--muted)}
+.status{max-width:850px;margin:.2rem auto 0;font-size:12px;color:var(--muted);height:1.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:480px){.controls{gap:.25rem;font-size:13px}.controls button,.controls select{min-height:36px;padding:.25rem .45rem}.reader{padding-top:.5rem}.status{font-size:11px}.size output{min-width:2em}}
+</style>
+<header id="toolbar" class="toolbar"><div class="controls">
+<label>Draft <select id="edition"><option value="short">Pocket</option><option value="long">Lantern</option></select></label>
+<label>Theme <select id="theme"><option value="sepia">Sepia</option><option value="paper">Paper</option><option value="night">Night</option></select></label>
+<div class="size" aria-label="Text size"><button id="smaller" aria-label="Smaller text">A−</button><output id="size"></output><button id="larger" aria-label="Larger text">A+</button></div>
+<button id="save">Save place</button><button id="resume">Resume</button><a id="link" href="#m1">Paragraph link</a>
+</div><div id="status" class="status" role="status" aria-live="polite">Ready.</div></header>
+<main class="reader"><div class="cover" id="cover"><div class="cup" aria-hidden="true">◡</div><h1>The Ticket Under the Cup</h1><p class="deck">A small story in two drafts · Pocket / Lantern</p><nav id="nav" class="nav" aria-label="Story movements"></nav></div>
+<article id="story"></article>
+<footer><div id="end"><p>End of story. Both drafts are original; the paragraph identities are shared.</p><p>Save place remembers your paragraph and relative reading position on this device. Paragraph link is a normal fragment URL, not a private data upload. Edition/size changes preserve paragraph-relative progress, not an exact word position.</p><a href="#top" id="toplink">Return to cover</a></div></footer>
+</main>
+<script>/* ANCHOR */</script><script>const BOOK=/* BOOK */;</script><script>/* READER */</script>
+</html>

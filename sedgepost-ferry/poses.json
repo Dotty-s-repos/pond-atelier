@@ -1,0 +1,114 @@
+{
+  "size": [
+    640,
+    440
+  ],
+  "total": 1440,
+  "source": "c360bf7dbedec7b3ae9540cba70ee2465fa829734707e5a35b4294938c011c31",
+  "poses": [
+    {
+      "name": "Float",
+      "image": "frame-00.png",
+      "offset": [
+        0,
+        0
+      ],
+      "angle": -12,
+      "wake": 0,
+      "even": 180,
+      "stroke": 300,
+      "rgba": "d59e7088f571f39cfda048c58b15ae841f48cb6fa878c8e3459bea43bf5f8e04"
+    },
+    {
+      "name": "Reach",
+      "image": "frame-01.png",
+      "offset": [
+        -4,
+        -4
+      ],
+      "angle": -23,
+      "wake": 0,
+      "even": 180,
+      "stroke": 220,
+      "rgba": "2ba9c4e5175cdce8378f4f5898928f476319def64775ce89424268604ef97738"
+    },
+    {
+      "name": "Catch",
+      "image": "frame-02.png",
+      "offset": [
+        -5,
+        -2
+      ],
+      "angle": -31,
+      "wake": 1,
+      "even": 180,
+      "stroke": 90,
+      "rgba": "64e2826efa25c53c3dfb9ed5c040d7b855a22a5d0a3a77c9e3f23928326d1e65"
+    },
+    {
+      "name": "Push",
+      "image": "frame-03.png",
+      "offset": [
+        2,
+        2
+      ],
+      "angle": -9,
+      "wake": 2,
+      "even": 180,
+      "stroke": 75,
+      "rgba": "c9b6fedaa62676325787d3c4c822a79345fc590621b3d3b16003749be0b6e9b2"
+    },
+    {
+      "name": "Sweep",
+      "image": "frame-04.png",
+      "offset": [
+        10,
+        3
+      ],
+      "angle": 15,
+      "wake": 3,
+      "even": 180,
+      "stroke": 75,
+      "rgba": "a866195752dab8442b2a3a10e082da5caef98f1865b02018d98da33b5a37a4f3"
+    },
+    {
+      "name": "Trail",
+      "image": "frame-05.png",
+      "offset": [
+        12,
+        1
+      ],
+      "angle": 26,
+      "wake": 4,
+      "even": 180,
+      "stroke": 105,
+      "rgba": "8b15183180bc5d489ff3aa0ea802e27fca1a0d04904a8ace80fdce022d3034bd"
+    },
+    {
+      "name": "Recover",
+      "image": "frame-06.png",
+      "offset": [
+        6,
+        -3
+      ],
+      "angle": 12,
+      "wake": 5,
+      "even": 180,
+      "stroke": 245,
+      "rgba": "cb1c865ffe2b2b3f2fffee753af37609a5f767d537fe231adae5349f65cc4617"
+    },
+    {
+      "name": "Return",
+      "image": "frame-07.png",
+      "offset": [
+        1,
+        -2
+      ],
+      "angle": -3,
+      "wake": 6,
+      "even": 180,
+      "stroke": 330,
+      "rgba": "fa8e699a60388d500893dda210ae6249b0d814dc49b2afdd88b25e6e68e19746"
+    }
+  ]
+}

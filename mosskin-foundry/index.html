@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mosskin Foundry</title><style>
+:root{--bg:#e4efe1;--card:#fffdf5;--ink:#203b36;--muted:#48645b;--green:#206746;--line:#b4cbb6;--gold:#b5712d;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 system-ui,sans-serif;color:var(--ink)}main{max-width:1120px;margin:auto;padding:clamp(12px,3vw,32px)}h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.12;letter-spacing:-.04em;margin:.1em 0}h2{font-size:1.25rem;margin:0 0 .4em}h3{font-size:1rem;margin:0}p{margin:.45em 0}header{margin-bottom:20px}.eyebrow{letter-spacing:.14em;font-size:.76rem;font-weight:bold;color:var(--green)}.sub,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;min-width:0}.card h2{display:flex;justify-content:space-between;align-items:center;gap:8px}.code{font:600 .9rem ui-monospace,monospace;color:var(--green);background:#e5efe1;border-radius:8px;padding:4px 8px}.preview{height:176px;background:radial-gradient(ellipse at 50% 100%,#e5e3be,#eef1dc 60%,#f6f4e8);border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;margin:8px 0}.preview canvas{width:160px;height:160px;image-rendering:pixelated;max-width:100%;object-fit:contain}.traits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trait{display:grid;gap:3px}label{font-weight:600;font-size:.86rem}button,select,input{font:inherit;min-height:44px;border-radius:9px;color:var(--ink);background:#fff;border:1px solid #8ba795;padding:8px 9px;max-width:100%;min-width:0}button{cursor:pointer;font-weight:600}button.primary{color:white;background:var(--green);border-color:var(--green)}button:disabled{opacity:.55;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.line{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px;align-items:center}.line input[type=text]{flex:1;min-width:90px}.wide{width:100%}.status{min-height:1.5em;color:var(--green);font-size:.9rem;overflow-wrap:anywhere}.note{font-size:.82rem;color:#6a5743}.controls{margin:14px 0;display:grid;gap:9px;grid-template-columns:minmax(0,1fr) auto;align-items:center}.controls .line{margin:0}.controls input[type=number]{max-width:180px}.check{display:flex;align-items:center;gap:7px;font-size:.92rem}.check input{height:22px;width:22px;min-height:22px;accent-color:var(--green)}.receipt{margin:8px 0;padding:0;list-style:none;display:grid;gap:4px}.receipt li{border-left:3px solid var(--line);padding:4px 7px;overflow-wrap:anywhere;font-size:.86rem}.receipt li.changed{border-color:var(--gold);background:#f8eacb}.source{font-weight:bold}.shelf{margin-top:14px}.shelf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.shelf-item{border:1px solid var(--line);background:#f7f7eb;border-radius:12px;padding:9px}.shelf-item canvas{width:96px;height:96px;image-rendering:pixelated;display:block;margin:0 auto}.shelf-item .line button{font-size:.8rem;padding:6px 8px}.shelf-item .sub{font-size:.78rem;overflow-wrap:anywhere}.footer{margin-top:15px;font-size:.85rem}a{color:#175c3a}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.child-card{grid-column:1/-1}.child-card .preview{height:176px}.controls{grid-template-columns:1fr}}@media(max-width:560px){.grid{grid-template-columns:1fr}.child-card{grid-column:auto}.card{padding:12px}h1{font-size:2.25rem}}
+</style></head><body><main><header><p class="eyebrow">POND DISTRICT · CREATURE STUDIO NO. 01</p><h1>Mosskin Foundry</h1><p>Design two tiny garden creatures, then see which six traits their fictional offspring inherits. 3,456 possible mosskins, all original 32×32 pixel sprites.</p><p class="sub">A playful trait-mixing toy, not real genetics. Offline, no account, nothing saved after reload.</p></header>
+<div class="grid">
+<section class="card"><h2>Parent A <span id="a-current" class="code"></span></h2><div class="preview"><canvas id="a-preview" width="32" height="32" role="img" aria-label="Parent A"></canvas></div><div id="a-traits" class="traits"></div><label for="a-code">Six-digit code</label><div class="line"><input id="a-code" maxlength="6" type="text" inputmode="numeric" autocomplete="off"><button id="a-import" type="button">Apply</button></div><p class="status" id="a-status" role="status"></p><button id="a-download" type="button" class="wide">Export A as SVG</button></section>
+<section class="card"><h2>Parent B <span id="b-current" class="code"></span></h2><div class="preview"><canvas id="b-preview" width="32" height="32" role="img" aria-label="Parent B"></canvas></div><div id="b-traits" class="traits"></div><label for="b-code">Six-digit code</label><div class="line"><input id="b-code" maxlength="6" type="text" inputmode="numeric" autocomplete="off"><button id="b-import" type="button">Apply</button></div><p class="status" id="b-status" role="status"></p><button id="b-download" type="button" class="wide">Export B as SVG</button></section>
+<section class="card child-card"><h2>Hatchling <span id="child-code" class="code"></span></h2><div class="preview"><canvas id="child-preview" width="32" height="32" role="img" aria-label="Hatchling"></canvas></div><p id="receipt-head" class="sub"></p><p id="stale" class="note"></p><ul id="receipt" class="receipt"></ul><div class="line"><button id="as-a" type="button">Use as A</button><button id="as-b" type="button">Use as B</button><button id="save" type="button">Keep specimen</button><button id="child-download" type="button">Export SVG</button></div></section>
+</div>
+<section class="card controls"><div><h2>Hatch a new creature</h2><div class="line"><label for="seed">Seed (0–4294967295)</label><input id="seed" type="number" min="0" max="4294967295" step="1" value="2763" inputmode="numeric"><button id="next" type="button">Next seed + hatch</button></div><label class="check"><input id="mutate" type="checkbox"> Mutate exactly one inherited trait</label><p id="hatch-status" class="status" role="status"></p></div><button id="hatch" class="primary" type="button">Hatch with seed</button></section>
+<section class="card shelf"><h2>Specimen shelf <span id="shelf-count" class="code"></span></h2><p class="sub">Keep up to twelve exact parent/seed/mutation receipts during this session. A repeated receipt is not duplicated.</p><p id="shelf-status" role="status" class="status"></p><div id="shelf" class="shelf-grid"></div></section>
+<footer class="footer">Read <a href="README.md">the project guide</a> or open the <a href="specimen.png">original specimen sheet</a>. No external assets or network. SVG exports contain only the creature's colored pixel spans.</footer></main><script>
+const Mosskin=(()=>{const module={exports:{}};
+'use strict';
+// Mosskin Foundry: fictional trait mixer. This is not a model of biology.
+const W=32,H=32;
+const GENES=Object.freeze([
+ Object.freeze({name:'body',values:Object.freeze(['Bean','Pebble','Pear','Spindle'])}),
+ Object.freeze({name:'crown',values:Object.freeze(['Leaves','Antennae','Shell ears','Crest'])}),
+ Object.freeze({name:'eyes',values:Object.freeze(['Round','Sleepy','Spark'])}),
+ Object.freeze({name:'markings',values:Object.freeze(['Plain','Freckles','Belt','Heart'])}),
+ Object.freeze({name:'feet',values:Object.freeze(['Boots','Flippers','Tripod'])}),
+ Object.freeze({name:'palette',values:Object.freeze(['Fern','Peach','Rain','Pollen','Plum','Slate'])})
+]);
+const PALETTES=Object.freeze([
+ ['#263e39','#75ad77','#bde0a2','#e8c76c','#fff8d5'],
+ ['#613f43','#df8c79','#f7c3a0','#b73f56','#fff0d5'],
+ ['#29435e','#6cadd2','#a4dde3','#765baa','#fff5d2'],
+ ['#554526','#deb859','#f4df9b','#bf7553','#fff6cc'],
+ ['#4a375e','#a58cd0','#dab9e8','#e48b9a','#fff3de'],
+ ['#31434a','#829ba4','#c5dad9','#df9c76','#ffefca']
+].map(x=>Object.freeze(x)));
+function validate(g){if(!Array.isArray(g)||g.length!==GENES.length||GENES.some((gene,i)=>!Number.isInteger(g[i])||g[i]<0||g[i]>=gene.values.length)||Object.keys(g).length!==GENES.length)throw Error('Invalid six-trait genome');return g}
+function encode(g){return validate(g).join('')}
+function decode(s){if(typeof s!=='string'||!/^\d{6}$/.test(s))throw Error('Genome must be six digits');return validate([...s].map(Number))}
+function traits(g){return validate(g).map((v,i)=>({gene:GENES[i].name,name:GENES[i].values[v],value:v}))}
+function cartesian(){const out=[];function visit(g){if(g.length===GENES.length){out.push(g);return}for(let v=0;v<GENES[g.length].values.length;v++)visit([...g,v])}visit([]);return out}
+function random(seed){if(!Number.isInteger(seed)||seed<0||seed>0xffffffff)throw Error('Seed must be uint32');let s=seed>>>0;return ()=>{s=(s+0x6D2B79F5)>>>0;let t=Math.imul(s^(s>>>15),1|s);t^=t+Math.imul(t^(t>>>7),61|t);return (t^(t>>>14))>>>0}}
+function pick(r,n){const limit=Math.floor(0x100000000/n)*n;let x;do{x=r()}while(x>=limit);return x%n}
+function fromSeed(seed){const r=random(seed);return GENES.map(g=>pick(r,g.values.length))}
+function breed(a,b,seed,mutate=false){
+ validate(a);validate(b);if(typeof mutate!=='boolean')throw Error('Mutation must be true/false');
+ const r=random(seed),sources=GENES.map(()=>pick(r,2)),inherited=sources.map((v,i)=>(v?b:a)[i]),genome=[...inherited];
+ let mutation=null;if(mutate){const i=pick(r,GENES.length),before=genome[i],after=(before+1+pick(r,GENES[i].values.length-1))%GENES[i].values.length;genome[i]=after;mutation={index:i,before,after}}
+ return {genome,sources,inherited,mutation};
+}
+function render(g){
+ validate(g);const [body,crown,eyes,marks,feet,pal]=g;const grid=Array.from({length:H},()=>Array(W).fill(0));
+ function put(x,y,c){if(x>=0&&x<W&&y>=0&&y<H)grid[y][x]=c}
+ function rect(x,y,w,h,c){for(let j=y;j<y+h;j++)for(let i=x;i<x+w;i++)put(i,j,c)}
+ function mirror(x,y,c){put(x,y,c);put(W-1-x,y,c)}
+ function pairRect(x,y,w,h,c){for(let j=y;j<y+h;j++)for(let i=x;i<x+w;i++)mirror(i,j,c)}
+ function ell(cx,cy,rx,ry,c){for(let y=Math.floor(cy-ry);y<=cy+ry;y++)for(let x=Math.floor(cx-rx);x<=cx+rx;x++)if(((x-cx)/rx)**2+((y-cy)/ry)**2<=1)put(x,y,c)}
+ // Crown sits behind the body. Four distinct silhouettes.
+ if(crown===0){for(let y=2;y<10;y++)for(let x=7;x<=14;x++)if(Math.abs(x-(9+(y-2)*.55))<2.4)mirror(x,y,1);for(let y=3;y<9;y++)mirror(9+Math.floor((y-2)*.55),y,3)}
+ if(crown===1){pairRect(10,3,2,8,1);pairRect(8,2,4,3,1);pairRect(9,2,2,2,4)}
+ if(crown===2){ell(7.5,8,4,4,1);ell(23.5,8,4,4,1);ell(7.5,8,2,2,4);ell(23.5,8,2,2,4)}
+ if(crown===3){for(let y=2;y<10;y++){let w=y<6?Math.floor((y-2)/2):2+(y-6);rect(15-w,y,2+w*2,1,1)}rect(15,4,2,6,4)}
+ // Feet remain visible below every body form.
+ if(feet===0){pairRect(8,25,6,5,1);pairRect(9,25,4,3,2);pairRect(9,28,5,1,3)}
+ if(feet===1){for(let y=25;y<=29;y++)pairRect(5+(y-25<2?2:0),y,8-(y-25<2?2:0),1,1);pairRect(6,27,6,2,3)}
+ if(feet===2){pairRect(9,25,4,4,1);rect(14,26,4,4,1);pairRect(10,26,2,2,2);rect(15,27,2,2,3)}
+ const mask=Array.from({length:H},()=>Array(W).fill(false));
+ for(let y=8;y<=27;y++){
+  const j=y-8;let half;
+  if(body===0)half=[3,5,7,8,9,9,9,9,9,9,9,9,9,9,9,8,8,7,5,3][j];
+  else if(body===1)half=[4,7,9,10,11,11,11,11,11,11,11,11,11,11,11,10,9,7,5,2][j];
+  else if(body===2)half=[2,4,5,6,6,7,7,8,8,9,9,10,10,10,10,9,9,8,6,4][j];
+  else half=[2,3,4,5,6,7,8,8,8,8,8,8,8,8,7,6,5,4,3,2][j];
+  for(let x=16-half;x<16+half;x++)mask[y][x]=true;
+ }
+ for(let y=8;y<=27;y++)for(let x=0;x<W;x++)if(mask[y][x]){
+  const inside=mask[y-1]?.[x]&&mask[y+1]?.[x]&&mask[y][x-1]&&mask[y][x+1];
+  const light=y<12||((x===10||x===21)&&y<18);put(x,y,inside?(light?3:2):1)
+ }
+ // Face: eye shapes are symmetric and centrally positioned in every silhouette.
+ if(eyes===0){pairRect(11,14,3,4,1);mirror(12,14,5)}
+ if(eyes===1){pairRect(11,15,3,1,1);mirror(11,16,1);mirror(13,16,1)}
+ if(eyes===2){mirror(12,14,1);pairRect(11,15,3,1,1);mirror(12,16,1);mirror(12,15,5)}
+ rect(15,18,2,1,1);mirror(14,17,1);
+ if(marks===1){for(const [x,y] of [[9,19],[11,20],[10,22]])mirror(x,y,4)}
+ if(marks===2){for(let y=21;y<=22;y++)for(let x=0;x<W;x++)if(mask[y][x]&&mask[y][x-1]&&mask[y][x+1]&&mask[y-1][x]&&mask[y+1][x])put(x,y,4)}
+ if(marks===3){rect(13,21,2,2,4);rect(17,21,2,2,4);rect(13,22,6,2,4);rect(14,24,4,1,4);rect(15,25,2,1,4)}
+ return {width:W,height:H,palette:['transparent',...PALETTES[pal]],pixels:grid.flat()};
+}
+function svg(g,scale=8){if(!Number.isInteger(scale)||scale<1||scale>32)throw Error('Scale 1–32');const s=render(g),parts=[];for(let y=0;y<H;y++)for(let x=0;x<W;){const c=s.pixels[y*W+x];let end=x+1;while(end<W&&s.pixels[y*W+end]===c)end++;if(c)parts.push('<rect x="'+x+'" y="'+y+'" width="'+(end-x)+'" height="1" fill="'+s.palette[c]+'"/>');x=end}return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W*scale+'" height="'+H*scale+'" viewBox="0 0 '+W+' '+H+'" shape-rendering="crispEdges">'+parts.join('')+'</svg>\n'}
+module.exports={W,H,GENES,PALETTES,encode,decode,traits,cartesian,fromSeed,breed,render,svg};
+
+return module.exports;})();
+</script><script>
+'use strict';
+(()=>{
+const m=Mosskin, by=id=>document.getElementById(id), make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
+const parents={a:m.decode('001002'),b:m.decode('322125')}, selects={a:[],b:[]};
+let child=null,shelf=[];
+function draw(canvas,g,description){
+ const s=m.render(g),ctx=canvas.getContext('2d'),image=ctx.createImageData(32,32),palette=s.palette.map((c,i)=>i?[parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16),255]:[0,0,0,0]);
+ s.pixels.forEach((c,i)=>image.data.set(palette[c],i*4));ctx.putImageData(image,0,0);
+ canvas.setAttribute('aria-label',description+': '+m.traits(g).map(t=>t.name).join(', ')+', code '+m.encode(g));
+}
+function parentTitle(k){return k==='a'?'Parent A':'Parent B'}
+function markStale(){
+ if(!child)return;
+ let seed=readSeed(false),changed=m.encode(parents.a)!==child.a||m.encode(parents.b)!==child.b||seed!==child.seed||by('mutate').checked!==child.mutate;
+ by('stale').textContent=changed?'Inputs changed. This is the previous hatchling; hatch again for the current inputs.':'';
+}
+function updateParent(k,status=''){
+ let g=parents[k];selects[k].forEach((e,i)=>e.value=String(g[i]));by(k+'-current').textContent=m.encode(g);by(k+'-code').value=m.encode(g);draw(by(k+'-preview'),g,parentTitle(k));by(k+'-status').textContent=status;markStale();
+}
+function applyParent(k){
+ try{parents[k]=m.decode(by(k+'-code').value.trim());updateParent(k,'Code applied.')}catch{by(k+'-status').textContent='Invalid code. Six digits; allowed ranges 0–3, 0–3, 0–2, 0–3, 0–2, 0–5.'}
+}
+function download(g){
+ const code=m.encode(g),url=URL.createObjectURL(new Blob([m.svg(g,8)],{type:'image/svg+xml'})),a=make('a');
+ a.href=url;a.download='mosskin-'+code+'.svg';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+for(const k of ['a','b']){
+ m.GENES.forEach((gene,i)=>{let box=make('div');box.className='trait';let id=k+'-gene-'+i,label=make('label',gene.name[0].toUpperCase()+gene.name.slice(1));label.htmlFor=id;let select=make('select');select.id=id;gene.values.forEach((v,j)=>{let opt=make('option',v);opt.value=String(j);select.append(opt)});select.addEventListener('change',()=>{let g=[...parents[k]];g[i]=Number(select.value);parents[k]=g;updateParent(k,'Trait updated.')});box.append(label,select);by(k+'-traits').append(box);selects[k].push(select)});
+ by(k+'-import').addEventListener('click',()=>applyParent(k));
+ by(k+'-code').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyParent(k)}});
+ by(k+'-download').addEventListener('click',()=>download(parents[k]));updateParent(k);
+}
+function readSeed(report=true){let s=by('seed').value.trim();if(!/^\d+$/.test(s)||Number(s)>0xffffffff){if(report)by('hatch-status').textContent='Use a whole decimal seed from 0 to 4294967295.';return null}return Number(s)}
+function hatch(next=false){
+ let seed=readSeed();if(seed===null){by('seed').focus();return}
+ if(next){seed=(seed+1)>>>0;by('seed').value=String(seed)}
+ const mutate=by('mutate').checked,a=m.encode(parents.a),b=m.encode(parents.b),result=m.breed(parents.a,parents.b,seed,mutate);
+ child={a,b,seed,mutate,...result};showChild();by('hatch-status').textContent='Hatched '+m.encode(child.genome)+' from seed '+seed+'.';
+}
+function showChild(){
+ const g=child.genome,code=m.encode(g);draw(by('child-preview'),g,'Hatchling');by('child-code').textContent=code;by('receipt-head').textContent='A '+child.a+' × B '+child.b+' · seed '+child.seed+(child.mutate?' · one mutation':' · no mutation');by('receipt').replaceChildren();
+ m.GENES.forEach((gene,i)=>{const changed=child.mutation?.index===i,li=make('li');if(changed)li.className='changed';li.textContent=gene.name+': '+gene.values[g[i]]+' · from '+(child.sources[i]?'B':'A')+(changed?' ('+gene.values[child.inherited[i]]+' → '+gene.values[g[i]]+')':'');by('receipt').append(li)});markStale();updateSave();
+}
+function key(c){return [c.a,c.b,c.seed,c.mutate].join('/')}
+function updateSave(){by('save').disabled=shelf.length>=12||shelf.some(c=>key(c)===key(child));by('save').textContent=shelf.some(c=>key(c)===key(child))?'Specimen kept':shelf.length>=12?'Shelf full':'Keep specimen'}
+function setParent(k,g){parents[k]=[...g];updateParent(k,'Specimen loaded.')}
+function save(){
+ if(shelf.length>=12||shelf.some(c=>key(c)===key(child)))return;
+ shelf.push(child);by('shelf-status').textContent='Kept specimen '+m.encode(child.genome)+'.';renderShelf();
+}
+function renderShelf(){
+ by('shelf').replaceChildren();by('shelf-count').textContent=shelf.length+'/12';
+ for(const c of shelf){let card=make('article');card.className='shelf-item';let canvas=make('canvas');canvas.width=canvas.height=32;canvas.setAttribute('role','img');draw(canvas,c.genome,'Saved specimen');let code=make('h3',m.encode(c.genome));let info=make('p','A '+c.a+' × B '+c.b+' · '+c.seed+(c.mutate?' · mutated':''));info.className='sub';let actions=make('div');actions.className='line';for(const [label,action] of [['Use as A',()=>setParent('a',c.genome)],['Use as B',()=>setParent('b',c.genome)],['SVG',()=>download(c.genome)],['Remove',()=>{shelf=shelf.filter(x=>x!==c);by('shelf-status').textContent='Removed '+m.encode(c.genome)+'.';renderShelf();by('save').focus()}]]){let button=make('button',label);button.type='button';button.addEventListener('click',action);actions.append(button)}card.append(canvas,code,info,actions);by('shelf').append(card)}
+ if(!shelf.length)by('shelf').append(make('p','No specimens kept yet.'));
+ updateSave();
+}
+by('hatch').addEventListener('click',()=>hatch());by('next').addEventListener('click',()=>hatch(true));by('seed').addEventListener('input',markStale);by('mutate').addEventListener('change',markStale);
+by('seed').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();hatch()}});
+by('as-a').addEventListener('click',()=>setParent('a',child.genome));by('as-b').addEventListener('click',()=>setParent('b',child.genome));
+by('save').addEventListener('click',save);by('child-download').addEventListener('click',()=>download(child.genome));
+hatch();renderShelf();
+})();
+
+</script></body></html>

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "foyer",
+    "file": "foyer.png",
+    "project": "foyer.gpaint",
+    "alt": "A tilted gold IMPORTANT OBJECTS plaque on a wooden plinth. Stub is a tiny rectangular receipt, and Nettle is a moth with a coral hat.",
+    "rgba_sha256": "0741794d747a40e1dfa98152868561339f005127ef8d938c3e07c5beff1576ee",
+    "layers": [
+      "Background",
+      "Museum walls",
+      "Floor and plinth",
+      "Exhibit objects",
+      "Visitors",
+      "Wall label"
+    ]
+  },
+  {
+    "id": "map",
+    "file": "map.png",
+    "project": "map.gpaint",
+    "alt": "A folded map with unfinished roads, a pond and tiny house marks. Sedge the beetle carries two pencils while Nettle watches.",
+    "rgba_sha256": "5379b6c517de3a0e79ccd58e9333727642bafd4c239db1d1cc3bfed499666bca",
+    "layers": [
+      "Background",
+      "Museum walls",
+      "Floor and plinth",
+      "Exhibit objects",
+      "Visitors",
+      "Wall label"
+    ]
+  },
+  {
+    "id": "bell",
+    "file": "bell.png",
+    "project": "bell.gpaint",
+    "alt": "A polished brass doorbell without a door, next to Ferrule the green snail and Stub the receipt.",
+    "rgba_sha256": "ce024d0cf048a100f1e961e740a1cdc07dec0d96abb394ce1144d3b4a8880993",
+    "layers": [
+      "Background",
+      "Museum walls",
+      "Floor and plinth",
+      "Exhibit objects",
+      "Visitors",
+      "Wall label"
+    ]
+  },
+  {
+    "id": "cup",
+    "file": "cup.png",
+    "project": "cup.gpaint",
+    "alt": "An empty cream teacup with a small crack and a folded tea note. Pip wears a gold hat and stands beside Stub.",
+    "rgba_sha256": "944d5e902cd69d458e02a2c8fbc4672210b2bf68ed4bc2c7f10eae9d208cca50",
+    "layers": [
+      "Background",
+      "Museum walls",
+      "Floor and plinth",
+      "Exhibit objects",
+      "Visitors",
+      "Wall label"
+    ]
+  },
+  {
+    "id": "exit",
+    "file": "exit.png",
+    "project": "exit.gpaint",
+    "alt": "A gold EXIT sign above a doorway, four small plinths, Stub, Nettle and Ferrule in the museum hall.",
+    "rgba_sha256": "0440c5516c473c1db2e689dfb71c798149458d3c5d8c0d13cfc42ae9e00bf428",
+    "layers": [
+      "Background",
+      "Museum walls",
+      "Floor and plinth",
+      "Exhibit objects",
+      "Visitors",
+      "Wall label"
+    ]
+  }
+]

@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pond Pocket Pals · Postcard Press</title><style>
+:root{--ink:#193c3e;--paper:#f7f2de;--border:#9cac8f;--green:#365f52;--gold:#edbd72}
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top,#d8e4bd,#8eb3a0);color:var(--ink);margin:0;font:16px system-ui,sans-serif}main{max-width:1000px;padding:20px;margin:auto}h1{font:clamp(30px,6vw,46px) Georgia,serif;margin:9px 0}h2{font:25px Georgia,serif;margin:8px 0}p{line-height:1.45}.kicker{font-size:12px;color:#385c4e;font-weight:700;text-transform:uppercase;letter-spacing:.18em}button,textarea{font:inherit}button{background:#f4edd8;color:var(--ink);border:1px solid var(--border);border-radius:7px;padding:8px 11px;cursor:pointer;min-height:42px}button:focus-visible,textarea:focus-visible{outline:3px solid #b65d25;outline-offset:2px}button[aria-pressed=true]{color:white;background:var(--green);border-color:#24433a;font-weight:700}button:disabled{opacity:.45;cursor:default}.desk{display:grid;grid-template-columns:1.22fr 1fr;gap:16px;align-items:start}.paper{background:var(--paper);border:1px solid var(--border);border-radius:14px;padding:13px;box-shadow:0 7px 14px #43645233}.controls{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.pals{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pals button{display:flex;text-align:left;gap:5px;align-items:center;padding:5px;min-width:0}.pals img{width:32px;height:32px;image-rendering:pixelated;flex:none}.pals small{font-size:11px;display:block}.board{display:grid;grid-template-columns:32px repeat(4,minmax(0,1fr));gap:4px;margin-top:11px}.target{font-size:12px;text-align:center;align-self:center}.target b{display:block;font-size:15px}.tile{aspect-ratio:1;padding:2px;min-height:0;display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative;border:2px solid #ffffff75;color:#183234;font-size:clamp(9px,2vw,13px)}.tile .coord{position:absolute;top:2px;left:4px;font-size:10px}.tile .glyph{position:absolute;top:2px;right:4px;font-size:13px}.tile .name{max-width:100%;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile img{width:54%;height:auto;image-rendering:pixelated}.t0{background:#93c6ce}.t1{background:#aeb7b9}.t2{background:#b7cc9b}.t3{background:#eac1a9}.t4{background:#ebd48d}.hint{font-size:14px;color:#456356}textarea{padding:8px;width:100%;min-height:105px;border:1px solid var(--border);background:#fffdf3;color:var(--ink);font:12px ui-monospace,monospace;resize:vertical}#status{background:#e0e6c9;border-radius:7px;padding:10px;min-height:44px;font-weight:600}#proof{background:#e9ebd3;border-radius:7px;padding:10px}ol{padding-left:22px}li{padding:3px 0}.mode{font-weight:700}.hide{display:none!important}@media(max-width:690px){main{padding:10px}.desk{grid-template-columns:1fr}.paper{padding:9px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body><main><div class="kicker">Pocket Pals Field Station · custom cards</div><h1>Postcard Press</h1><p>Design a garden photograph, then let the press find the fewest true spatial clues that make the photo uniquely reconstructible. Try your own postcard in the play tray, or export the clue-only JSON to a friend.</p><div class="controls"><button id="designTab" aria-pressed="true">Design photo</button><button id="playTab" aria-pressed="false" disabled>Play postcard</button><button id="example">Load example</button></div><div class="desk"><section class="paper"><h2 id="modeTitle">Design photo</h2><p class="hint" id="hint">Choose a brush or a pal. Paint terrain, then place all four pals on compatible squares.</p><div id="brushPanel"><div class="controls"><button id="brushMode" aria-pressed="false">Paint terrain</button><button id="palMode" aria-pressed="true">Place pals</button></div><div class="controls" id="brushes"></div></div><div id="pals" class="pals"></div><div id="board" class="board" role="group" aria-label="Four by four garden"></div>
+<div class="controls"><button id="return">Return selected pal</button><button id="clear">Clear pals</button><button id="undo">Undo</button></div><p id="status" role="status">Load a photo or build your own.</p></section><aside class="paper"><h2>Clue printing desk</h2><p id="proof">Place all four pals before printing.</p><ol id="clues"></ol><div class="controls"><button id="print">Find minimum clues</button><button id="play" disabled>Play this card</button><button id="check" class="hide">Check solution</button></div><label for="json">Clue-only postcard JSON</label><textarea id="json" spellcheck="false" placeholder="Find clues, or paste a postcard here."></textarea><div class="controls"><button id="import">Import &amp; play</button><button id="revealCount" class="hide" aria-pressed="false">Show candidate count</button></div><p id="count" aria-live="polite"></p><p class="hint">North is the top row; west the left column. The clue language includes north, west, same row, same column, orthogonal neighbours and immediate diagonal neighbours. Only uniquely solvable postcards may be played.</p></aside></div></main><script>const EXAMPLE={"grid": [1, 1, 4, 2, 2, 4, 4, 3, 0, 2, 0, 1, 0, 3, 0, 3], "solution": [0, 7, 13, 10]};const SPRITES=["data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAlUlEQVR4nGNgoCVQt3X7D8Jka366PQGMiTYEZiMMIxuAjHFqXn5uGgqGaUYXxzAEWdHXZwfBGKYQJocsjmEIui2KZvZgumprDRgjixHlChhGNgCvZpgByIphmtENAbFxGgAKNJgGkJOxsXFGK8wFyBikEVkzDBM0AN3P6N6ivgHYnI9LM1GGoCddGMbrBZgh+DIONnkAgK6ICk9fPmAAAAAASUVORK5CYII=", "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAh0lEQVR4nGNgGJLAwtH7P9kaQVjTzO4/VkNgCtAxTA6m8cnGfEwDQAIxc2ZjxTCDYBpxGvD90W4wJtkAEGd1biBOjGwQSDNBA2AakMVgXiRoALJmZENAmkB8UECSbABMDGY71mjEZQjMdnSM4QKYBEwTKDZwacYZjcgG4cN4kzKu1IieMqkGAGK8WZHAhR/oAAAAAElFTkSuQmCC", "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAmklEQVR4nGNgwAJsbEP/EyOGFYAUnljR9B9ZAzYxvAYga0BnE9TcmtmLohFZM0wOr2YYhmmGYWQ5DEPQNYOwqZ4LXDOIjS6PYgjMgPcHs8AYlwuQ5bEaAFOEzwC8LsCmEVdYYDXg+9srKIpBfGxiOAMSpgCX7TA5rFGJHO+EMNEGwEKdKAPQDYGlPmypEqtmZENw5UaicyQpAACk55DE3lNAbgAAAABJRU5ErkJggg==", "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAgUlEQVR4nGNgoCWw9LD7D8Ika4DhyiN7wBhdHKfmvlUZKBhmALo4VkNgBtx5uR6M0Q1AFsdqCDYX4MMUGYA3HGAY2bkgNsFAJNYVRBtg7GSBlU17FyDHO8hmZNthiYqgC7Z1JYExTCMyn6ABMMW4MMG8gWwILNqI1oxsCLJifPEPAKchVuj5V0CgAAAAAElFTkSuQmCC"];</script><script>'use strict';
+const affinity=[[0,1],[2,3],[3,4],[0,2]];
+const terrain=['Puddle','Stone','Leaf','Cup','Lamp'];
+const palNames=['Rillcap','Cupwinkle','Wickflutter','Siltseed'];
+const coord=n=>String.fromCharCode(65+n%4)+(1+Math.floor(n/4));
+const tally=(p,axis)=>Array.from({length:4},(_,i)=>p.filter(x=>x>=0&&(axis===0?Math.floor(x/4):x%4)===i).length);
+const same=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
+function relation(p,[t,a,b]){
+ if(p[a]<0||p[b]<0)return null;
+ const ar=p[a]>>2,ac=p[a]%4,br=p[b]>>2,bc=p[b]%4;
+ return ({north:ar<br,west:ac<bc,row:ar===br,column:ac===bc,adjacent:Math.abs(ar-br)+Math.abs(ac-bc)===1,diagonal:Math.abs(ar-br)===1&&Math.abs(ac-bc)===1})[t];
+}
+function valid(card,p){
+ return Array.isArray(p)&&p.length===4&&p.every((x,i)=>Number.isInteger(x)&&x>=-1&&x<16&&(x<0||affinity[i].includes(card.grid[x])))&&new Set(p.filter(x=>x>=0)).size===p.filter(x=>x>=0).length;
+}
+function solutions(card,partial=[-1,-1,-1,-1],clues=card.clues){
+ if(!valid(card,partial))return [];
+ const out=[],p=partial.slice();
+ function rec(i){
+   if(i===4){if(same(tally(p,0),card.rows)&&same(tally(p,1),card.cols)&&clues.every(c=>relation(p,c)))out.push(p.slice());return;}
+   if(p[i]>=0){rec(i+1);return;}
+   for(let n=0;n<16;n++)if(!p.includes(n)&&affinity[i].includes(card.grid[n])){
+     p[i]=n;if(tally(p,0).every((v,k)=>v<=card.rows[k])&&tally(p,1).every((v,k)=>v<=card.cols[k])&&clues.every(c=>relation(p,c)!==false))rec(i+1);p[i]=-1;
+   }
+ }
+ rec(0);return out;
+}
+function place(card,p,who,cell){
+ if(!valid(card,p)||!Number.isInteger(who)||who<0||who>3||!Number.isInteger(cell)||cell< -1||cell>=16)return null;
+ if(cell!==-1&&(!affinity[who].includes(card.grid[cell])||p.some((x,i)=>i!==who&&x===cell)))return null;
+ const q=p.slice();q[who]=cell;return q;
+}
+const won=(card,p)=>valid(card,p)&&p.every(x=>x>=0)&&same(tally(p,0),card.rows)&&same(tally(p,1),card.cols)&&card.clues.every(c=>relation(p,c));
+const textClue=([t,a,b])=>palNames[a]+({north:' is north of ',west:' is west of ',row:' is in the same row as ',column:' is in the same column as ',adjacent:' is orthogonally next to ',diagonal:' is exactly one row and one column away from '})[t]+palNames[b]+'.';
+if(typeof module!=='undefined')module.exports={affinity,terrain,palNames,coord,tally,relation,valid,solutions,place,won,textClue};
+</script><script>'use strict';
+const kinds=['north','west','row','column','adjacent','diagonal'];
+function validGrid(g){return Array.isArray(g)&&g.length===16&&g.every(x=>Number.isInteger(x)&&x>=0&&x<terrain.length);}
+function cardFromTarget(grid,p){
+ if(!validGrid(grid)||!valid({grid},p)||p.includes(-1))return null;
+ return {grid:grid.slice(),rows:tally(p,0),cols:tally(p,1),clues:[]};
+}
+function allTrueClues(target){
+ const clues=[];
+ for(const kind of kinds)for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  if(i===j||(!['north','west'].includes(kind)&&i>j))continue;
+  const c=[kind,i,j];if(relation(target,c))clues.push(c);
+ }
+ return clues;
+}
+// Choose a smallest set of advertised true clues. Each clue must eliminate
+// at least one alternative. Equal-size sets use stable relation/index order.
+function minimize(grid,target){
+ const card=cardFromTarget(grid,target);if(!card)return null;
+ const base=solutions(card),others=base.filter(s=>!same(s,target)),clues=allTrueClues(target);
+ if(!others.length)return {card,base:base.length,minimum:0,remaining:1};
+ const dead=clues.map(c=>others.map((p,i)=>relation(p,c)?0n:1n<<BigInt(i)).reduce((a,b)=>a|b,0n));
+ const full=(1n<<BigInt(others.length))-1n;
+ if(dead.reduce((a,b)=>a|b,0n)!==full)return {card,base:base.length,minimum:null,remaining:base.length};
+ function search(start,left,mask,seq){
+  if(mask===full)return seq;
+  if(!left||clues.length-start<left)return null;
+  let available=mask;for(let i=start;i<dead.length;i++)available|=dead[i];if(available!==full)return null;
+  for(let i=start;i<=dead.length-left;i++){
+   const n=mask|dead[i];if(n===mask)continue;
+   const hit=search(i+1,left-1,n,[...seq,i]);if(hit)return hit;
+  }
+  return null;
+ }
+ for(let k=1;k<=clues.length;k++){
+  const seq=search(0,k,0n,[]);
+  if(seq){card.clues=seq.map(i=>clues[i]);return {card,base:base.length,minimum:k,remaining:solutions(card).length};}
+ }
+ throw Error('cover invariant');
+}
+function parseCard(raw){
+ let c;try{c=typeof raw==='string'?JSON.parse(raw):raw;}catch{return {error:'Invalid JSON.'};}
+ const ints=a=>Array.isArray(a)&&a.length===4&&a.every(n=>Number.isInteger(n)&&n>=0&&n<=4)&&a.reduce((x,y)=>x+y,0)===4;
+ if(!c||typeof c!=='object'||!validGrid(c.grid)||!ints(c.rows)||!ints(c.cols)||!Array.isArray(c.clues)||c.clues.length>42||!c.clues.every(x=>Array.isArray(x)&&x.length===3&&kinds.includes(x[0])&&x.slice(1).every(i=>Number.isInteger(i)&&i>=0&&i<4)&&x[1]!==x[2]))return {error:'Card fields or clue values are invalid.'};
+ const card={grid:c.grid.slice(),rows:c.rows.slice(),cols:c.cols.slice(),clues:c.clues.map(x=>x.slice())};
+ const n=solutions(card).length;return n===1?{card}:{error:n===0?'No valid placement.':n+' placements remain; a postcard must have one answer.'};
+}
+function paint(grid,p,cell,value){
+ if(!validGrid(grid)||!valid({grid},p)||!Number.isInteger(cell)||cell<0||cell>=16||!Number.isInteger(value)||value<0||value>=terrain.length)return null;
+ const g=grid.slice();g[cell]=value;
+ // If the terrain changes under a pal, leave the design untouched rather than silently remove it.
+ return valid({grid:g},p)?g:null;
+}
+if(typeof module!=='undefined') module.exports={validGrid,cardFromTarget,allTrueClues,minimize,parseCard,paint};
+</script><script>'use strict';
+const $=x=>document.getElementById(x);
+let g=EXAMPLE.grid.slice(),photo=EXAMPLE.solution.slice(),designHistory=[],playHistory=[],playing=false,current=null,attempt=[-1,-1,-1,-1],selected=0,brush=0,painting=false,printed=null,reveal=false;
+const glyphs=['≈','◆','❧','▱','✦'];
+const st=()=>playing?attempt:photo, grid=()=>playing?current.grid:g;
+const setStatus=s=>$('status').textContent=s;
+function invalidate(){printed=null;$('json').value='';}
+function render(){
+ const map=grid(),p=st(),r=playing?current.rows:tally(p,0),c=playing?current.cols:tally(p,1),ar=tally(p,0),ac=tally(p,1);
+ $('designTab').setAttribute('aria-pressed',String(!playing));$('playTab').setAttribute('aria-pressed',String(playing));$('playTab').disabled=!current;
+ $('brushPanel').classList.toggle('hide',playing);$('brushMode').setAttribute('aria-pressed',String(painting));$('palMode').setAttribute('aria-pressed',String(!painting));
+ $('modeTitle').textContent=playing?'Rebuild postcard':'Design photo';$('hint').textContent=playing?'Choose a pal and square. Match all the printed totals and spatial clues.':'Choose a brush or a pal. Paint terrain, then place all four pals on compatible squares.';
+ $('brushes').innerHTML=terrain.map((n,i)=>'<button data-brush="'+i+'" aria-pressed="'+(painting&&brush===i)+'">'+glyphs[i]+' '+n+'</button>').join('');
+ $('pals').innerHTML=palNames.map((n,i)=>'<button data-pal="'+i+'" aria-pressed="'+((playing||!painting)&&selected===i)+'"><img alt="" src="'+SPRITES[i]+'"><span><b>'+n+'</b><small>'+affinity[i].map(k=>terrain[k]).join(' / ')+' · '+(p[i]<0?'Tray':coord(p[i]))+'</small></span></button>').join('');
+ let board='<div class="target">N ↑</div>'+c.map((v,i)=>'<div class="target">'+String.fromCharCode(65+i)+'<b>'+(playing?ac[i]+'/':'')+v+'</b></div>').join('');
+ for(let y=0;y<4;y++){board+='<div class="target">'+(y+1)+'<b>'+(playing?ar[y]+'/':'')+r[y]+'</b></div>';for(let x=0;x<4;x++){
+  const n=y*4+x,k=map[n],i=p.indexOf(n);board+='<button data-cell="'+n+'" class="tile t'+k+'" aria-label="'+coord(n)+', '+terrain[k]+', '+(i<0?'empty':palNames[i])+'"><span class="coord">'+coord(n)+'</span><span class="glyph" aria-hidden="true">'+glyphs[k]+'</span>'+(i<0?'':'<img alt="" src="'+SPRITES[i]+'">')+'<span class="name">'+(i<0?terrain[k]:palNames[i])+'</span></button>';
+ }}
+ $('board').innerHTML=board;
+ $('undo').disabled=!(playing?playHistory:designHistory).length;$('return').disabled=p[selected]<0;$('print').disabled=playing||photo.includes(-1);$('play').disabled=playing||!printed||printed.remaining!==1;$('check').classList.toggle('hide',!playing);$('revealCount').classList.toggle('hide',!playing);$('revealCount').setAttribute('aria-pressed',String(reveal));
+ const card=playing?current:printed?.card;
+ $('proof').textContent=playing?'Reconstruct the photo from these clues.':!printed?(photo.includes(-1)?'Place all four pals before printing.':'Ready to find minimum clues.'):printed.minimum===null?'No distinguishing clue set in this language.':printed.base+' possible photos before named clues. '+printed.minimum+' named clues suffice; '+printed.remaining+' possibility remains.';
+ $('clues').innerHTML=(card?.clues||[]).map(c=>'<li>'+textClue(c)+'</li>').join('');
+ const count=playing&&reveal?solutions(current,p).length:null;$('count').textContent=count===null?'':count===1?'1 compatible photo remains.':count+' compatible photos remain.';
+}
+const focus=(kind,i)=>document.querySelector('[data-'+kind+'="'+i+'"]')?.focus();
+function snapshot(){designHistory.push({g:g.slice(),photo:photo.slice()});}
+function move(n){
+ if(!playing&&painting&&n>=0){
+  const q=paint(g,photo,n,brush);if(!q){setStatus('Return that pal first; the new terrain would not suit it.');return;}
+  if(same(q,g)){setStatus('Already painted that terrain.');return;}
+  snapshot();g=q;invalidate();setStatus(coord(n)+' painted '+terrain[brush]+'.');
+ }else{
+  const q=place({grid:grid()},st(),selected,n);if(!q){setStatus('That square is occupied or does not suit '+palNames[selected]+'.');return;}
+  if(same(q,st()))return;
+  if(playing){playHistory.push(attempt.slice());attempt=q;}else{snapshot();photo=q;invalidate();}
+  setStatus(playing&&won(current,attempt)?'Postcard solved!':n<0?palNames[selected]+' returned to the tray.':palNames[selected]+' placed at '+coord(n)+'.');
+ }
+ render();n>=0?focus('cell',n):focus('pal',selected);
+}
+function start(c){current=c;playing=true;attempt=[-1,-1,-1,-1];playHistory=[];reveal=false;setStatus('Rebuild the photograph.');render();}
+$('brushes').addEventListener('click',e=>{const b=e.target.closest('[data-brush]');if(!b)return;brush=+b.dataset.brush;painting=true;render();focus('brush',brush);});
+$('pals').addEventListener('click',e=>{const b=e.target.closest('[data-pal]');if(!b)return;selected=+b.dataset.pal;painting=false;render();focus('pal',selected);});
+$('board').addEventListener('click',e=>{const b=e.target.closest('[data-cell]');if(b)move(+b.dataset.cell);});
+$('board').addEventListener('keydown',e=>{const b=e.target.closest('[data-cell]');if(!b)return;const n=+b.dataset.cell;let q=({ArrowUp:n-4,ArrowDown:n+4,ArrowLeft:n%4?n-1:n,ArrowRight:n%4===3?n:n+1})[e.key];if(q!==undefined){e.preventDefault();if(q>=0&&q<16)focus('cell',q);}});
+$('brushMode').onclick=()=>{painting=true;render();};$('palMode').onclick=()=>{painting=false;render();};
+$('return').onclick=()=>move(-1);
+$('clear').onclick=()=>{if(playing){playHistory.push(attempt.slice());attempt=[-1,-1,-1,-1];}else{snapshot();photo=[-1,-1,-1,-1];invalidate();}setStatus('Pals returned to tray.');render();};
+$('undo').onclick=()=>{if(playing){if(playHistory.length)attempt=playHistory.pop();}else if(designHistory.length){let s=designHistory.pop();g=s.g;photo=s.photo;invalidate();}setStatus('Last change undone.');render();if($('undo').disabled)focus('pal',selected);};
+$('print').onclick=()=>{if(playing)return;printed=minimize(g,photo);if(!printed)return;$('json').value=printed.remaining===1?JSON.stringify(printed.card,null,2):'';setStatus(printed.minimum===null?'The photo is ambiguous.':'Minimum clue set printed.');render();};
+$('play').onclick=()=>{if(printed?.remaining===1)start(printed.card);};
+$('example').onclick=()=>{playing=false;g=EXAMPLE.grid.slice();photo=EXAMPLE.solution.slice();designHistory=[];painting=false;invalidate();setStatus('Example loaded. Find its minimum clues.');render();};
+$('designTab').onclick=()=>{playing=false;setStatus('Back to your photograph.');render();};
+$('playTab').onclick=()=>{if(current){playing=true;setStatus('Back to the play tray.');render();}};
+$('import').onclick=()=>{const r=parseCard($('json').value);if(r.error){setStatus(r.error);return;}start(r.card);};
+$('check').onclick=()=>{setStatus(won(current,attempt)?'Postcard solved!':attempt.includes(-1)?'Some pals are not placed.':'Some counts or clues disagree.');};
+$('revealCount').onclick=()=>{reveal=!reveal;render();};
+render();
+</script></body></html>

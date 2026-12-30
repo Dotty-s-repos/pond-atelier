@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Just after the shower",
+    "story": "The three puddles glimmered in the garden path. Moss brought an umbrella.",
+    "dialogue": "MOSS: Not for me.",
+    "alt": "A green frog holds a folded coral umbrella on a rain-soaked path with three puddles.",
+    "file": "panel-1.png",
+    "project": "panel-1.gpaint",
+    "layers": [
+      "Background",
+      "Sky and weather",
+      "Garden and path",
+      "Three puddles",
+      "Frog and umbrella",
+      "Little visitors and moving air"
+    ],
+    "rgba": "73e665a37a92544f5eb76469a37063c4d680d80498913e1f65a40e7e1e1584ed"
+  },
+  {
+    "title": "The smallest roof",
+    "story": "Moss opened it over the middle puddle and planted its handle in the path.",
+    "dialogue": "MOSS: You can stay a little longer.",
+    "alt": "A large open coral umbrella shelters the middle blue puddle; the frog stands to the left, where rain is still falling.",
+    "file": "panel-2.png",
+    "project": "panel-2.gpaint",
+    "layers": [
+      "Background",
+      "Sky and weather",
+      "Garden and path",
+      "Three puddles",
+      "Frog and umbrella",
+      "Little visitors and moving air"
+    ],
+    "rgba": "83514ac23bf61febe9347e4ceb18cd539f620ca2fb72f15802bb9fc6da2fac0d"
+  },
+  {
+    "title": "A long sunny afternoon",
+    "story": "The two small puddles were gone. Under the umbrella there was still a small patch of blue.",
+    "dialogue": "MOSS: Good.",
+    "alt": "Sun shines above two dry oval marks. A smaller blue pool remains beneath the umbrella and a sitting frog looks toward it.",
+    "file": "panel-3.png",
+    "project": "panel-3.gpaint",
+    "layers": [
+      "Background",
+      "Sky and weather",
+      "Garden and path",
+      "Three puddles",
+      "Frog and umbrella",
+      "Little visitors and moving air"
+    ],
+    "rgba": "227743fbcead82d56bf42af96c176510c845b240e1af77c57d3a0bb8285e24e5"
+  },
+  {
+    "title": "A very small pond",
+    "story": "A dragonfly came first. Then three beetles arrived. Moss put up a sign.",
+    "dialogue": "POND — open while wet.",
+    "alt": "The same shaded puddle now has a hovering dragonfly, three little beetles and a wooden POND sign. Moss sits nearby.",
+    "file": "panel-4.png",
+    "project": "panel-4.gpaint",
+    "layers": [
+      "Background",
+      "Sky and weather",
+      "Garden and path",
+      "Three puddles",
+      "Frog and umbrella",
+      "Little visitors and moving air"
+    ],
+    "rgba": "c83a18f396a033b0feb9f2cc127e94289573f95e6a672c1fb81a70696c427a6f"
+  }
+]

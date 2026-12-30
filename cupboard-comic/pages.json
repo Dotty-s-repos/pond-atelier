@@ -1,0 +1,70 @@
+[
+  {
+    "title": "One empty, one closed",
+    "story": "Moss counted the open shelf: nothing. Then he put an identical label on the closed cupboard.",
+    "dialogue": "ZERO: Wait, I only counted the one with the open door.",
+    "alt": "A frog clerk stands between an empty open cupboard and a closed blue-green cupboard, both marked 0. A small red numeral zero with legs stands on the right.",
+    "file": "panel-1.png",
+    "project": "panel-1.gpaint",
+    "layers": [
+      "Background",
+      "Museum walls and flooring",
+      "Two display cupboards",
+      "Status signs",
+      "Characters",
+      "Small gestures and paperwork"
+    ],
+    "rgba": "8573d30f5f6d55aa66d3b24f32e4840f69f37ae9e64261a540143a6d94c9f783"
+  },
+  {
+    "title": "A remarkable prediction",
+    "story": "The zero refused to certify the contents of a cupboard it had never seen.",
+    "dialogue": "MOSS: You mean it might be empty?\nZERO: It also might not. I am a count, not a fortune teller.",
+    "alt": "The little red zero gestures at the closed cupboard while the puzzled frog looks on. Both cupboard signs still say 0.",
+    "file": "panel-2.png",
+    "project": "panel-2.gpaint",
+    "layers": [
+      "Background",
+      "Museum walls and flooring",
+      "Two display cupboards",
+      "Status signs",
+      "Characters",
+      "Small gestures and paperwork"
+    ],
+    "rgba": "e5e917680910a79b0c3614064cbc925dcc522cb4ee4e6902b8aa418df83ed077"
+  },
+  {
+    "title": "Different labels",
+    "story": "Moss wrote a different sign for the closed cupboard: PENDING. The other sign stayed.",
+    "dialogue": "MOSS: We can put something there without putting a number there.\nZERO: Exactly.",
+    "alt": "The left open cupboard stays marked 0. The closed right cupboard now reads PENDING in blue. The frog holds a small question-mark slip.",
+    "file": "panel-3.png",
+    "project": "panel-3.gpaint",
+    "layers": [
+      "Background",
+      "Museum walls and flooring",
+      "Two display cupboards",
+      "Status signs",
+      "Characters",
+      "Small gestures and paperwork"
+    ],
+    "rgba": "5ee8f71eb7804d385ab17293dacb5623bfc8669909c834704135cdc436a8b5c3"
+  },
+  {
+    "title": "An honest day’s nothing",
+    "story": "The clerk took a tea break. The zero sat beside the shelf it had actually counted.",
+    "dialogue": "ZERO: Finally, I am doing nothing in the right place.",
+    "alt": "The red zero stands by the known-empty shelf, the frog has a small teacup, and the other cupboard still has the PENDING sign.",
+    "file": "panel-4.png",
+    "project": "panel-4.gpaint",
+    "layers": [
+      "Background",
+      "Museum walls and flooring",
+      "Two display cupboards",
+      "Status signs",
+      "Characters",
+      "Small gestures and paperwork"
+    ],
+    "rgba": "cc82020eecff1152d6a21ad2db007cdf6d226a07b29f0f1526067441e3216e31"
+  }
+]

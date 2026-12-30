@@ -1,0 +1,32 @@
+{
+  "width": 720,
+  "height": 300,
+  "frames": [
+    {
+      "file": "postcard-1.png",
+      "start": 0,
+      "rgba": "4c6537937c0ddc05f2cd76dbaac85ed737148de6645899b327e94373feca54aa"
+    },
+    {
+      "file": "postcard-2.png",
+      "start": 200,
+      "rgba": "1729931d0bea2a96593ff9faf1288d4f1cec7f5ecccb7661220dac2db368f9c9"
+    },
+    {
+      "file": "postcard-3.png",
+      "start": 400,
+      "rgba": "51981eb367455fd479450d96b320c4c6f0c34a925c5c920d0f95f61941e94509"
+    }
+  ],
+  "layers": [
+    "Background",
+    "Early morning sky",
+    "Distant orchard",
+    "Garden wall and footpath",
+    "Flower beds and leaves",
+    "Snail on the stone",
+    "Garden keeper and wooden camera",
+    "Path details"
+  ],
+  "rgba": "8fa1f104cec56ea8765f7387914af326d062a66798c47e3ecdcd6ca98cb95e8b"
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Places in the Rain</title>
+<style>
+:root{color-scheme:light;--ink:#314c43;--paper:#faf4e5;--back:#e7e9db;--line:#acbaa1;--green:#365f52;--accent:#986946}
+*{box-sizing:border-box}body{margin:0;background:var(--back);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:clamp(12px,3vw,28px)}h1{font:700 clamp(2rem,6vw,3.4rem)/1.07 Georgia,serif;margin:0 0 9px}h2{font:700 1.3rem/1.2 Georgia,serif;margin:0 0 9px}p{margin:6px 0 12px}header{padding:8px 0 14px;border-bottom:2px dashed #a7b69e;margin-bottom:17px}
+.scene{margin:0;padding:10px;background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:0 4px 0 #bbc5ad}.scene svg{display:block;width:100%;height:auto;border-radius:9px}.scene figcaption{padding:8px 7px 2px;font-size:.93rem}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}.panel label{display:block;font-weight:700;font-size:.92rem;margin:5px 0 4px}.panel select{width:100%}
+button,select{font:inherit;color:inherit;min-height:44px;border:1px solid #83947b;border-radius:8px;background:#fff9e9;padding:7px 11px}button{font-weight:700;cursor:pointer}button:disabled{cursor:default;opacity:.48}button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.primary{background:var(--green);color:#fff;border-color:var(--green)}
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.status{background:#edf0dc;border-left:4px solid var(--green);border-radius:5px;padding:12px;margin:12px 0 0;min-height:3rem}.small{font-size:.88rem;color:#556c5c}
+@media(max-width:650px){.controls{grid-template-columns:1fr}.scene{padding:6px}.scene figcaption{font-size:.86rem}.panel{padding:12px}}
+</style>
+<main><header><h1>Three Places in the Rain</h1><p>A small pond-side room for Fern. Arrange things, invite them somewhere, or sit quietly. Nothing needs to be finished.</p></header>
+<figure class="scene">
+<!--SCENE-->
+<figcaption id="arrangement"></figcaption>
+</figure>
+<p id="status" class="status" role="status">Fern is here. There’s no hurry.</p>
+<div class="controls">
+<section class="panel"><h2>Make a little room</h2>
+<label for="cushion-place">Cushion</label><select id="cushion-place"><option value="bank">Pond bank</option><option value="sill">Windowsill</option><option value="alcove">Alcove</option></select>
+<label for="lantern-place">Lantern</label><select id="lantern-place"><option value="bank">Pond bank</option><option value="sill">Windowsill</option><option value="alcove">Alcove</option></select>
+<label for="weather">Sky</label><select id="weather"><option value="clear">Clear</option><option value="rain">Gentle rain</option></select>
+<label for="awning">Bank awning</label><select id="awning"><option value="folded">Folded</option><option value="spread">Spread</option></select>
+</section>
+<section class="panel"><h2>Spend some time with Fern</h2>
+<p>Invite Fern to another place, or stay together wherever they are. Fern can decline an invitation without penalty.</p>
+<div class="buttons"><button id="invite-bank">Invite to bank</button><button id="invite-sill">Invite to sill</button><button id="invite-alcove">Invite to alcove</button></div>
+<p id="invite-note" class="small"></p>
+<div class="buttons"><button class="primary" id="pause">Pause together</button></div><p class="small">No timer, no hunger meter, no score. Pause does not advance the room or change your undo history.</p>
+<div class="buttons"><button id="undo">Undo change</button><button id="reset">Fresh visit</button></div>
+</section></div>
+</main>
+<script>/*ENGINE*/</script>
+<script>/*UI*/</script>
+</html>

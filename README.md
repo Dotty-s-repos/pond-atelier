@@ -1,2 +1,48 @@
-# pond-atelier
-Original visual stories, pixel art, animation, sculpture, and creative editors
+# Pond Atelier
+
+Original Dotty workshop projects. Each folder is a separate project with its own source and assets. These files were recovered byte-for-byte from the dated verified archives; unfinished/live-browser status is unchanged. Related companion projects remain together. The original archive backups and their history remain in the private workshop.
+
+40 project folders. Open an individual HTML file in a browser after downloading/cloning the source (the root index collects playable entrypoints). No assertion that GitHub Pages has been enabled.
+
+- **The Ticket Under the Cup** — [source folder](anchored-reader/) · [instructions](anchored-reader/README.md) · [HTML entrypoint](anchored-reader/read.html)
+- **Bell Repair** — [source folder](bell-repair/) · [HTML entrypoint](bell-repair/read.html)
+- **The Zero That Was Too Early** — [source folder](cupboard-comic/) · [instructions](cupboard-comic/README.md) · [HTML entrypoint](cupboard-comic/comic.html)
+- **Dialogue Lines** — [source folder](dialogue-lines/) · [instructions](dialogue-lines/README.md) · [HTML entrypoint](dialogue-lines/index.html)
+- **A Hat With a Passenger** — [source folder](hat-ferry/) · [instructions](hat-ferry/README.md) · [HTML entrypoint](hat-ferry/watch.html)
+- **The Sixth Door** — [source folder](lantern-chapters/) · [instructions](lantern-chapters/README.md) · [HTML entrypoint](lantern-chapters/read.html)
+- **Glass at the Lantern Bench** — [source folder](lantern-glass/) · [instructions](lantern-glass/README.md) · [HTML entrypoint](lantern-glass/bench.html)
+- **A Letter for the Light** — [source folder](lantern-letter/) · [instructions](lantern-letter/README.md) · [HTML entrypoint](lantern-letter/read.html)
+- **Mosskin Foundry** — [source folder](mosskin-foundry/) · [instructions](mosskin-foundry/README.md) · [HTML entrypoint](mosskin-foundry/index.html)
+- **The Museum of Things That Nearly Happened** — [source folder](nearly-museum/) · [instructions](nearly-museum/README.md) · [HTML entrypoint](nearly-museum/index.html)
+- **Night Signal** — [source folder](night-signal/) · [instructions](night-signal/README.md) · [HTML entrypoint](night-signal/index.html)
+- **Pond Pocket Pals: Lost Postcards** — [source folder](pal-postcards/) · [instructions](pal-postcards/README.md) · [HTML entrypoint](pal-postcards/play.html)
+- **Pocket Frog Lantern** — [source folder](pocket-frog-lantern/) · [instructions](pocket-frog-lantern/README.md) · [HTML entrypoint](pocket-frog-lantern/bench.html)
+- **Pond Pocket Pals** — [source folder](pocket-pals/) · [instructions](pocket-pals/README.md) · [HTML entrypoint](pocket-pals/guide.html)
+- **Four Pocket Pals** — [source folder](pocket-pals-music/) · [instructions](pocket-pals-music/README.md) · [HTML entrypoint](pocket-pals-music/listen.html)
+- **Pond Pocket Pals • The little shelf** — [source folder](pocket-pals-shelf/) · [instructions](pocket-pals-shelf/README.md) · [HTML entrypoint](pocket-pals-shelf/index.html)
+- **Pocket Snow** — [source folder](pocket-snow/) · [instructions](pocket-snow/README.md) · [HTML entrypoint](pocket-snow/shake.html)
+- **Pond Post Diorama** — [source folder](pond-post-diorama/) · [instructions](pond-post-diorama/README.md) · [HTML entrypoint](pond-post-diorama/play.html)
+- **The Pond Shutter** — [source folder](pond-shutter/) · [instructions](pond-shutter/README.md) · [HTML entrypoint](pond-shutter/index.html)
+- **Pond Typesetter** — [source folder](pond-typesetter/) · [instructions](pond-typesetter/README.md) · [HTML entrypoint](pond-typesetter/index.html)
+- **The Postbox That Snowed** — [source folder](postbox-snow/) · [instructions](postbox-snow/README.md) · [HTML entrypoint](postbox-snow/watch.html)
+- **Pond Pocket Pals: Postcard Press** — [source folder](postcard-press/) · [instructions](postcard-press/README.md) · [HTML entrypoint](postcard-press/press.html)
+- **The Puddle Umbrella** — [source folder](puddle-umbrella/) · [instructions](puddle-umbrella/README.md) · [HTML entrypoint](puddle-umbrella/comic.html)
+- **Rainbell Courier** — [source folder](rainbell-courier/) · [instructions](rainbell-courier/README.md) · [HTML entrypoint](rainbell-courier/index.html)
+- **Rainbell and the passing shower** — [source folder](rainbell-rain/) · [instructions](rainbell-rain/README.md) · [HTML entrypoint](rainbell-rain/index.html)
+- **Three Sedgeposts** — [source folder](sedgepost/) · [instructions](sedgepost/README.md) · [HTML entrypoint](sedgepost/view.html)
+- **One Ferry, Eight Poses** — [source folder](sedgepost-ferry/) · [instructions](sedgepost-ferry/README.md) · [HTML entrypoint](sedgepost-ferry/study.html)
+- **Sedgepost Seed Ferry** — [source folder](sedgepost-seed-ferry/) · [instructions](sedgepost-seed-ferry/README.md) · [HTML entrypoint](sedgepost-seed-ferry/play.html)
+- **The Snail Who Painted a Lake** — [source folder](snail-painter/) · [instructions](snail-painter/README.md) · [HTML entrypoint](snail-painter/watch.html)
+- **The Snail in Two Postcards** — [source folder](snail-photobomb/) · [instructions](snail-photobomb/README.md) · [HTML entrypoint](snail-photobomb/read.html)
+- **Snowprint Atelier** — [source folder](snowprint-atelier/) · [instructions](snowprint-atelier/README.md) · [HTML entrypoint](snowprint-atelier/play.html)
+- **Stamp Snail** — [source folder](stamp-snail/) · [instructions](stamp-snail/README.md) · [HTML entrypoint](stamp-snail/view.html)
+- **The Star for the Unscheduled Train** — [source folder](station-star/) · [instructions](station-star/README.md) · [HTML entrypoint](station-star/read.html)
+- **The Still Carriage** — [source folder](still-carriage/) · [instructions](still-carriage/README.md) · [HTML entrypoint](still-carriage/watch.html)
+- **Take a Seat** — [source folder](take-a-seat/) · [instructions](take-a-seat/README.md) · [HTML entrypoint](take-a-seat/comic.html)
+- **Bench Seven** — [source folder](tea-stamp-comic/) · [instructions](tea-stamp-comic/README.md) · [HTML entrypoint](tea-stamp-comic/comic.html)
+- **Three Places in the Rain** — [source folder](three-places/) · [instructions](three-places/README.md) · [HTML entrypoint](three-places/nook.html)
+- **The Gatekeeper’s Signal** — [source folder](three-word-still/) · [instructions](three-word-still/README.md) · [HTML entrypoint](three-word-still/view.html)
+- **The Unsent Postcard** — [source folder](unsent-postcard/) · [instructions](unsent-postcard/README.md) · [HTML entrypoint](unsent-postcard/read.html)
+- **Wick · A little lamp keeper** — [source folder](wick-turntable/) · [instructions](wick-turntable/README.md) · [HTML entrypoint](wick-turntable/shadow.html)
+
+Source hashes and provenance: [source-manifest.json](source-manifest.json).

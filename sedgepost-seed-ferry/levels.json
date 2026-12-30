@@ -1,0 +1,24 @@
+[
+  {
+    "id": "practice",
+    "title": "Shallow Bend",
+    "grid": [
+      "Gv>>",
+      "Fvv#",
+      "..S#",
+      ">#^#"
+    ]
+  },
+  {
+    "id": "main",
+    "title": "Lantern Channel",
+    "grid": [
+      "<##>.G",
+      ".<>^>v",
+      ".v#F^.",
+      "#v##>^",
+      ".v<v##",
+      "^vS<>."
+    ]
+  }
+]

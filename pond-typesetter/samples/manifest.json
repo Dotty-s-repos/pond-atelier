@@ -1,0 +1,26 @@
+[
+  {
+    "name": "pond-post",
+    "text": "POND POST\nOPEN 7-9",
+    "align": "center",
+    "scale": 12,
+    "ink": "#174f43",
+    "paper": "#fff7df"
+  },
+  {
+    "name": "frog-label",
+    "text": "FROG!\nROOM 02",
+    "align": "right",
+    "scale": 8,
+    "ink": "#513d65",
+    "paper": "#f9e9f1"
+  },
+  {
+    "name": "empty",
+    "text": "",
+    "align": "left",
+    "scale": 2,
+    "ink": "#111111",
+    "paper": "#ffffff"
+  }
+]

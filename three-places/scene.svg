@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="scene-title scene-desc">
+<title id="scene-title">Three places in the rain</title>
+<desc id="scene-desc">A pond, a broad windowsill and an alcove. Fern and the cushion are on the sill; a lantern is in the alcove. The sky is clear and the bank awning is folded.</desc>
+<defs>
+ <linearGradient id="sky-clear" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cfdfcf"/><stop offset="1" stop-color="#f4ddb0"/></linearGradient>
+ <linearGradient id="sky-rain" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#819da3"/><stop offset="1" stop-color="#bfd0c1"/></linearGradient>
+ <radialGradient id="lamp-glow"><stop stop-color="#ffdc86" stop-opacity=".49"/><stop offset="1" stop-color="#ffdc86" stop-opacity="0"/></radialGradient>
+ <pattern id="floor" width="70" height="40" patternUnits="userSpaceOnUse"><path d="M0 0H70M0 40H70M31 0V40" fill="none" stroke="#8e715b" stroke-opacity=".24" stroke-width="1.5"/></pattern>
+ <pattern id="linen" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 4H9M4 0V9" stroke="#f6dfc2" stroke-opacity=".22" stroke-width=".7"/></pattern>
+ <clipPath id="outside"><rect x="10" y="10" width="299" height="382" rx="17"/></clipPath>
+ <clipPath id="window"><path d="M356 60Q450 30 544 60V235H356Z"/></clipPath>
+ <g id="pond"><path d="M10 209Q70 191 135 207T310 208V386H10Z" fill="#6d9c94"/><path d="M14 238Q75 225 126 242T305 239M14 278Q75 262 126 280T305 279M26 353Q70 340 110 354M145 366Q215 350 286 365" fill="none" stroke="#c4d6bd" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+ <ellipse cx="52" cy="255" rx="31" ry="12" fill="#a4bc84"/><path d="M52 255l30-5-9 12Z" fill="#6d9c94"/><ellipse cx="102" cy="362" rx="33" ry="11" fill="#a4bc84"/><path d="M102 362l27-6-8 13Z" fill="#6d9c94"/>
+ <ellipse cx="251" cy="243" rx="31" ry="12" fill="#a4bc84"/><path d="M251 243l30-5-9 12Z" fill="#6d9c94"/></g>
+</defs>
+<rect x="0" y="0" width="900" height="420" rx="21" fill="#e6d9bd"/>
+<!-- Outdoor bank -->
+<g clip-path="url(#outside)">
+ <rect id="bank-sky" x="10" y="10" width="299" height="382" fill="url(#sky-clear)"/>
+ <circle cx="244" cy="77" r="32" fill="#ffe4a7" id="sun"/>
+ <path d="M10 180Q43 115 93 160Q128 100 166 143Q218 89 310 163L310 235H10Z" fill="#9db59e"/>
+ <path d="M10 207Q53 144 111 189Q186 128 236 179Q278 155 310 182L310 234H10Z" fill="#789c88"/>
+ <use href="#pond"/>
+ <path d="M10 329Q73 313 100 284Q158 263 206 284Q275 309 310 299V392H10Z" fill="#d8bf8d" stroke="#8a936f" stroke-width="2"/>
+ <path d="M10 346Q60 334 90 310M199 312Q248 340 308 321" fill="none" stroke="#b7a478" stroke-width="3" stroke-linecap="round"/>
+ <g stroke="#517660" stroke-linecap="round" stroke-width="3" fill="none"><path d="M23 323q-15-33 5-56M28 321q15-33 5-51M51 318q-8-28 9-39M280 327q-16-31-8-54M285 327q14-22 12-38"/></g>
+ <g fill="#bd875a"><ellipse cx="25" cy="265" rx="4" ry="10"/><ellipse cx="34" cy="270" rx="4" ry="10"/><ellipse cx="61" cy="279" rx="4" ry="10"/><ellipse cx="271" cy="273" rx="4" ry="10"/></g>
+ <g id="rain-lines" display="none" stroke="#edf5e9" stroke-width="2" stroke-linecap="round" opacity=".76"><path d="M40 38l-7 24m41-3l-7 24m37-37l-7 24m51 0l-7 24m41-43l-7 24m55-4l-7 24m46-46l-7 24m24 76l-7 24M38 125l-7 24m46-18l-7 24m40-5l-7 24m43-45l-7 24m42-5l-7 24m50-22l-7 24m-95 34l-7 24m-57 21l-7 24m133-64l-7 24m72-7l-7 24m-43 74l-7 24m-168-63l-7 24"/></g>
+ <g stroke="#725641" stroke-width="6" stroke-linecap="round"><path d="M89 305V162M230 305V162"/></g>
+ <g id="awning-spread" display="none"><path d="M76 161L105 116H217L243 161Z" fill="#b97160" stroke="#725641" stroke-width="3"/><path d="M108 117h23l-19 44H88Zm63 0h23l18 44h-24Z" fill="#f0d6a5"/><path d="M76 161q8 19 21 0q13 19 26 0q13 19 26 0q13 19 26 0q13 19 26 0q13 19 25 0q8 14 17 0" fill="#c98c72" stroke="#725641" stroke-width="2"/></g>
+ <g id="awning-folded"><rect x="76" y="150" width="167" height="19" rx="8" fill="#b97160" stroke="#725641" stroke-width="3"/><path d="M88 151v16M123 151v16M158 151v16M193 151v16M227 151v16" stroke="#f0d6a5" stroke-width="4" opacity=".7"/></g>
+ <ellipse cx="160" cy="319" rx="80" ry="16" fill="#b7a478" opacity=".8"/>
+</g>
+<!-- Room with broad sill and little recessed alcove -->
+<rect x="320" y="10" width="570" height="382" rx="17" fill="#eadfc5"/>
+<path d="M320 325H890V392H320Z" fill="#bd9675"/><path d="M320 325H890V392H320Z" fill="url(#floor)"/>
+<path d="M325 325H885" stroke="#8e715b" stroke-width="4"/>
+<path d="M351 62Q450 27 549 62V236H351Z" fill="#7b6651" stroke="#6d5948" stroke-width="7"/>
+<g clip-path="url(#window)">
+ <rect id="window-sky" x="355" y="37" width="190" height="201" fill="url(#sky-clear)"/>
+ <circle id="window-sun" cx="501" cy="92" r="22" fill="#ffdf9b"/>
+ <path d="M355 178Q394 128 430 168Q469 116 545 174V237H355Z" fill="#98b49b"/>
+ <path d="M355 204Q407 181 451 207Q505 175 545 206V236H355Z" fill="#83aaa0"/>
+ <g id="window-rain" display="none" stroke="#e8f1e3" stroke-width="2.1" stroke-linecap="round"><path d="M374 63l-8 27m32-16l-8 27m47-37l-8 27m40-11l-8 27m45-19l-8 27m34-9l-7 27m-134 6l-8 27m41-11l-8 27m43-12l-8 27m51-40l-8 27"/></g>
+ </g>
+<path d="M450 47V235M353 147H548" stroke="#7b6651" stroke-width="7"/>
+<path d="M342 237H558L577 252H324Z" fill="#c49b75" stroke="#98795d" stroke-width="2"/>
+<path d="M324 252H577V339H324Z" fill="#ab8264" stroke="#98795d" stroke-width="2"/>
+<path d="M339 265H561V328H339Z" fill="#bd9975" stroke="#98795d" stroke-width="2"/>
+<path d="M348 275H552M348 318H552" stroke="#d6b693" stroke-width="2"/>
+<ellipse cx="450" cy="237" rx="76" ry="10" fill="#a88c68" opacity=".8"/>
+<path d="M612 291V151Q612 65 750 65Q874 65 874 151V291Z" fill="#9f7b66" stroke="#9a735d" stroke-width="9"/>
+<path d="M625 286V151Q625 84 750 84Q861 84 861 151V286Z" fill="#6d7770"/>
+<path d="M625 257Q737 221 861 258V286H625Z" fill="#899682"/>
+<path d="M601 285H885V324H601Z" fill="#ad8a68" stroke="#8f7358" stroke-width="2"/>
+<path d="M613 295H873" stroke="#d9b68a" stroke-width="3" stroke-linecap="round"/>
+<g fill="#d5bf96" opacity=".85"><rect x="633" y="110" width="39" height="51" rx="2" transform="rotate(-5 650 140)"/><circle cx="652" cy="130" r="8" fill="#b68b68"/><path d="M639 151l14-13 13 13Z" fill="#8fa68a"/></g>
+<g stroke="#b49375" stroke-width="3" fill="none" stroke-linecap="round"><path d="M835 102v26m-11-15h22"/></g>
+<ellipse cx="745" cy="286" rx="88" ry="11" fill="#8d765e" opacity=".8"/>
+<!-- Movable objects, unique instances. Positions updated from room state. -->
+<g id="lantern-light" transform="translate(814 243)"><ellipse rx="91" ry="78" fill="url(#lamp-glow)"/></g>
+<g id="cushion" transform="translate(450 237)"><path d="M-42 1Q-39-18-24-20Q0-16 24-20Q39-18 42 1Q44 10 29 12Q0 8-29 12Q-44 10-42 1Z" fill="#bb796d" stroke="#764f49" stroke-width="2"/><path d="M-40 1Q0-11 40 1Q45 13 28 14Q0 10-28 14Q-45 13-40 1Z" fill="#cc9a86"/><path d="M-42 1Q-39-18-24-20Q0-16 24-20Q39-18 42 1Q44 10 29 12Q0 8-29 12Q-44 10-42 1Z" fill="url(#linen)"/><path d="M-27 4q27-8 54 0" fill="none" stroke="#e9c3a5" stroke-width="2"/></g>
+<g id="fern" transform="translate(450 216)">
+ <ellipse cx="0" cy="25" rx="36" ry="7" fill="#4e6752" opacity=".27"/>
+ <path d="M-28 8Q-42 14-33 25Q-20 30-8 19M28 8Q42 14 33 25Q20 30 8 19" fill="#789d6a" stroke="#4b6854" stroke-width="2.5" stroke-linejoin="round"/>
+ <ellipse cy="6" rx="29" ry="24" fill="#91b678" stroke="#4b6854" stroke-width="2.5"/>
+ <ellipse cy="13" rx="18" ry="12" fill="#d3dca0"/>
+ <path d="M-24-10Q-32-32-16-35Q-5-36 0-24Q5-36 17-35Q32-31 24-10Q32 9 0 11Q-32 9-24-10Z" fill="#a7c584" stroke="#4b6854" stroke-width="2.5"/>
+ <ellipse cx="-16" cy="-24" rx="8.5" ry="9.5" fill="#f4e8b6"/><ellipse cx="16" cy="-24" rx="8.5" ry="9.5" fill="#f4e8b6"/>
+ <ellipse cx="-14" cy="-23" rx="3.5" ry="5" fill="#31473e"/><ellipse cx="14" cy="-23" rx="3.5" ry="5" fill="#31473e"/>
+ <circle cx="-15" cy="-25" r="1.3" fill="#fff9d9"/><circle cx="13" cy="-25" r="1.3" fill="#fff9d9"/>
+ <path d="M-8-2Q0 5 8-2" fill="none" stroke="#4b6854" stroke-width="2.5" stroke-linecap="round"/>
+ <ellipse cx="-20" cy="-4" rx="5" ry="3" fill="#d9ac89"/><ellipse cx="20" cy="-4" rx="5" ry="3" fill="#d9ac89"/>
+ <path d="M-6 12Q-11 17-9 22M6 12Q11 17 9 22" fill="none" stroke="#4b6854" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g id="lantern" transform="translate(814 278)">
+ <ellipse cx="0" cy="9" rx="14" ry="4" fill="#514c42" opacity=".4"/>
+ <path d="M-11-30H11L16 5H-16Z" fill="#f4d58e" stroke="#675847" stroke-width="2.5"/>
+ <path d="M-7-27H7L11 1H-11Z" fill="#ffe4a1"/><path d="M0-28V2" stroke="#a37a4d" stroke-width="2"/>
+ <path d="M-13-30L-8-38H8L13-30Z" fill="#a78056" stroke="#675847" stroke-width="2"/>
+ <path d="M-6-38q0-16 12 0" fill="none" stroke="#675847" stroke-width="2.5"/><path d="M-16 5H16V11H-16Z" fill="#a78056" stroke="#675847" stroke-width="2"/>
+</g>
+<g font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#384f46" text-anchor="middle">
+ <text x="160" y="410">Pond bank</text><text x="450" y="410">Windowsill</text><text x="745" y="410">Alcove</text>
+</g>
+</svg>

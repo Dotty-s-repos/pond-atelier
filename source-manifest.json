@@ -1,0 +1,6245 @@
+{
+  "family": "pond-atelier",
+  "projects": [
+    {
+      "slug": "anchored-reader",
+      "title": "The Ticket Under the Cup",
+      "entry": "anchored-reader/read.html",
+      "readme": "anchored-reader/README.md",
+      "files": 8
+    },
+    {
+      "slug": "bell-repair",
+      "title": "Bell Repair",
+      "entry": "bell-repair/read.html",
+      "readme": null,
+      "files": 5
+    },
+    {
+      "slug": "cupboard-comic",
+      "title": "The Zero That Was Too Early",
+      "entry": "cupboard-comic/comic.html",
+      "readme": "cupboard-comic/README.md",
+      "files": 17
+    },
+    {
+      "slug": "dialogue-lines",
+      "title": "Dialogue Lines",
+      "entry": "dialogue-lines/index.html",
+      "readme": "dialogue-lines/README.md",
+      "files": 10
+    },
+    {
+      "slug": "hat-ferry",
+      "title": "A Hat With a Passenger",
+      "entry": "hat-ferry/watch.html",
+      "readme": "hat-ferry/README.md",
+      "files": 24
+    },
+    {
+      "slug": "lantern-chapters",
+      "title": "The Sixth Door",
+      "entry": "lantern-chapters/read.html",
+      "readme": "lantern-chapters/README.md",
+      "files": 19
+    },
+    {
+      "slug": "lantern-glass",
+      "title": "Glass at the Lantern Bench",
+      "entry": "lantern-glass/bench.html",
+      "readme": "lantern-glass/README.md",
+      "files": 19
+    },
+    {
+      "slug": "lantern-letter",
+      "title": "A Letter for the Light",
+      "entry": "lantern-letter/read.html",
+      "readme": "lantern-letter/README.md",
+      "files": 17
+    },
+    {
+      "slug": "mosskin-foundry",
+      "title": "Mosskin Foundry",
+      "entry": "mosskin-foundry/index.html",
+      "readme": "mosskin-foundry/README.md",
+      "files": 12
+    },
+    {
+      "slug": "nearly-museum",
+      "title": "The Museum of Things That Nearly Happened",
+      "entry": "nearly-museum/index.html",
+      "readme": "nearly-museum/README.md",
+      "files": 25
+    },
+    {
+      "slug": "night-signal",
+      "title": "Night Signal",
+      "entry": "night-signal/index.html",
+      "readme": "night-signal/README.md",
+      "files": 25
+    },
+    {
+      "slug": "pal-postcards",
+      "title": "Pond Pocket Pals: Lost Postcards",
+      "entry": "pal-postcards/play.html",
+      "readme": "pal-postcards/README.md",
+      "files": 18
+    },
+    {
+      "slug": "pocket-frog-lantern",
+      "title": "Pocket Frog Lantern",
+      "entry": "pocket-frog-lantern/bench.html",
+      "readme": "pocket-frog-lantern/README.md",
+      "files": 10
+    },
+    {
+      "slug": "pocket-pals",
+      "title": "Pond Pocket Pals",
+      "entry": "pocket-pals/guide.html",
+      "readme": "pocket-pals/README.md",
+      "files": 27
+    },
+    {
+      "slug": "pocket-pals-music",
+      "title": "Four Pocket Pals",
+      "entry": "pocket-pals-music/listen.html",
+      "readme": "pocket-pals-music/README.md",
+      "files": 17
+    },
+    {
+      "slug": "pocket-pals-shelf",
+      "title": "Pond Pocket Pals \u2022 The little shelf",
+      "entry": "pocket-pals-shelf/index.html",
+      "readme": "pocket-pals-shelf/README.md",
+      "files": 6
+    },
+    {
+      "slug": "pocket-snow",
+      "title": "Pocket Snow",
+      "entry": "pocket-snow/shake.html",
+      "readme": "pocket-snow/README.md",
+      "files": 19
+    },
+    {
+      "slug": "pond-post-diorama",
+      "title": "Pond Post Diorama",
+      "entry": "pond-post-diorama/play.html",
+      "readme": "pond-post-diorama/README.md",
+      "files": 11
+    },
+    {
+      "slug": "pond-shutter",
+      "title": "The Pond Shutter",
+      "entry": "pond-shutter/index.html",
+      "readme": "pond-shutter/README.md",
+      "files": 23
+    },
+    {
+      "slug": "pond-typesetter",
+      "title": "Pond Typesetter",
+      "entry": "pond-typesetter/index.html",
+      "readme": "pond-typesetter/README.md",
+      "files": 21
+    },
+    {
+      "slug": "postbox-snow",
+      "title": "The Postbox That Snowed",
+      "entry": "postbox-snow/watch.html",
+      "readme": "postbox-snow/README.md",
+      "files": 24
+    },
+    {
+      "slug": "postcard-press",
+      "title": "Pond Pocket Pals: Postcard Press",
+      "entry": "postcard-press/press.html",
+      "readme": "postcard-press/README.md",
+      "files": 14
+    },
+    {
+      "slug": "puddle-umbrella",
+      "title": "The Puddle Umbrella",
+      "entry": "puddle-umbrella/comic.html",
+      "readme": "puddle-umbrella/README.md",
+      "files": 18
+    },
+    {
+      "slug": "rainbell-courier",
+      "title": "Rainbell Courier",
+      "entry": "rainbell-courier/index.html",
+      "readme": "rainbell-courier/README.md",
+      "files": 7
+    },
+    {
+      "slug": "rainbell-rain",
+      "title": "Rainbell and the passing shower",
+      "entry": "rainbell-rain/index.html",
+      "readme": "rainbell-rain/README.md",
+      "files": 7
+    },
+    {
+      "slug": "sedgepost",
+      "title": "Three Sedgeposts",
+      "entry": "sedgepost/view.html",
+      "readme": "sedgepost/README.md",
+      "files": 24
+    },
+    {
+      "slug": "sedgepost-ferry",
+      "title": "One Ferry, Eight Poses",
+      "entry": "sedgepost-ferry/study.html",
+      "readme": "sedgepost-ferry/README.md",
+      "files": 20
+    },
+    {
+      "slug": "sedgepost-seed-ferry",
+      "title": "Sedgepost Seed Ferry",
+      "entry": "sedgepost-seed-ferry/play.html",
+      "readme": "sedgepost-seed-ferry/README.md",
+      "files": 12
+    },
+    {
+      "slug": "snail-painter",
+      "title": "The Snail Who Painted a Lake",
+      "entry": "snail-painter/watch.html",
+      "readme": "snail-painter/README.md",
+      "files": 24
+    },
+    {
+      "slug": "snail-photobomb",
+      "title": "The Snail in Two Postcards",
+      "entry": "snail-photobomb/read.html",
+      "readme": "snail-photobomb/README.md",
+      "files": 13
+    },
+    {
+      "slug": "snowprint-atelier",
+      "title": "Snowprint Atelier",
+      "entry": "snowprint-atelier/play.html",
+      "readme": "snowprint-atelier/README.md",
+      "files": 10
+    },
+    {
+      "slug": "stamp-snail",
+      "title": "Stamp Snail",
+      "entry": "stamp-snail/view.html",
+      "readme": "stamp-snail/README.md",
+      "files": 21
+    },
+    {
+      "slug": "station-star",
+      "title": "The Star for the Unscheduled Train",
+      "entry": "station-star/read.html",
+      "readme": "station-star/README.md",
+      "files": 13
+    },
+    {
+      "slug": "still-carriage",
+      "title": "The Still Carriage",
+      "entry": "still-carriage/watch.html",
+      "readme": "still-carriage/README.md",
+      "files": 20
+    },
+    {
+      "slug": "take-a-seat",
+      "title": "Take a Seat",
+      "entry": "take-a-seat/comic.html",
+      "readme": "take-a-seat/README.md",
+      "files": 17
+    },
+    {
+      "slug": "tea-stamp-comic",
+      "title": "Bench Seven",
+      "entry": "tea-stamp-comic/comic.html",
+      "readme": "tea-stamp-comic/README.md",
+      "files": 17
+    },
+    {
+      "slug": "three-places",
+      "title": "Three Places in the Rain",
+      "entry": "three-places/nook.html",
+      "readme": "three-places/README.md",
+      "files": 12
+    },
+    {
+      "slug": "three-word-still",
+      "title": "The Gatekeeper\u2019s Signal",
+      "entry": "three-word-still/view.html",
+      "readme": "three-word-still/README.md",
+      "files": 15
+    },
+    {
+      "slug": "unsent-postcard",
+      "title": "The Unsent Postcard",
+      "entry": "unsent-postcard/read.html",
+      "readme": "unsent-postcard/README.md",
+      "files": 18
+    },
+    {
+      "slug": "wick-turntable",
+      "title": "Wick \u00b7 A little lamp keeper",
+      "entry": "wick-turntable/shadow.html",
+      "readme": "wick-turntable/README.md",
+      "files": 23
+    }
+  ],
+  "files": [
+    {
+      "path": "anchored-reader/README.md",
+      "bytes": 1999,
+      "sha256": "d035585afc3f205f7750d69bdb9001703476bf157354f7e848fa182a556a7db2",
+      "blob": "3816ab1d77ef150b5f7605eaff47f21d24a6526b",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/anchor.js",
+      "bytes": 1020,
+      "sha256": "49f2b32e8fdf8d17334c90daa6acdefc13fc87d07c3c771fd513a87ef4ff6e38",
+      "blob": "080199707b78a2c3142035a3dc8cc7eb101b4809",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/build.py",
+      "bytes": 385,
+      "sha256": "57e8ee73c61f91987c4185aaf173f59f093be2961976c19d27752bcb6f3d925d",
+      "blob": "7de40a4603a67dc34f9f1b8ddaffae23cdd79677",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/read.html",
+      "bytes": 15611,
+      "sha256": "c509ce1567999874f46defeac91d36a15e3f650e86eb0654a1af805ed2734803",
+      "blob": "052acc7196f636180994cc550cf366919aa87214",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/reader.js",
+      "bytes": 3866,
+      "sha256": "15658a47f3f5fc53a84ae1801bf72d439a87db88ff9f5c353a556282e4f934da",
+      "blob": "7b39e2f71413d479cca88388a081e17e71c591cd",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/story.json",
+      "bytes": 6544,
+      "sha256": "d7a986dd1b37eb20d38d2cd5cc5f5c952c648bbbb48bfcb000093a20f1ec63ab",
+      "blob": "d7b8be46d58179d6ab814c21facf19449ae67146",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/template.html",
+      "bytes": 4346,
+      "sha256": "ba738aeec9724b1d223f7fa8187ddfc9e8af85483f4381e1938da924afc36ae9",
+      "blob": "058a7407cefe5605422d1e0fa7d7b1ff0f9e6d47",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "anchored-reader/test.js",
+      "bytes": 6339,
+      "sha256": "80f63dd35f2e5bb392d1cffb4621e41e2b5f40c5651d0c451830069c107c2b23",
+      "blob": "ae0121221f2d6f9c587508d4109f38ac917f5ffc",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "bell-repair/bell-repair.gpaint",
+      "bytes": 10908,
+      "sha256": "fd0bce6c98c466385d7ce123477cee59fd9ad928c07e35950136d20d95700f91",
+      "blob": "ac0cb20ee2556d2ac065cb9686af5b951ac8de3c",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "bell-repair/bell-repair.png",
+      "bytes": 5616,
+      "sha256": "cbe305b8aac6028f654ce90a837df4d70f974606a3f667f0af6cb1568ba0dff3",
+      "blob": "0231fece04402218c96bf243cddd7f37c72f7959",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "bell-repair/draw.py",
+      "bytes": 3999,
+      "sha256": "c814d7f7ebd56537e3691cb56269fb905b7bc401cbc3cb30d74fb70073e88498",
+      "blob": "2e755787d80684c84af0e8e1da52bbaffcdfb9b9",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "bell-repair/read.html",
+      "bytes": 39920,
+      "sha256": "9d90f3ba72df8274d355804ce521471d1aa8d3c851ac4d57b7dc3b394bd8627b",
+      "blob": "76e34931692d32188a8b21f7c4ea4ddf673e82c0",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "bell-repair/story.md",
+      "bytes": 1165,
+      "sha256": "6c8bee4471f28f6ee565077b36772a6c993982d32bca70eb0ffb1d87ff7aa134",
+      "blob": "44e2da60daf2c48d827eace7ed61aa2371fdf6ef",
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "path": "cupboard-comic/README.md",
+      "bytes": 856,
+      "sha256": "b8228248bd97497a9d910bb525d0b851b72810ea046a9e163b9768b0c7da6d35",
+      "blob": "eb5be28c26686cd4dba203ad3691921295eae687",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/build.py",
+      "bytes": 400,
+      "sha256": "fc8c534bd3dd624f4689f1cd697a39195a533dd9570ff5fbd39f0bb28ad5ee11",
+      "blob": "c7dba1e41589c15443b5e71d7cab3f282b7a3988",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/comic.html",
+      "bytes": 81592,
+      "sha256": "c313a565a8ba36803ad51175e3f45fc0197067dd35f568be055ad6804046617f",
+      "blob": "87d11f76dbec630d9be9bccdb16e98b2d9d64aa4",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/contact.png",
+      "bytes": 44981,
+      "sha256": "8b6be9b49ccc2e4f24e4c4ea4f2e40a33ef96d698c92576cf9b9bba45777bb63",
+      "blob": "1351409f9f41699fb7ad683d249756b7b3d20e05",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/draw.py",
+      "bytes": 6136,
+      "sha256": "417b2303b05742d69cb201f57cfeed141b0a1fa068b6046497f02272c4edb014",
+      "blob": "f304df953a31ccff28fdce681611d29f50dd487c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/pages.json",
+      "bytes": 2852,
+      "sha256": "46e59edbcb102be50a5250a32036e942c7917de36351eb072a288bfdb3974791",
+      "blob": "49b91e08955f4d37377971478c06dd6f68d4eba2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-1.gpaint",
+      "bytes": 18281,
+      "sha256": "fec9716a028faca16f03a36c6d957c48d085a618374e41efed4e80e7ccf132b5",
+      "blob": "4e42a996b0b4b0d72022aed891a6a318d6a162a6",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-1.png",
+      "bytes": 13832,
+      "sha256": "ff4effb10995f299bafaed903a7be47040783e6bbdb8605558c85981b7a2825e",
+      "blob": "5776b5fc24d58f97abcf541ef01bf6a56de639d4",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-2.gpaint",
+      "bytes": 18506,
+      "sha256": "5f165ee5f3e857f404872c3ad4b849ecd81f81e620302f544dab7a180652b54a",
+      "blob": "4e1a59c15fd73280d5bfd636ac530704747b58dc",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-2.png",
+      "bytes": 14241,
+      "sha256": "8d5b8fb2d708fb5e7d4bfe144ddb43abf78853fad889512add09b7c82e408e85",
+      "blob": "f7323692c16461e206f59bdb457a7a0bf016ca8f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-3.gpaint",
+      "bytes": 18205,
+      "sha256": "a754efb0a85ffe2b94d24be939f628b77f605cae337ea24c180bc78745a65f11",
+      "blob": "5ed11c618378938ef10146c5bbe36e37799bb8ef",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-3.png",
+      "bytes": 13850,
+      "sha256": "a93c83f3ce10242a53cefe10fc726451bfde272a9b82f9e7797aeb5f9dada8ca",
+      "blob": "6f861f56e98067239a0cef4932faca85650c4924",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-4.gpaint",
+      "bytes": 18704,
+      "sha256": "17e31f700fb527e76766bfc23d3682d9182eeb77798ed8ece9ee36c3a0bd35a2",
+      "blob": "cf8298a3310e4598e7a370e0dab20f68e0286f59",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/panel-4.png",
+      "bytes": 13919,
+      "sha256": "33f3b9ead8fe44f327e242bc3075e70c6d72974e97e0b674ad363127262ec638",
+      "blob": "ecb48357f46bb541ce96f5d65676f5efbb333861",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/template.html",
+      "bytes": 2672,
+      "sha256": "fb951c9c2292261863cd7a7d810ad1a83239f1e6e90966ec5449968bca361bd6",
+      "blob": "2db8a6c5feb1ac4bcf14d99c173a5d7e7f90b184",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/test.js",
+      "bytes": 2554,
+      "sha256": "92d9ff34163777c59f219facda5feea87da5283c9e498fbf217a2048d4e23dfc",
+      "blob": "de8bd9f121e3fef88bb6a450abc76a85c7bfe2fe",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "cupboard-comic/ui.js",
+      "bytes": 1905,
+      "sha256": "e654f851f5e2d8e6a298055c278442f633ba1511ba13a78f82c7dde3c6962932",
+      "blob": "788c07dcd6933512bc82fa1be62bf63b75284b99",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "dialogue-lines/README.md",
+      "bytes": 1404,
+      "sha256": "0a1cc1fca60fa45cd86c08a7f89c73ff1f30a632cb16eb4f2123421daac065e8",
+      "blob": "9e5ec140e17238e005b4a92218e824563c30d40d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/build.py",
+      "bytes": 261,
+      "sha256": "f48a0fdda047419a01a3945adf7b5af6ada5a2cf4cf17628fdc46073bb2f4d47",
+      "blob": "c62efaf354c650a446f9a2421b9274a2220e3cc9",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/font-source.txt",
+      "bytes": 2043,
+      "sha256": "5e86952a71082c5eac11f46c05e23777d1a348aca7985b1d8050345d5bd18fca",
+      "blob": "c13bfe79e0e5ecc3942aab7d7629c424e2778d24",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/font.json",
+      "bytes": 5527,
+      "sha256": "5aa0359f3a05dda43db562993e1ac75176374ff2b0ad7226ca0919af3cff49a9",
+      "blob": "8d641afbdfb98def78f86e1cb943d4efbdda6fcb",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/index.html",
+      "bytes": 17884,
+      "sha256": "e3c7ed35f46b48d00e48d96d48c26f7e7fd99a4ccf0e65e9acabb74569afb774",
+      "blob": "4d314ebb1c39fda517fc99d8a7365bd6baf95e1a",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/model.js",
+      "bytes": 3885,
+      "sha256": "fb064365865595e513a70d92fcc3812fc9bd9603c982372bc93fa2c855af2b0a",
+      "blob": "8fedcf40d7281ceaa09aa39c9bef818b0c8c06d1",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/page-template.html",
+      "bytes": 5981,
+      "sha256": "658d1b4133a4b21e0af28b872fe7456ecaee1896381d16ae0c3c35a7d3f69f57",
+      "blob": "946282a3dc115cbd8313f9a66210826691dc8c62",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/pager.js",
+      "bytes": 2517,
+      "sha256": "13ce834a34902626735b8fad4411ea938ba7bf78831554092a75c3224900f3dc",
+      "blob": "898df0adf6a63303be6fc3e31666143c98700fe3",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/test.js",
+      "bytes": 2562,
+      "sha256": "2be7784666d1e0d90052230d28d40a89be85fd5552bf378eb645fe194e191256",
+      "blob": "a75056c71141bb6e01f183736b15d1ac1ce7c496",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "dialogue-lines/test_ui.js",
+      "bytes": 1973,
+      "sha256": "1e683410b2c14d125846934f9582f61814731f918901e0484914d5544adddb18",
+      "blob": "20e36894c49d64146e93ec5eaf82d6fd3973b0da",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "hat-ferry/README.md",
+      "bytes": 1586,
+      "sha256": "59ba7d5735f96525874808b40ee7e27cf3ddb51ddfa29b5803646bba029ba879",
+      "blob": "e3699352dee0b08f98b4dfc3a5e5b350e8b74d21",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/build.py",
+      "bytes": 411,
+      "sha256": "6edb4b65d60e839d5506dbc29d4bd829727bd66fef74fff5b3448367faf487b2",
+      "blob": "84f238a2349cb71a64d70b9d8cbde3be4dc1fd4c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-00.png",
+      "bytes": 7714,
+      "sha256": "1e241433f412e1f3941a93060b43abe881a808755d03c940d6b99aafabce3e11",
+      "blob": "88c5f54ac7823143397ecbbfe542e6b85045c90d",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-01.png",
+      "bytes": 7798,
+      "sha256": "6deb4e76a8c83915b9d24c6592bf09244586d53e5aac3d0fcb6aae19f979d3b4",
+      "blob": "28a38fa756d68ad34e9c18514fd59f6589fc99e4",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-02.png",
+      "bytes": 7929,
+      "sha256": "363e3ea9763a174a0b7acb979a47dc657426200a9520639f5465765936cd35e2",
+      "blob": "629626e728b1d95e9bde6712586564f1345ad1fd",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-03.png",
+      "bytes": 8076,
+      "sha256": "f7f6f41abc132f193b2aa8a8dbf4a0275f8e495b8ab6c307978494f29d5daec3",
+      "blob": "b9cbf98859585cf35fa4c781179ae6416123b2ab",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-04.png",
+      "bytes": 7881,
+      "sha256": "efe7f1e1c1a071ff6eb717b4fe3cb00bfb8a3ffff1963d74f069fb30dd44ccae",
+      "blob": "ae38addad74cda92d90d9a758182f633375ee13a",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-05.png",
+      "bytes": 7996,
+      "sha256": "99cc762d6815dbaf6a8cee38a269b2cfb9d7afc4a5b81d1654979d5b94eb6689",
+      "blob": "52d1c0b6344aedef1bb11b9dfc60a8b323ff613a",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-06.png",
+      "bytes": 7946,
+      "sha256": "51a782b762f23161e09b406ca123b06588d4e89ae52f3502a3c761318c7f85d5",
+      "blob": "ab990292391f8426d98ce0097b6434b1327cce8f",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-07.png",
+      "bytes": 7947,
+      "sha256": "65b5261e7ed646b0d57037555711c252ce2cae7f04556d2a9f188ec4a28e0ee6",
+      "blob": "3ab8ce16dc4ff62c6b151b4f5c9082132daaecaa",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-08.png",
+      "bytes": 7862,
+      "sha256": "5606f56f064c479f8b80f1fcb1143443c1d19abf63d94df4895b2ea8beb438d5",
+      "blob": "96f9e88d1826940707e4ac11f0bd1f2c70607a9a",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-09.png",
+      "bytes": 7914,
+      "sha256": "a1fec8a48c8aa5dcbe3b8a115b6a4328f334ab015b6dbab25746a93260f341ce",
+      "blob": "f1eac7e3c651bdd6a8e86370456557d585a427d5",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-10.png",
+      "bytes": 7895,
+      "sha256": "8b7f5e4153b4a3ad7e9f6946f0a4971ef6bde1d5106de0ad82f59bdd66644e06",
+      "blob": "5aea91ca26e0439b98e59b65c4e3990e4b5133a0",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cel-11.png",
+      "bytes": 7790,
+      "sha256": "7f792d4fa9249a5995109cdba7fc45fe555e890ef4893fbd732a161c54387151",
+      "blob": "4791b580d2ce657f00b767e479a635e586024104",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/cels.json",
+      "bytes": 1962,
+      "sha256": "1c5f79e41028a2b9075a3e32c824fb703c8e91d2dfb1357240248ded5128689d",
+      "blob": "e9a62ff267d41ec0f2465178241cfa368b97e569",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/contact.png",
+      "bytes": 47590,
+      "sha256": "d9c49d9b1f76f0592f23bb8c98d030028391c8205be0571e0bda1310826fb786",
+      "blob": "9dd3afac8bf4e05689e89b595ae2f2edbdbc44c2",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/draw.py",
+      "bytes": 6599,
+      "sha256": "966eafa4d5d5f58f1fb6752aea292b61c35f9072bb1368994dddf9f643ddfda9",
+      "blob": "17a3672a53892e2e5f1f01cc75e11ef9e5fb8415",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/hat-ferry.apng",
+      "bytes": 94773,
+      "sha256": "8a0c9393d0fbb22794d707df3d2edbd32a168a8ef2d43fa3d6c82b0c1034c78c",
+      "blob": "749d6b9afb440487e50dffcc5ab2bc35acc5ae73",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/hat-ferry.gpaint",
+      "bytes": 56634,
+      "sha256": "f83dee64b6eb9ed9f878e0e559f620e7b0e0f23fc26748f7d4cea090781411fe",
+      "blob": "f2ae818960c03cf6d143aee41d2aa8c8b3cd2d3c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/template.html",
+      "bytes": 4456,
+      "sha256": "de09b13b0ef6f5a5d850e63875e8a86bfbf92eb38bda35546f0717866479c941",
+      "blob": "3d420e02a9f2d6af899960af10f8e10e2936f005",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/test.js",
+      "bytes": 2127,
+      "sha256": "9cfe8695514cb84ae89c83c2b4eee088500eba9584063bb68ace26c94addbfdc",
+      "blob": "17e99dab0674831183ae367fa4fd7cb2e8a1e590",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/test.py",
+      "bytes": 806,
+      "sha256": "abfb6b7262ac12a4975732631c3a33b27bc5a444f5f0ae3d4b813695407fa927",
+      "blob": "a79df39324fecf36652ece9d697dc5651af9f709",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/timeline.js",
+      "bytes": 342,
+      "sha256": "52a4b175085560f06cf55a321d842a306a53ad5038bb75ab7e68cb0d1099b965",
+      "blob": "fb82af46e9ae7392ccdde2694ee081515284f97f",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "hat-ferry/watch.html",
+      "bytes": 133030,
+      "sha256": "2125e1a1cfa38e0c0683fbb6c1fc1f4960fd41aa32e05ec61f7d6059326bce7d",
+      "blob": "7b652a3867a3ddacee025d64839f30585145f682",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-chapters/README.md",
+      "bytes": 1778,
+      "sha256": "937ba1e95e85cab0677f5bea0bcd363b205305a943eaf1b9cc215ebbf9bff2fb",
+      "blob": "5a07a4a4b1fcce7a4d49d695326c66888688677e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/art.py",
+      "bytes": 3400,
+      "sha256": "dab19e54b836820fecf6df56c4dc43dab23a7468c0ea96de58f2b374e9fb898e",
+      "blob": "a96c3a7ce9c561e0ae1416fa426c5ef2f88b0501",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/build.py",
+      "bytes": 437,
+      "sha256": "cb4357888ce86f59ed06acd6baadcbd7910f88f28c6fea982ad9c3ea9cd53982",
+      "blob": "0a495a7413a5992ccb0c0af1c512032e9f94763f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/chapters.json",
+      "bytes": 2249,
+      "sha256": "12cd3840ec9a189c8b22aca2bb642606497cccae8cd33b4a1e262573d98cf10d",
+      "blob": "6ccc3b67e0d537facb6e91c3d5cfaf35a766c9f5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/clock.svg",
+      "bytes": 1919,
+      "sha256": "f5c82800863f7eaa6c6dd2881dbdf2cb1aeeed21012ce7cbbea5da8e237b8970",
+      "blob": "e9e686ac46e5c2fe1900e9f48f1e2ee38031536a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/contact.png",
+      "bytes": 44310,
+      "sha256": "0d67f519c43f5b8f17d53ffdb2058d91ab78fc715cead641ae03b05adaec568d",
+      "blob": "b65cad0cf62a30ab24a67bd2d65d3c4901e0c77a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/door.svg",
+      "bytes": 2493,
+      "sha256": "c5541819db82c2153b49a2e5c1ef3457571e921c11d4cd6008caa08c0d91b5b8",
+      "blob": "dc1f882019b6bfadaff4b6fe0ee001fe4067420d",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/key.svg",
+      "bytes": 2033,
+      "sha256": "372749cfedde41aa67757d4e51f427ff96bf414837cb5a59e3aad852634dfb0c",
+      "blob": "7062fe360cb200afc626186c79ea0cb4d905e6b5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/lights.svg",
+      "bytes": 3530,
+      "sha256": "252ea3212a94111d5c6c0925c4b769b43cd33c61e19c6d995c74d9aff82c0d16",
+      "blob": "a1a6176bc997c4ed51328364fc558def2b1d24eb",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/model.js",
+      "bytes": 1748,
+      "sha256": "43dcc87bcd39df6f259b7a8403f13dfe4cbf4b27c916858caa030e44a528e4ef",
+      "blob": "344bf673dcd7898341b5fbda0e6e80435ae45c61",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/oracle.json",
+      "bytes": 169,
+      "sha256": "940cbc440948e3683dac4bafffc4af06ede259c503309cc4147b588b6efc3f3c",
+      "blob": "a2a2758a241670da9805df0372fb6cc3188db8e4",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/oracle.py",
+      "bytes": 1722,
+      "sha256": "fd479a3b9a2caf001ea521af26aa89b090377c0d09c9ae9504fa9b31deb3b352",
+      "blob": "8d0c993cd0e51c624d319330bf0063c4b8ccfe2a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/page.svg",
+      "bytes": 1093,
+      "sha256": "a16a634a84aa06af8b1daca1c19d78eacf2f91d5964f123cbdd13ec3f3b5b10e",
+      "blob": "1e1bd421b0a2474714b6c795e9546fe11c0206cb",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/read.html",
+      "bytes": 28980,
+      "sha256": "67b17091ea68823d3c78f008aac1563fc50b5401fce02783322b554068a25f48",
+      "blob": "94dbca402a74d4d1fc18f1866a87aaf855583fe6",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/shelf.svg",
+      "bytes": 4805,
+      "sha256": "554ad86340c6f9c243b611cd531bd5191b4aba9527a3d2acc01ab402bb7a417c",
+      "blob": "644b9bf37d04d930c15e3152b9058921c4c6b351",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/template.html",
+      "bytes": 4776,
+      "sha256": "f08ec943b7e464ec195ec402e87e4d00b5a775e10d4d505a88d809c60942f814",
+      "blob": "829c9631e4cb0e33b3c40d7adf69c62e890fbf7e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/test-ui.js",
+      "bytes": 3527,
+      "sha256": "2b25d40f4b9ee9390a30406722ac2327f5318cf2befe7c6b6f606987b852fa49",
+      "blob": "2a9532a80c057d0d8570ea9e89c233d4f6d0a730",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/test.js",
+      "bytes": 1525,
+      "sha256": "12fde87d48a50cfb4af970947d1d4f0f59855c6609eb1d0dca52cd2ac422fc3b",
+      "blob": "a3da243fae5293c9736d3e3feace549ab1cdc4bf",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-chapters/ui.js",
+      "bytes": 2339,
+      "sha256": "fc2c5333256d6aa85839ae3c5a1f2f29420edeecfeb07f1c318f72b95448f6d2",
+      "blob": "f121def5b2f7e3404ca694b4475033bbd30c285e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-glass/README.md",
+      "bytes": 2606,
+      "sha256": "ea014e94a6d28d5e19a29e7598b6f823a74164720fdacce2d217e62e14d4d0cd",
+      "blob": "0b4da3f033f99bbcae24552205729f6522b95358",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/REPAIR.md",
+      "bytes": 2413,
+      "sha256": "3325d44577771f0270303623b5670fa30ace19cc83806769666739a84957f025",
+      "blob": "5ab6cd365a26bbb1942edbdb7d7b51d1965e8778",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/bench.html",
+      "bytes": 15926,
+      "sha256": "78ec3ac28c9eefd14933785403d07df482a53ce721d9944c2cfbb1fadd7df875",
+      "blob": "8f51a5914490dd126a52fb5568482fbcf3b563c1",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/build-repair.py",
+      "bytes": 391,
+      "sha256": "d3a81121dd02fc374a4eeec688641393ce5fabebc4712c32df11ce2e38c94d8e",
+      "blob": "d4db7fbfebefb2f81344c254877b1e1b3dd29a7e",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/build.py",
+      "bytes": 487,
+      "sha256": "768c7b59ecccb27ebdffca6fe999363711700f764ef78dc329753676919f6295",
+      "blob": "9c8369caa620600c10c66b83d17809fc2dd6b7ac",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/model.js",
+      "bytes": 2187,
+      "sha256": "631d4b4370b655950c4511efc9d771bbb9365f534291278585bc75f256d77f5c",
+      "blob": "954a57ad6740afa8d489dc9fb45ca7eebc3ada25",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/oracle.py",
+      "bytes": 941,
+      "sha256": "4faf91912bae766f227a6cf0bbee07391345545f22b8472b5374203da3ab0ad9",
+      "blob": "c86dcce6b369490dda9a7a3de7b7096627cb8a54",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/presets.json",
+      "bytes": 547,
+      "sha256": "9d8f1a014affe17684a13e1420becc7d6b503e8594e5d485f04d9a2005c433e3",
+      "blob": "7dd59d5cd0185ad6dd5146f41eb713681598833b",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/repair-oracle.py",
+      "bytes": 2147,
+      "sha256": "6f0dd60b9121108649c8a802d92da5e302505335ac6c32da07a70f4798fce5ff",
+      "blob": "40aac23ff9664554af008a530cca91d96f009ad0",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/repair-template.html",
+      "bytes": 4295,
+      "sha256": "0d61a9bd3ed52de37f8b49b2ca4d41c070f05ae3d8e29aa44a33708eb0846a1b",
+      "blob": "8fd974f3980860a10908dc4e7433248704744c94",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/repair-ui.js",
+      "bytes": 3171,
+      "sha256": "e32a317c935dd3890c23320a89bd1ab06ae6521b169a26b744f1b08638dd3a6a",
+      "blob": "087c29cc23e80d0da4b7649d345ab93b0507968c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/repair.html",
+      "bytes": 11567,
+      "sha256": "68e17e6148df496ab0734f3ece68efd5e272ffa5b8448b46a9d1ed589bb37ed7",
+      "blob": "47b7e043a94ff54db6a4839d06e00598b59b74e6",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/repair.js",
+      "bytes": 1388,
+      "sha256": "666566572512907efdaa4fb32e69cc3cf54e98f85114d0612472c6e5ae15627b",
+      "blob": "c50ced13c497a31e7135695d905a372636656f1b",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/template.html",
+      "bytes": 5417,
+      "sha256": "a3087e1166393cd3559193254cf69c6a3468705166c6bf43703334fb6f1f068d",
+      "blob": "c87afadd01f802451b1fb5404503c8cf0eb903ba",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/test-repair-ui.js",
+      "bytes": 2602,
+      "sha256": "993926fe083f98dd1218966cc02dc9ed472e174f1b25cdcc995accaae9c1de7d",
+      "blob": "7d3b11129d7080866f864b9861ab6e20acb742a4",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/test-repair.js",
+      "bytes": 913,
+      "sha256": "2ce368f58b0559fe5fe4669350c8782b6493a01d519a9b8e516275e5fd72ef3b",
+      "blob": "8864df515481924f85fe06cf2f9f3e058bfa2363",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/test-ui.js",
+      "bytes": 3606,
+      "sha256": "621a3a49bc95ad709ec3c6ee0f5865fb58285e32665f6540d751c440815b9ff2",
+      "blob": "ada6216e60cab6f76884941e8f9d3a9bcfbb6c9d",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/test.js",
+      "bytes": 2344,
+      "sha256": "fbbe19c1f64e8a90b97b93a8f23ae7b7dc9890a7373c041637dcef6aafc5edac",
+      "blob": "be633cecf9f5980f654d0e805ea9caff3f8d5991",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-glass/ui.js",
+      "bytes": 4717,
+      "sha256": "905bdd284b63295080993311727829d828ca1c440e3ffcd42b0b86741e2e660d",
+      "blob": "c73215087af66e6308510e208af3cd39364ee621",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "lantern-letter/README.md",
+      "bytes": 959,
+      "sha256": "a16acfd4805a2cbb58079365a4e2a3456c00e5f4a3b47d58eb05ba5857e5489d",
+      "blob": "09d3ba362c6483164688cb2dc368f92e7021a096",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/build.py",
+      "bytes": 405,
+      "sha256": "833536354070a6c6f971122748361667c44d021bdcd96596fe77d71eccd5c5c5",
+      "blob": "bc8214ae65a424b9c8339f938eba42e56b985db5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/contact.png",
+      "bytes": 53012,
+      "sha256": "a21860f28d814d372ffee32dcf8618d66d3be5121c647c9853228d126ab6c749",
+      "blob": "e79bf7eff25f13b67c1b787b3762031aa41d915f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/draw.py",
+      "bytes": 10512,
+      "sha256": "3a40fdd31afdf43faf4931e2c0239e1f07c2264ec3933a87806d903dd6bca504",
+      "blob": "528b37ca2f5435010e4ee741ebaeb7d8d93220d1",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/pages.json",
+      "bytes": 2975,
+      "sha256": "10fe1ef2f57c1659abdc227b3ae731c3b7dea2f26060231a8f93f2c8053ee1a4",
+      "blob": "23117300ac5d2d76240dd6891df5774d84e37e0c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-1.gpaint",
+      "bytes": 16877,
+      "sha256": "0b3400226cca2808cd87f0625b1124ec13a31c2cd0c590c3b217fcbb5e33354f",
+      "blob": "5d3870f90d439f7d662e690ee4006d0ca26f1d17",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-1.png",
+      "bytes": 11725,
+      "sha256": "c06f099fe33e54872131779a1f999ee3488f4021474ffb841a144f7277656377",
+      "blob": "7205d5eda5092a599e6937ac83ac6df501e458ee",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-2.gpaint",
+      "bytes": 22184,
+      "sha256": "c2730cd8c29dbb0a76c98867753804f03056c7f247c2f225bc72ec17baf9d331",
+      "blob": "361d766bf8f7eae7204f31cea8618c0a4f1be1ef",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-2.png",
+      "bytes": 15978,
+      "sha256": "fd763c74cbf47606cb52b56904af7c08b5cc336c8b297d5e094bc95040b3b499",
+      "blob": "35918906fab01fc1388df9eade89a8cc9283767b",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-3.gpaint",
+      "bytes": 19226,
+      "sha256": "f01b2e64caedba36628f9eaa137c763230904690ce13fe0f48f7e421af298621",
+      "blob": "305cf918f36c05a7013c02b5f3ac3ec05aa227f0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-3.png",
+      "bytes": 14572,
+      "sha256": "acffa5ccff5d0702b5528d49295bfd9c73b1e03d1aa3af87e3f65debdfcd0052",
+      "blob": "45a7055b6fbd5146943aa2a994de76b1a34e4b10",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-4.gpaint",
+      "bytes": 17829,
+      "sha256": "84bcd5f272e29a90106fe2263a9b61831952a7f96237bfd169a985f8e04339a0",
+      "blob": "74713407bbb00f8d70309c4cff1d11db1d2c1b4f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/plate-4.png",
+      "bytes": 13028,
+      "sha256": "c1a68a46665d4f8869152d7d04adc19a1303ffa133ffdf10fdb21d7c7eec5a16",
+      "blob": "e24711b71686bd99d0d840b8fd8d6cc1e2488fd2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/read.html",
+      "bytes": 82773,
+      "sha256": "795a9bf38cbd396a421a2c2859d29f1777cb7f66259d9543d7ca9849b3c5ebc0",
+      "blob": "d40fb709cc30e74ae90d5e553e287d64e6e53692",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/template.html",
+      "bytes": 4572,
+      "sha256": "02452104408088e2bcaf8379978a90b5c1831bd3e4cebaa2a41de2b4b680e10b",
+      "blob": "0e35d09c3ed53489dbfb85844cacd235166a9304",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/test.js",
+      "bytes": 2205,
+      "sha256": "87eb08ab324c4690c94f1177e49ba7064975c0d61e82cefa1fc650cd8e10a3ca",
+      "blob": "13729468aaa6345542ebaf0ef54a4f6f4e512c0f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "lantern-letter/ui.js",
+      "bytes": 1748,
+      "sha256": "2af3a5570965a65a11a89d300e58e57056e45e5a74c509db88777cc9db00b1ff",
+      "blob": "db104adb93e6d073144f15748468d8786c852299",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/CORE.md",
+      "bytes": 1965,
+      "sha256": "3fe0cae45d28d5155ea9aa732fd52ac4b700e5b2a66d6878adf58f8052a5c48e",
+      "blob": "a823c0a6beea1d187932ff1c8dc87aeefe653eb9",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/README.md",
+      "bytes": 2879,
+      "sha256": "8235fba0cc617af845e374b6c808f1480746cdab24696c9647b40c55d77de3c0",
+      "blob": "986b7f46800741724ec7836d4aa7fbd1a70c6b3d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/build.py",
+      "bytes": 470,
+      "sha256": "d2980c4c09758aa9344fef9beefa7fe4a455bf90fc3c9b317a585b98a3a354c6",
+      "blob": "b4dcc8a4ae75a0d7cd63b7296918479ab2fac670",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/cli.js",
+      "bytes": 921,
+      "sha256": "56c42a610efc7e23b503323cad5093d63687a13251a12ea08210220e1a92a404",
+      "blob": "b649fd04dc39f43aeba4a15541f8adac6d966f9c",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/index.html",
+      "bytes": 19317,
+      "sha256": "f74039a912660afb89625ab49a5c0b67329c0c49f6b90e8e851b1f08773b1e14",
+      "blob": "28c719e169afedc4b1ba2a1e98d127c23cc1681f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/model.js",
+      "bytes": 6120,
+      "sha256": "8e4515a2913cd55c332b3fc96ec15b647cc46c665e06708effdba19a9db3bb8d",
+      "blob": "d31210b3f662cf03dd8117000147a976c96724ce",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/specimen.png",
+      "bytes": 12651,
+      "sha256": "1acd3e38ae37e6d94e1ced9b3b7230695175f854a651e412a5e4d3a676549d5f",
+      "blob": "0732a5cfd3bb6d5551dd6b4932ff1b8164ea6fad",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/specimen.py",
+      "bytes": 1053,
+      "sha256": "9b921aae4e50e3ec817f4b9f325ec0a3b588b2cc376383bf6a18f04abd5604eb",
+      "blob": "0e16393699124749625f10c61be6c3149701244f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/template.html",
+      "bytes": 6990,
+      "sha256": "6466735fe265e27d7fb20d4bbbad2942b74ed47b00b74a16346b2b3c112ba692",
+      "blob": "a5576907335252559a7f047899993f329feeaa40",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/test-ui.js",
+      "bytes": 6503,
+      "sha256": "212ca76fafa99c4099b5295e7b85346129687e58dc30f4dc4d6c736639d16e19",
+      "blob": "9aab8ae0ef7b2ed47adf495ef96952d30302041b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/test.js",
+      "bytes": 3576,
+      "sha256": "4324d5f06723de34398529ae3fdb78896d414f863109be739edd7ca613b96c52",
+      "blob": "fba64212b581c949c29a03f4822e736a707137c7",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "mosskin-foundry/ui.js",
+      "bytes": 6150,
+      "sha256": "0073e6977750e14553d1915a7a3f3b4f3e8518e7521a602538f0d647a060d08d",
+      "blob": "5ca566649495b6cf9fa1edceff0ea5322f1e5e45",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/CORE.md",
+      "bytes": 1297,
+      "sha256": "b056e405c5f2c5dec064577de93fcfd6720dec55f682e0259afb344ea4766484",
+      "blob": "617c96fc2e9634a0ca449b3da07a8e7fe6c039d0",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/README.md",
+      "bytes": 1741,
+      "sha256": "a36802d97ea80c59e6b4c99a238fcfd180f2678d5d143b89c2070f4de3a76b86",
+      "blob": "f23354a591976933a6a2fe18d53b21b74652c03f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/bell.gpaint",
+      "bytes": 15955,
+      "sha256": "7d25bd54482fd91318532978f0a7053a89643fc2bdd516a4c6c46f22ec4ba99c",
+      "blob": "ef44763317bd36a14a217d689fdd1e05bf4b4a08",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/bell.png",
+      "bytes": 11158,
+      "sha256": "2c56fe274966ee7e05a15a0cf167cfb1f2448ae3b312a50b76d7607e1a6c3911",
+      "blob": "f7ccd2541c509d1e9c8dc810d94e32a6ce622fcc",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/contact.png",
+      "bytes": 64991,
+      "sha256": "95b26315924f857819a049535f0d059799ac28b0e4535c1bf35c87907f6a204e",
+      "blob": "5a0cae58e004f9c6ed80f9b3a08f2196bec43a19",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/cup.gpaint",
+      "bytes": 16248,
+      "sha256": "6898becc9ee1b7a9bfe29434e8f1705227a470e4264aaf715e3e3be6145a96a1",
+      "blob": "b42755a5dad873c7fcadd11c20c306b4407f9048",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/cup.png",
+      "bytes": 11351,
+      "sha256": "de532cf836eebf2a107fbc7a68d0ad46eb7d44c1d89357ed8bb3b0bfa58ed162",
+      "blob": "7957a8d7b71d51fc086845597424ec14576b958e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/exit.gpaint",
+      "bytes": 17082,
+      "sha256": "35cfc8661f2617732bada6455bc2761c3faf4022e666db11aac9a99a4cc4bc4c",
+      "blob": "054c4afdc7edb424e8365911214db44ee4d62d7e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/exit.png",
+      "bytes": 12041,
+      "sha256": "998c5779be617fda75026c50bdf400187a72ac45f2ea1a9af6ba8ab1702e38de",
+      "blob": "c91bcbb38d76fb68fb03b430b76d2ad3fa6e2f93",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/foyer.gpaint",
+      "bytes": 16872,
+      "sha256": "9f6ce18110780e261c7ede8ab17291a489eecb3713d7f042f124ab6c85be6cbd",
+      "blob": "fb86b506387387a5a68393cb8fe77f5ea2f3e997",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/foyer.png",
+      "bytes": 12414,
+      "sha256": "019124b4c6a1ded839de736c401112a018863845fc5d7d4405dfc3568d1941b6",
+      "blob": "6d683bf0a9a800bbf6d20c41fb4825884b5fa18b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/map.gpaint",
+      "bytes": 21224,
+      "sha256": "2ea468a5aa6f255dcfee1d781e9faee9b308414712e1d93e8b8b744ea1df507e",
+      "blob": "02e77b1e58a6f21f076974d895ebad6c03ede866",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/map.png",
+      "bytes": 16147,
+      "sha256": "83196070aeb5e72f5c29556f1543844e7af68560eb6e726a561a1cba4aa04931",
+      "blob": "fd2665adf22113cf9376350e2cd3a1ddad26990d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/art/rooms.json",
+      "bytes": 2232,
+      "sha256": "46e54ac2b407970f728f542d7ef4aedf795ce19940839538755bf25c8618f018",
+      "blob": "774dd6fa81fa99dd5b3369058237946f5e969390",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/build.py",
+      "bytes": 865,
+      "sha256": "0488fc8c67c55da0baea211ec2907a6857edcae4d1141d78c53a187aecafd17b",
+      "blob": "eaa23c40617939416dcd3952f187c8fabeff6f15",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/draw.py",
+      "bytes": 6833,
+      "sha256": "80640bebcc7476e873c05560d7d052545ed70105e10d279bccccbb007a1b051c",
+      "blob": "380c83a55794d8e16196d33d38a97d8416fe0568",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/index.html",
+      "bytes": 104591,
+      "sha256": "2fa9cd25e5834fbff8d02b9b66a84d9b1d6d458c528e11cb5b635211924b6ed0",
+      "blob": "fad295ae143485ec81ab886c0ea98a324d64c983",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/model.js",
+      "bytes": 2525,
+      "sha256": "1df73c2fcd9d2bb60fb71184d3fa38d1a427e5b851a4f65812a8f03b88813c10",
+      "blob": "0dc9be5912fc729079e4bf78700d72f1596daf09",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/play.js",
+      "bytes": 1624,
+      "sha256": "b32ef0c6b8c3a13ae641a7c0fa042a6ea1264ddb8db8e662548f001ca6660afd",
+      "blob": "b378ae73299c1e0c1fc39e3774bfb143e4ce274f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/story.json",
+      "bytes": 10660,
+      "sha256": "746459d9313047408a0c932d1dd39d252632322b80648724ef5351ae92b4b060",
+      "blob": "1cafbf35a30f98627b3ce6c2a6764d03fd361b1f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/template.html",
+      "bytes": 5292,
+      "sha256": "6481ee756482d6a34ffd90b770f7c0c6d2d0348e56e6ac1e842aa2c1e135e1bc",
+      "blob": "a8c0358be3cc143003b14ff1e15dc64694ebf8ef",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/test.js",
+      "bytes": 1517,
+      "sha256": "8ced2146f0ad7b0ddd969aea03d0f5e93011b4c6bb556ee063fa2c29f7bee9f1",
+      "blob": "44b863276ce7f1fafef1b4b738240c2a8cd814b2",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/test_viewer.js",
+      "bytes": 3254,
+      "sha256": "e8c6af7df841d4232d1552f221138dd558c0b7975f57f0d523bb70a9e97d8ef0",
+      "blob": "5760e1784a23124754f1ee24aaec1e897c5852f3",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/ui.js",
+      "bytes": 2650,
+      "sha256": "d0380a904530c61f7633ee10440ec7222e4837646455937cf801e4131935c6f4",
+      "blob": "75b1ccdc11176230ceab8fc5b7dd36df9606f09e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "nearly-museum/verify.py",
+      "bytes": 966,
+      "sha256": "bd49b903c99b93315a155f0048aef1804bba8463fbed3da288512aa2f4f9b04f",
+      "blob": "fc87ef75adda2672daa00344abd6352a1d21352e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/README.md",
+      "bytes": 897,
+      "sha256": "1241319e0bf758c820ce3a1bb2d1135f656c6953b8e70d213e3e6b9fd81c175f",
+      "blob": "49fdf60a3cce4ecdd403615d71fbd32b8d6392d4",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/draw.py",
+      "bytes": 4926,
+      "sha256": "5da8f09ed1f3f33b86d73826fa0b80109f81a436bb425d5bcb7e40565ebd66d7",
+      "blob": "f1a448748b750a03ea2e1c67a00fe60dcc0ed7e6",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-00.png",
+      "bytes": 11165,
+      "sha256": "bd962a99a689399232727cd20f2d3c30a690236e14111c23351ce80232aa75a6",
+      "blob": "f7012c38004f211120c0333c72bda47afd0e9fd6",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-01.png",
+      "bytes": 11164,
+      "sha256": "7f50483225975f3502bfb9b6320aa737cfc5a16813c4237bafab1a3f9ed781bd",
+      "blob": "a5f630230f59854b2e2b9d8cffb8dc356df64ed8",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-02.png",
+      "bytes": 11268,
+      "sha256": "21faea51cfe26672e1201b48bd9033811d955c654b1bc1583edbddbb80662bf0",
+      "blob": "cfdb3de30062c471aae4164032e5c50ad2f63e57",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-03.png",
+      "bytes": 10943,
+      "sha256": "ff043e8c6680ad8df77c7366330ba0a3c00b90d53812ff69f46a313109a887cc",
+      "blob": "f6324201117479000ff2fdd6221f3d6ec10943ca",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-04.png",
+      "bytes": 9941,
+      "sha256": "8901f4ab1d8e03715ebda77cd4ca95aa5dd6ec6dfb09a2e4a9ff7300fda96756",
+      "blob": "d73c270c7b1404f4a9f5d06e6e5d8b87460a959d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-05.png",
+      "bytes": 11241,
+      "sha256": "e873c35e44ad008eeb81e9db4d9fa40788b67d9623b7d502e0a4807ccce9f8be",
+      "blob": "ea1b64dc85e1c8c71daae83e1f8d9b26233183ed",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-06.png",
+      "bytes": 11561,
+      "sha256": "19d963e42e92b754cda5ef030d87c65c5e4a23c3c4e2ed855c946587ec852da1",
+      "blob": "455ecbc95af9d7b51e8a79502a97a47b4562d41b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-07.png",
+      "bytes": 11819,
+      "sha256": "5c74266da659fa6b8cde92284ae9d3ad89ef65cef5ec48336cf560ce89441c08",
+      "blob": "995ffaa336e42b5a83950bc9def93cbc0c458a8a",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-08.png",
+      "bytes": 11780,
+      "sha256": "78de223912692d5e4544b662f8f07e56b79caf355d20ae9e0064f4c79c3000ab",
+      "blob": "57a262d3cdc4faf27111347eff92bb9b3ea51022",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-09.png",
+      "bytes": 11863,
+      "sha256": "00e31a3d7655dc2b417d4f2cd62f2d2f3979bc5f6cc2c9d12f22290be8791be0",
+      "blob": "a6162fc1f69ffaaf42bd7b5a6d134e19d8f42783",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-10.png",
+      "bytes": 11619,
+      "sha256": "ab4f518c8d256dfb35f8cd8e8a2d5dd1ddc10861175bc8671454e72dec5c908c",
+      "blob": "45c289db1f611545d45ad19e87dbea0b14778b57",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-11.png",
+      "bytes": 11279,
+      "sha256": "01419479499dd1f3e1d2e7fb74fae2a86ef0bcf107ff5f7a0e3a7f4470090f86",
+      "blob": "b9f91ad0b6823ee0a074fd6b46f267789f0330c9",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-12.png",
+      "bytes": 10124,
+      "sha256": "ac91650dc12f40772eb696598d2a9cbb664c01969920eae22f562f365875ab28",
+      "blob": "037791263caa59a7f32c08cd1caaa428d523611f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-13.png",
+      "bytes": 10982,
+      "sha256": "1307f6fe073506cfde2c0b9fd1ff6de41e664a4fa241a7a506057d5b2fb2c2de",
+      "blob": "aaa8d49cb6c9a4ad3301d35e10321e1eb4c989f4",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-14.png",
+      "bytes": 11147,
+      "sha256": "ea06a74a3b1038556fd132e256007f1a2624f8748e24274f454822036d2b3d5b",
+      "blob": "32f0b4cd4ea6a7947c4bfa4ea825277d0af4cdec",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frame-15.png",
+      "bytes": 11125,
+      "sha256": "7eab0c1bf53c5b731544838696a42eab512624561bc525e7416c1e123ab5284e",
+      "blob": "4fea0bec40822a8ab77978c36199874000627bb5",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/frames.json",
+      "bytes": 9036,
+      "sha256": "c1295e75ff4f3db7cd608e9874612c3e5b0d4e25f2c34fa38ba3da617d4d3e6c",
+      "blob": "cb9ea988f7fe894cc6136bb10e14343cd0875f99",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/index.html",
+      "bytes": 18388,
+      "sha256": "779f7b9fdb5fed9c7110bf24cb285e038c9683e9a5b681845cd5345eb21201b8",
+      "blob": "775bcfa646a95a1553fa1c05b958fd0f72a46b11",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/night-signal.apng",
+      "bytes": 179034,
+      "sha256": "f8f12e9b67ae6e3903d8638903eaef3faf1ff168b2ba28ed43978a34273d13f3",
+      "blob": "ea54b16cd9250f977dce545a1a004033d7f4964c",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/night-signal.gpaint",
+      "bytes": 166639,
+      "sha256": "8d050f2a26f152b67a5cb77716de3779c86ad4643d5ab72c135113a635c481f3",
+      "blob": "664d0b93eef56f2efd5cbfe53e114b92d1a90935",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/poses.png",
+      "bytes": 89227,
+      "sha256": "2f79eadd4d0be30cd47754251ff643f8f304211a1d549b9fb72536ef9f623c82",
+      "blob": "2a87957ffe279779a8c8c55d642e6fb134439060",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/test.js",
+      "bytes": 1744,
+      "sha256": "9b304c07aaa3b7f448cf1d7eb32532cea26d116846e543887bdb0b74c1af47d6",
+      "blob": "1d8a96008faed6006811e362bc8673937e90eed4",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "night-signal/verify.py",
+      "bytes": 1834,
+      "sha256": "d987933147401c9994c4e28048198a641381db4cf5671083cec613daf0becae4",
+      "blob": "615eb1387965be16e3ff470f42fd0b851e597cbd",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pal-postcards/README.md",
+      "bytes": 2146,
+      "sha256": "100a614da94e067bac46d32d05aef5ec626e610f4c535571b5884807131ce63f",
+      "blob": "61630d8864d01eced757c1fb04509d528fc90248",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/build.py",
+      "bytes": 671,
+      "sha256": "13c7995c673b76b7d41387bbcc8e63b606950341ae1c79ea041d7039949fed4d",
+      "blob": "91cee522267d915b93366d26c2a34294a3a5f631",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/cards.json",
+      "bytes": 1757,
+      "sha256": "0ef4dfea4d3c309447e343c6063b72c84cea6dabb4e38fa54d8a360a3befbe77",
+      "blob": "8e4fe59a45b548402627c17a120c24b3c197343a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a",
+      "blob": "c1a1da941ed1f3337fb7af09630096f060a320c0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/cupwinkle-shiny.png",
+      "bytes": 192,
+      "sha256": "33607f914c0b9625095c521023ed00983fa32506c159c47403e13c0f54d486a4",
+      "blob": "2aaff618002d78f090a9311902bca7d7f7e26a73",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/generate.py",
+      "bytes": 2510,
+      "sha256": "e65188ec1be25230b7e3be2d49cfa446e2989af9df85cea90d32d16b80eb3cac",
+      "blob": "a5a6147c48b1ceae5b8653b67690c27840d691b3",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/model.js",
+      "bytes": 2329,
+      "sha256": "6bbbc27d659eccd695a11c86c50a52b3f8be5c06a51fd71ca71a13d7989f6300",
+      "blob": "cd5c31a7d60ad363c37eaeb0474d63a72d4d34c2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/play.html",
+      "bytes": 15025,
+      "sha256": "5f2fd503ab2bbb982f11b9544c1bed9a5f3103a09545703c4e841ee37a2782bd",
+      "blob": "32cc82a5b83e6042f7afdc99bece4823d79b2060",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f",
+      "blob": "74733b3524767484f413b3adb6d865ad08b9cc58",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/rillcap-shiny.png",
+      "bytes": 206,
+      "sha256": "429ee94f6fd0871a9ecb2fc71d1d93efd3aa01e734fbfc2a20836cffc8b6fa20",
+      "blob": "ffa84e430240474b9cc610550393d46af7ca31c5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747",
+      "blob": "39de83fe159f964ea7ccfb8a489682a63db109fc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/siltseed-shiny.png",
+      "bytes": 186,
+      "sha256": "92fd1d726374724a85adc109e1f0bc2f2ff22755648ae5d43526f6b6244e43e7",
+      "blob": "54167cc070d65b78fa2c76db427c7f090c4b4796",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/template.html",
+      "bytes": 5180,
+      "sha256": "01f758d47db8f3c9ed98dd40bb1c528a29c1e9451bea3c8b99af566c0fa77f70",
+      "blob": "a66bf8827136c3d30b3da17a95aeb82aae07592e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/test-ui.js",
+      "bytes": 3384,
+      "sha256": "d199fbc7faca290d990ebb76837ca4a42b607afc2e44690789f83286c0259089",
+      "blob": "e90d4047226c0baed5757819357e6307d2bfac56",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/test.js",
+      "bytes": 1970,
+      "sha256": "1a9c9a656ee625417aa958e6c3e860cda1d265e6a465376c9691cca94d63f54c",
+      "blob": "3b70999757c35464de11cbc104ce575c5ff760a2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/ui.js",
+      "bytes": 4746,
+      "sha256": "9e9b08451880a50d1a90a5f4aa491bf7ec7ab2ef22606f21b49a2a83446534f8",
+      "blob": "79900d63b39f0d2365d24a11b31d007791170653",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c",
+      "blob": "5de59c5c965096ff2fbd7080c2322043144533f9",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pal-postcards/wickflutter-shiny.png",
+      "bytes": 211,
+      "sha256": "b7898cd19604ffb9c6912a2b97fb1955fd6ac96877c8c66ff9a9c49f6b1ca3ce",
+      "blob": "0110a695360f215404af9577a9629ac2bd37798e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/README.md",
+      "bytes": 1404,
+      "sha256": "23e25c2718d61fc20b72cf75abef98ad89a6a3a2d453ed43b6200cbabc350555",
+      "blob": "ff149f7ff3be15eb5d9dda5d65a4283a2204236e",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/bench.html",
+      "bytes": 11892,
+      "sha256": "eaeaf5006cc6d0292ea373fdc9e67449275cc7044a30d91ad6f36a688a3e4919",
+      "blob": "5c4673a155388ce1aee9ec882f039d6982a99d32",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/build.py",
+      "bytes": 458,
+      "sha256": "63867e6aeb4c33555ca3dba9eb866d8045fb761c3b06125d8c78fa4acc859187",
+      "blob": "039ba92ba398aea85f37fb5091f6196f55f3ea69",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/frog-lantern.svg",
+      "bytes": 5015,
+      "sha256": "b451da15a8e7b5d85bf7607aaa8cb6e6f7401360c7bc59adb3b4ed0d84f12a74",
+      "blob": "190d5b04bfddddfbbc682b2b85fa8fdb7dace576",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/ornament.js",
+      "bytes": 6720,
+      "sha256": "924132b58cf389fd3007f9343410d411c4a525c4beb06d57d593798444c90947",
+      "blob": "f4206632e614ce5a048b2ea9f153994e6171c421",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/template.html",
+      "bytes": 4340,
+      "sha256": "1a6c0632a723c4eab7050de0c84fc9869914edf76a8c986518e4b1450f9eb5bb",
+      "blob": "45a23da1c1f2936d3a6129f49723b5f7ed0dfcf4",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/test_ui.js",
+      "bytes": 2182,
+      "sha256": "c2926b9f8746fcd45025d292bd80fe90e386702d81e52ed46af590463e54795b",
+      "blob": "ee16313dfae3135fa3708eecd0aa91bed476b244",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/ui.js",
+      "bytes": 847,
+      "sha256": "879c4016b085bc450938be0ecd5867a6d24ebef2d97daea71d1a529bdd4ff8a5",
+      "blob": "6375de3d0e7cd8bdba3464c68bacdd51d6f4ca5c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/variants.png",
+      "bytes": 208372,
+      "sha256": "1e972b0c08f97f6988dc687c20cc16f1c422eb1daa278be9233dc756f9f98f1e",
+      "blob": "418ea5dd03ec184ddfc214ca9ccb1f7c804437d9",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-frog-lantern/verify_art.py",
+      "bytes": 2410,
+      "sha256": "c6486b67721ac85fbf1873be1f2027d7a513da93c280bd5116a2c9e243af6680",
+      "blob": "2ae9b9c7ad24fa45ba8c3a0cf60fdc3357e2eba5",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/README.md",
+      "bytes": 1680,
+      "sha256": "39e6c655c09f45e6ac0c7515ac66caa49d044394933bb85a49ce21b2023c87b4",
+      "blob": "3ef3abfc6bf7a7e28f489130fd673dd39e0dc967",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/build.py",
+      "bytes": 482,
+      "sha256": "a3d69047db803445c7262604e7c5776ed759da8cd629a4427eecfc6ca521fde4",
+      "blob": "ade315db0b98ec8fb6ca28774a2553bd98b1b272",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/check.json",
+      "bytes": 282,
+      "sha256": "eba68af8be3acc7418b360317436b03ee18d3b854c454b8e5e958179449cfb6f",
+      "blob": "df2d78d482ac6e72724d99c6f2edcb89c856177a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a",
+      "blob": "c1a1da941ed1f3337fb7af09630096f060a320c0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/listen.html",
+      "bytes": 263331,
+      "sha256": "3008f45f19d2b80d5483cbcc61df27c5c78d0656eced01e0c631a85abe9feaa6",
+      "blob": "ee2f14e6d099e06ec20bf32e5e810d24fa0e4254",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.gstudio",
+      "bytes": 2247,
+      "sha256": "83f57098a5317c7316d420e26e12d9a32b564bb3a2430db7d3bd8d1c95f624f6",
+      "blob": "28b51771c5faa6509a47d3d902c1448f51d1f1f5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.mid",
+      "bytes": 1226,
+      "sha256": "57855339d32c763d50ece1975f04f2d3a1f4deb8573b4e72993a0df8d8d942a5",
+      "blob": "a3aec1bbe0942f3eeeb16b0b9b3676e2671826e5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.mp3",
+      "bytes": 193004,
+      "sha256": "cad748786631151c7ed56758b2614814f3a7a8abff13a36220a8d317e8fb6f00",
+      "blob": "4fb9a00dbb88fc594bf301798c29f5e401a03b51",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.wav",
+      "bytes": 1536044,
+      "sha256": "a96531fa4d4eaabdcd804e1579097681db0acd2bf0ef160736748018d6390aeb",
+      "blob": "7e43fc44b10488d9068c9027ba891116e01543ee",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f",
+      "blob": "74733b3524767484f413b3adb6d865ad08b9cc58",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/score.py",
+      "bytes": 4457,
+      "sha256": "be827b5a76fbe2728a43dd6190b2daf2764ce0f3105ef08e472358201119cbb5",
+      "blob": "5b18411beb7656897ae0f59a81263d7a39b5d7e8",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747",
+      "blob": "39de83fe159f964ea7ccfb8a489682a63db109fc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/template.html",
+      "bytes": 3314,
+      "sha256": "b2e228b9944d79238facc0cc2b0401b13f34103f949ea4f9c8b5258ab002d21c",
+      "blob": "cc983f7318a5d9b1e4bc410cc1d6286e636d23dc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/test-ui.js",
+      "bytes": 1873,
+      "sha256": "cd3e2250c322cdbf0cea82925fbf7df942eaee173e5c2ec7763dd83a1e8e4d0a",
+      "blob": "9e5f045af63ebd3b25cce3ce6a6e593756f109b8",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/timing.json",
+      "bytes": 25539,
+      "sha256": "d6439ac5a565a442d7621d3544af673aa1f09b5df0c3034ac32c49608a95b001",
+      "blob": "5c3f74f749c69fa490b8b3564565de03055876bd",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/ui.js",
+      "bytes": 1492,
+      "sha256": "414d05303d43c4dc044a8e7c24914d15c2980cf7e5247a45758052510c8bfa55",
+      "blob": "5c5f595e130cfe04abce51822dab50160aecd1d2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-music/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c",
+      "blob": "5de59c5c965096ff2fbd7080c2322043144533f9",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/README.md",
+      "bytes": 1532,
+      "sha256": "bc803b2325ee0ee28037349ffc0734cbc6752daa378072b9be1c1c502fa06b5b",
+      "blob": "771172170df0665343785b71ba737b98646feb6f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/build.py",
+      "bytes": 5854,
+      "sha256": "e25c70aaba5af2c1d650f5942c519383b7b08e958d851b1a8c9a771d20d7877c",
+      "blob": "27316d40b2cce4d387b808f1fad74494f6f1cf41",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/index.html",
+      "bytes": 4383,
+      "sha256": "b9efe54e0eb5ee100deafb2676254bc6f50e072de2cd16e7701870df9cd1b469",
+      "blob": "0f3846074eb47b017653a926853cc54165ea2ea8",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/manifest.json",
+      "bytes": 13580,
+      "sha256": "c7449efc7e928585c63d155ebfb3490c9ee5d9ea8c6a52558eb9952bece99576",
+      "blob": "250144dbb664a245da19ac8ef2aa44d86f0649c7",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/pond-pocket-pals.zip",
+      "bytes": 1475958,
+      "sha256": "4be70fdb6768a4d8795ab8e6ba82a855ef8684a66fe942148482f92cca2e8b46",
+      "blob": "c193333d336b27c3655a409bbeb9cdf56bfbe3c7",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals-shelf/test.py",
+      "bytes": 3236,
+      "sha256": "0212272ec79690f78b962f0c8137ad6291e3cabb7e0d50553d726413a1502b8d",
+      "blob": "7c18a7c7acf13d30fb05f56f16bdd8c392101e3a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/README.md",
+      "bytes": 2308,
+      "sha256": "4b4480afc605ce57d51abb1afadde169daf8531da510ff7e9e452e2d033c3e02",
+      "blob": "c9b63e6f3692bd4ec18c600634027dc217bcb918",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/build.py",
+      "bytes": 249,
+      "sha256": "1a6e7014b9fd4372bda8a9aa0ff6c4780b04888f969c4f9a788385262b57c056",
+      "blob": "19755c1e9298f75acb6b59ba2f5564b36fce6847",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/contact.png",
+      "bytes": 8500,
+      "sha256": "63e5313b8901caaedb9c578867a430fcffda4b99c20f21cfa970388b72a68825",
+      "blob": "258e737bd0f7393c2f9131cddb3c86d4bb52a7c4",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/cupwinkle-normal.gpaint",
+      "bytes": 1487,
+      "sha256": "3c3e74ec84172ee6710e66289b3f8093e4090b4099d7d4433295be1534ad9f44",
+      "blob": "9e06f21ecfff68d792980f120821007cddeff4dc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a",
+      "blob": "c1a1da941ed1f3337fb7af09630096f060a320c0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/cupwinkle-shiny.gpaint",
+      "bytes": 1487,
+      "sha256": "a58d14d38e2aa39868ff4df46f8c3e8745fe1a3edfac3c46675ff67a4812736b",
+      "blob": "49c1e2e15542b0856df4e6ac326af5aff111cd5c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/cupwinkle-shiny.png",
+      "bytes": 192,
+      "sha256": "33607f914c0b9625095c521023ed00983fa32506c159c47403e13c0f54d486a4",
+      "blob": "2aaff618002d78f090a9311902bca7d7f7e26a73",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/draw.py",
+      "bytes": 5949,
+      "sha256": "14ad170414f4a5a70475026f664dbc70b80637ac454c143ec3f973c0d1eef870",
+      "blob": "fa18137deeac0ba7e2ea0c458c3ba3f449e5769f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/guide.html",
+      "bytes": 14415,
+      "sha256": "216daf1ac7f45ac5aee280d30f4f1d2ad6d7d05d96bcaa701840708fd0f8e503",
+      "blob": "7bdd4462b42ce5121eb25c041b10e8b8dcea18dc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/model.js",
+      "bytes": 1380,
+      "sha256": "40448588e32404a4cda3b2eed4a0bc75e9da2903446af1c77f3486a0d669e793",
+      "blob": "b9f8ae96fe0ea6cb5bb46d2d47e84f8569c89448",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/rillcap-normal.gpaint",
+      "bytes": 1511,
+      "sha256": "274d1ae890e8fe0023876376b91bfaa6e0b5d969fa1aaadb864e406c4075c322",
+      "blob": "d09e0c8d81b358bea29b8ecee2b4215ba771da5e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f",
+      "blob": "74733b3524767484f413b3adb6d865ad08b9cc58",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/rillcap-shiny.gpaint",
+      "bytes": 1511,
+      "sha256": "260973b57edc2c71aeed835f1ae22d726088a50ae0bfa5e3eea94599076869b8",
+      "blob": "1ecdde0dbf003d9e9bceaa0538674f90363a34a3",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/rillcap-shiny.png",
+      "bytes": 206,
+      "sha256": "429ee94f6fd0871a9ecb2fc71d1d93efd3aa01e734fbfc2a20836cffc8b6fa20",
+      "blob": "ffa84e430240474b9cc610550393d46af7ca31c5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/siltseed-normal.gpaint",
+      "bytes": 1460,
+      "sha256": "ca0a8bd82f61fcc86cb966ddbc2ed1bb6fea2c9ecfbcda3ac15636bc9fb7eb1d",
+      "blob": "21ea83de16a18e9b7bfaf8dca8b1080c0534af25",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747",
+      "blob": "39de83fe159f964ea7ccfb8a489682a63db109fc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/siltseed-shiny.gpaint",
+      "bytes": 1461,
+      "sha256": "becc08b46698549a2f11f513ec78950ade24fce4f76abc6a24c5f1851940dceb",
+      "blob": "fd791cb3ab220f960ddde73a824b619f9984c6f5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/siltseed-shiny.png",
+      "bytes": 186,
+      "sha256": "92fd1d726374724a85adc109e1f0bc2f2ff22755648ae5d43526f6b6244e43e7",
+      "blob": "54167cc070d65b78fa2c76db427c7f090c4b4796",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/sprites.json",
+      "bytes": 5481,
+      "sha256": "518fe5610b58bce9cd5444b19af5c4163304939d22e49756e6428154a0fee7cb",
+      "blob": "7c5e26deb346a927fcac5b5060f12af6464b3c08",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/template.html",
+      "bytes": 4522,
+      "sha256": "993ddc3277d82e03448377833a098291b1eac7155bbd6e4ec56d878050891e46",
+      "blob": "4e90799406585ed4d752c283487a149240318924",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/test-ui.js",
+      "bytes": 1783,
+      "sha256": "53d66127c31361d0252f5351378597a59e8aaf4dd6c4ffabe629d90d4055f5a2",
+      "blob": "de2d03213a5870918b0246962d70885bc0472471",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/test.js",
+      "bytes": 1681,
+      "sha256": "3f40fc10fbb4685d9e28934c09d9f21b06ede7b12c7b10b729453e4b91354202",
+      "blob": "e9b5d39ab9d4675e4c3e3fa42d16218158f4662b",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/ui.js",
+      "bytes": 3055,
+      "sha256": "455febe69c9c7178b0e166d06dc2a0c3250a2f2ac5f849beec27bfccf0b2169e",
+      "blob": "a53a235b131ca9842a4abe58e7b5e4dfbe9a515d",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/wickflutter-normal.gpaint",
+      "bytes": 1529,
+      "sha256": "53bb02d8638e1732ff57f03ad05c6703753a17f45633fd9551322be1188efdd6",
+      "blob": "f2153655114ef74ae1dc6b0b8617eb95b5e7eb9e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c",
+      "blob": "5de59c5c965096ff2fbd7080c2322043144533f9",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/wickflutter-shiny.gpaint",
+      "bytes": 1530,
+      "sha256": "4394326749ccd4d8d1044884c49bb064fb213487e34b4d1d5aa6e235de81f71b",
+      "blob": "eab5c332e52ba97fbe32ebd7f2e5e756f3945aa2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-pals/wickflutter-shiny.png",
+      "bytes": 211,
+      "sha256": "b7898cd19604ffb9c6912a2b97fb1955fd6ac96877c8c66ff9a9c49f6b1ca3ce",
+      "blob": "0110a695360f215404af9577a9629ac2bd37798e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pocket-snow/README.md",
+      "bytes": 1559,
+      "sha256": "94c7d964169225bcbe96c459087d3e1933a99447a2eb1860ba41f508b766a2c9",
+      "blob": "93b1484e5506f5c01083658d4c9daa1c5ab5c2a6",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/VIEWER.md",
+      "bytes": 1566,
+      "sha256": "79f48ac3af5d0d29dc3461a6a18c45a50a5b4ce64256a8fb928415e529cd9963",
+      "blob": "5a0b53987348c63a612b772ce13f2a5f6b798a52",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/base.png",
+      "bytes": 24189,
+      "sha256": "f8631d9fda8a55d5df48749e25c6029fca84bf930c275b49ddf7165f753a5e20",
+      "blob": "bc942fb3c99e827a2b6cd53a2f5550d25466f02f",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/build-viewer.py",
+      "bytes": 1123,
+      "sha256": "191c90bae448dd218f68ba62a812d99b1932401f9d09afb5914d89cec51dcd3b",
+      "blob": "3ac008eb0b5312c992b8253bd5f6d28f2dccea1e",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/check-motion.cjs",
+      "bytes": 949,
+      "sha256": "c40118a18d71eff0b1be28de406830e892ffc2e7c4208671bbc0ae6f368e88dc",
+      "blob": "a7d0092f1238c87022c43a99a30c152ab4a16635",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/draw.py",
+      "bytes": 8905,
+      "sha256": "8fd4d9e29f1ede05d12cfe5998884ee779acc06d38e1eadc1b6111dc44022273",
+      "blob": "f8a76a0761e7134cf73e79b5ad25b2fc5bb7b92c",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/flakes.png",
+      "bytes": 899,
+      "sha256": "ee2595a4db8eb58695e446be67023b6d7b5c0c6af77e80cbf0c5bebaedea9ae2",
+      "blob": "31a9938dc36bdfc6d9aa42b4ebb84aa642496806",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/glass.png",
+      "bytes": 3427,
+      "sha256": "9d2aaeca2bad15d7935c6649bf08f159cb8f7a1002c540fec4a30d744c1be12a",
+      "blob": "c021821a4714aabc9d8f4f453527d48596888176",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/motion-contact.png",
+      "bytes": 114865,
+      "sha256": "140a052525193be369c92a73b90b721fb7c93d476483fb6fb1e62c718fb80c38",
+      "blob": "eda34b0292f3fea32b4a90187ada79ae0712491f",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/motion-report.json",
+      "bytes": 165194,
+      "sha256": "0bfb9d13abb3d8087b65d90cdf6b5ff8c736f47852d773bf83030febdcc2a4c0",
+      "blob": "591b865e93c5bec5c51f7c38955bcb48fe2162ab",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/motion.js",
+      "bytes": 987,
+      "sha256": "71ee065ba982cbb9c21d423d7d4d879237f08cd5aaf936b907bae3fb8fff031f",
+      "blob": "f12589f7ab0ced9518fcc17cae082a30f455e4fc",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/pocket-snow.gpaint",
+      "bytes": 42396,
+      "sha256": "0519e2954580d832d289b08cf0cbae55ccae445f51e91924d57079619a2a0036",
+      "blob": "cd04b14384aa298421dc3e346c8be39abae1adf4",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/pocket-snow.png",
+      "bytes": 27167,
+      "sha256": "8584dfb49a94ffb2e82332350a1508f4242b1adab80fcb33c76a20bb5a18427c",
+      "blob": "8aa14fa1af41d6f985b787b7dfe42c210cca6fe8",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/shake.html",
+      "bytes": 179730,
+      "sha256": "cf6068827ee09c673c3ec0d7c871eb42a60bc26bc061277aaec143d633dc6102",
+      "blob": "3ca3288788b12d7b170831ecf8dfe7a2430c3cd3",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/snow.json",
+      "bytes": 2249,
+      "sha256": "a76d636a69ce72e47de98f63b5158a28ccba73b3f45dbed0bd952974ee987550",
+      "blob": "e7e68f4e1b286d9a744d028630a73de0576670d1",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/test-viewer.cjs",
+      "bytes": 2339,
+      "sha256": "0a4b9ff8c9b81643ce363e142c59546efae86959640b48c9eb6fb244620d9aad",
+      "blob": "a60021d1f109aac9b964ff224680c3ea5e55f361",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/verify-frames.py",
+      "bytes": 2283,
+      "sha256": "950c81015f0c1173c067eadf8b3951c8c8a11ae21f1d1ab1275ac2eea8e6945b",
+      "blob": "d213b9177238f8f92d5c69558ab1d3c4947c2263",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/viewer-template.html",
+      "bytes": 3843,
+      "sha256": "aafa1b293324a2650df2745ab5334c537fe07d34d931cb6d83702db5abcadf86",
+      "blob": "712676da50f0585123128e66476eafa0b50fca1e",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pocket-snow/viewer-ui.js",
+      "bytes": 2549,
+      "sha256": "80bed84b9f711c3d191a8adeb8abbd076644ad7012dec1d75e369391d9203a1e",
+      "blob": "af77845622742714ad2b29c5695cd347b09514a6",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/README.md",
+      "bytes": 2303,
+      "sha256": "256b9365630cb8893fe194cf70d3a14dd271af5a5818cc0b194daa3ac4569c06",
+      "blob": "87afe8be2235e15ff74b2b7e35c55e36bf8b96ec",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/build.py",
+      "bytes": 199,
+      "sha256": "e9ca6b33df630ec06d7a1099592db793ca6fbbcee808cef5ec019013246e4229",
+      "blob": "da3d4402d01f20be5551bf0bfc5951b6c390bd1f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/model.js",
+      "bytes": 4488,
+      "sha256": "6c6a0e0857138c6d75446ee8bcb500d0340c355f4c86dcfae68d02c6cc8ad482",
+      "blob": "f9937e866fa830e1d5f121d60ed25da41855d6e2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/plate.js",
+      "bytes": 641,
+      "sha256": "dbb97478798d1877efaf9fd547f91d52d2024c00ef1596ae02aa740354f6af66",
+      "blob": "f985ea09e9ecdd7e3d7b3bdd4f835e805e9fcdae",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/play.html",
+      "bytes": 12862,
+      "sha256": "5cd3307f964f0c1e030a6dd1fbcef56806a3a566e5b552db46f73a9027962264",
+      "blob": "a7d92d428622247a2b348f579756135de80a5941",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/postcard.json",
+      "bytes": 962,
+      "sha256": "89e2c03a07c59ee61a9cb0dd8603e4d958926e8e79db716888585580ff3105b5",
+      "blob": "f399b577590b4bfceff659318fc6b6c9057447bc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/template.html",
+      "bytes": 4546,
+      "sha256": "f60c6b870b895a99d38ebb0fccc1c6e17a230f129bfd92ec1b67c581f31596a0",
+      "blob": "5f7a6d24720ff0e3c61e464765384302e968a0cc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/test-ui.js",
+      "bytes": 3218,
+      "sha256": "b6eb1d2f9ec4c7fbc7ed2d05f96524132cd904fa0277a33c77ca09a16357a832",
+      "blob": "120ee4d60840cf4aec45f394a3bb337fd32cba9f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/test.js",
+      "bytes": 2510,
+      "sha256": "8b542703567dceddc4f94de0fdadb89eed8b6e253dd8f9cf06879d331e43c655",
+      "blob": "355f59aeae15112d40e47988fe9ec062b232811c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/ui.js",
+      "bytes": 3843,
+      "sha256": "e4c36357804eb13afa53102b89e4ba055d2dad692204ead00e9363f8dc2a1e8b",
+      "blob": "787128ccc12c0880e8481084f6ec22ed648954ae",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-post-diorama/views.svg",
+      "bytes": 97411,
+      "sha256": "05390cb7d27ed17c43548b65f9fb2fd58056daf31e88a5fd876ae32a00f042ff",
+      "blob": "d1185267f96af8950b9432b7eab15ceb9cf31a3c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "pond-shutter/README.md",
+      "bytes": 1763,
+      "sha256": "8284efb27b6aa85f17f68f196e0f5fa274af6ef10ed776e3a92b2db7e196be8e",
+      "blob": "df2714896527c87bb1fedca4a2c97f0af8e7dbd1",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/art/frog.json",
+      "bytes": 4548,
+      "sha256": "38ffc905711df57ffae0ba202633b9f4ab478e896b7880066c45a8c50a4583b2",
+      "blob": "0cedb4f9299fcaec7bbc2464601993dcf6b30e63",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/build.js",
+      "bytes": 711,
+      "sha256": "b4fc1bc50f81799aaf40fb34279e593bf846f1c7b4cf4ef6a5959d2f9b98d916",
+      "blob": "a911957195ed24b29520247a5d2480f0bc7b485a",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/build_viewer.js",
+      "bytes": 458,
+      "sha256": "c14b2a269cc5e36c865626cd95c89440ca3c2158079756fd07a14e538bac1983",
+      "blob": "70992f30ab4adfff10e3d1e3d087bc35f6a66827",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/check_proofs.py",
+      "bytes": 2435,
+      "sha256": "3d41c7dfe82d1a3c9c4208ca5192cad9d7cb961aab2d547df83dcf4099c10ee4",
+      "blob": "52056ceeed29d485a78ab0b3e5d354752920a9b7",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/draw.py",
+      "bytes": 2439,
+      "sha256": "5595aa444c6664d4901e62c99eae6bc0717657c916b5fd51e346823b375b7772",
+      "blob": "e2a1f5752b9daa8e880a620754feb6997b8c7246",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/index.html",
+      "bytes": 14394,
+      "sha256": "a792e7493d6cf5ce34473d9347101dc9f04c441e989e23b3220a4cda320c0ed9",
+      "blob": "15cb9dc158fac398e7d8429097d8b06d436d6dad",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/model.js",
+      "bytes": 2799,
+      "sha256": "55db9f8c441787049f5a49c3bf07b387c265e2b2869096823239d0a0603e8e77",
+      "blob": "aef0142678f663855f5f3338f260838a1bdadc17",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/composite.svg",
+      "bytes": 37338,
+      "sha256": "1283a5d473c785891481f7f3f0557ff27f7515026087a81cb706990da73f9e0d",
+      "blob": "6d34aa50b1527a45ac99e004b0487d58e5eaa092",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/frame-0.svg",
+      "bytes": 9277,
+      "sha256": "1dd81c9c6b15bfa8500015c53a990de0d7d82b52aff69a34d7bb7c4660ebf7af",
+      "blob": "7b1801bfef406e7e3b2b55c2fd21bc38cfa512eb",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/frame-1.svg",
+      "bytes": 9390,
+      "sha256": "923b216788567030ced369f50f85daf0d9630631ea49730156e952c3c6b3c460",
+      "blob": "6199bbc723e9161ab31ecc6993753e4beaa9ad58",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/frame-2.svg",
+      "bytes": 9737,
+      "sha256": "9fd6a4b8f4348b980911e6174ed60e762e230bcb0e9fd8f473c322d4a39917c0",
+      "blob": "55b42af4369b3251e6f4d4d06fd922d856928d2e",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/frame-3.svg",
+      "bytes": 8784,
+      "sha256": "b48339fcb13e82e8d71f53dbf890d4e41014accdadff3c1a22b03513753baefb",
+      "blob": "0ec6e30fa49d976280c1f13c419ced0ff6496975",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/phase-0.svg",
+      "bytes": 92700,
+      "sha256": "1e2d4fd9f0a283eab208d6af66d9557ec86145fff3108d00d999017dbda8a751",
+      "blob": "e4cca5214f38990999bb4f13440d50a6f42714ea",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/phase-1.svg",
+      "bytes": 94130,
+      "sha256": "bee4e76b8944f3317b55f1cb4026a50f256850e5473fc040069ed08bb9479568",
+      "blob": "540ee901b2e1a1b6b29978037c6edd9a6637268b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/phase-2.svg",
+      "bytes": 94154,
+      "sha256": "78a6e4c0baea802cf816baafae20a3b40d9d57f8957523e3e4479cb352880cdb",
+      "blob": "645138417b80759289343f3c837bca3c96ec79b7",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/phase-3.svg",
+      "bytes": 92724,
+      "sha256": "3602d0119f4cb468cafef2c4464af6294c83c7bc72d69c491f96a990b279d4a9",
+      "blob": "be34af300cc5fd49ad371d5f8a90098ce1863d61",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/poses.png",
+      "bytes": 4468,
+      "sha256": "828800baf9fd8e47b3b43a94d8de5b4f3c86e0d1831595aa96067d6399c98494",
+      "blob": "2e876710be29c53e1730276b74b2206191b2d52a",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/proofs/strip.json",
+      "bytes": 3293,
+      "sha256": "b062152b5fa6343ddf2f9d7df3923160aa6cff8edcffc24357c26eec17c24433",
+      "blob": "dd9b07b787984a84ad83b7d217cda21bd8fafd0f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/test.js",
+      "bytes": 1738,
+      "sha256": "43d67a4b786b6b0e446926630114cfbf7c227c6c791d423b7f85b712913da567",
+      "blob": "0151866c8ece406736819c0a656c3a1b36314d69",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/test_viewer.js",
+      "bytes": 3235,
+      "sha256": "2bd5458520d6a6426b13295890f4984a64be8669240ef455fe30103d8f7b60c5",
+      "blob": "be9dc7f62ca566c47bb0badbb4eb97c05bc36a62",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/viewer.js",
+      "bytes": 2812,
+      "sha256": "d04366a0094e83f1089f19dfb660239a3164b33a4ea9558ee36c4d3e41d103bb",
+      "blob": "ac9cf236d2c72e61c21c5680a13bfefa47801f10",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-shutter/viewer.template.html",
+      "bytes": 5091,
+      "sha256": "b583f7799edf619193a06c94849014afe30c58bf8b4a99f5a332fa005aafc7f7",
+      "blob": "80ff2aa5ded594c3fca11c56357c67981a370893",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/CORE.md",
+      "bytes": 2034,
+      "sha256": "3e59ca1ff11d7b48e217c23a41b5176c9a762f06b718cc3e29e33405345c2b7b",
+      "blob": "d221f34d2834d1bb78a9897f9bd3707cbb932b32",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/README.md",
+      "bytes": 1752,
+      "sha256": "a14692c167e7eb782a8409049555d2fa14ce9b25d3374137cf28c93a0fd88d0c",
+      "blob": "593a0569f48526d1e94bda0d298712b7d41a6524",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/build_editor.py",
+      "bytes": 361,
+      "sha256": "e7699695fbcdaa0b9be204081d78c744f3a046b705a47317ff3b49a01c274a66",
+      "blob": "2a105110850a2ac315f1748ff956fb2b05e247a8",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/check_svg.py",
+      "bytes": 1394,
+      "sha256": "cccca42c36b2dfdbd1fd980d7b40847e7aedbaa9e11ed41255c3ec29388575e0",
+      "blob": "b83e034faacc4cf8b39032814f08cfff7f8643ce",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/editor-template.html",
+      "bytes": 6847,
+      "sha256": "7227333ceb4eea563ff9868b94b18b110707dde8e14480a12e97a76c59d186ac",
+      "blob": "6c28853b437eb850ab261939f41837cdddb674e7",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/editor-ui.js",
+      "bytes": 5693,
+      "sha256": "3dd62e8243706e9c96d24b57c3ab219c0fcbc34297f0dab79adbce7cd9fc3a1a",
+      "blob": "eb5882872944215bf2df39506b099de29ab1804c",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/fixtures.json",
+      "bytes": 702711,
+      "sha256": "e9ec3c5e508a2d95d46fdfa5b5cc34a7898555864377149e368fb6ab8fa5a862",
+      "blob": "88cf1c5323cf1dbcd3c74ca352be1d6a53989aa0",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/font-source.txt",
+      "bytes": 2043,
+      "sha256": "5e86952a71082c5eac11f46c05e23777d1a348aca7985b1d8050345d5bd18fca",
+      "blob": "c13bfe79e0e5ecc3942aab7d7629c424e2778d24",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/font.json",
+      "bytes": 5527,
+      "sha256": "5aa0359f3a05dda43db562993e1ac75176374ff2b0ad7226ca0919af3cff49a9",
+      "blob": "8d641afbdfb98def78f86e1cb943d4efbdda6fcb",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/index.html",
+      "bytes": 21923,
+      "sha256": "e60ea778d8e2cfae458916a5c3692dfe5054bfe036533ca496af4f3aac40e0f4",
+      "blob": "95ac14082902500c5e02e72fb998dc6376739198",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/model.js",
+      "bytes": 3885,
+      "sha256": "fb064365865595e513a70d92fcc3812fc9bd9603c982372bc93fa2c855af2b0a",
+      "blob": "8fedcf40d7281ceaa09aa39c9bef818b0c8c06d1",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/reference.py",
+      "bytes": 2147,
+      "sha256": "8346a35f15b5188d5641a63d5e2bc054fb607fb60e7cfbbefeebe421765e5667",
+      "blob": "48ffcdec77a7811f1de0865de1ca45480f474eae",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/empty.svg",
+      "bytes": 181,
+      "sha256": "b5f1ba38d11f2e99557f93afa137f6af5b9bb75091412f47603434f295c746f1",
+      "blob": "fa2f36ee462529ae7e478da834d7ef7e5a8b8f26",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/empty.txt",
+      "bytes": 14,
+      "sha256": "a78bfb6effe1a9fe0d08f2544c20ad8ae20ef32768aa00902330c68cf3ab11d7",
+      "blob": "c9e600c979b9dd8581b7caff2240eff86ad34d7f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/frog-label.svg",
+      "bytes": 5155,
+      "sha256": "d4ff3280ff9f90bd85c7fe981093d56eca54b847b7f9d5e34d0ee70b1509ccc2",
+      "blob": "00503f21e0e0d64990eadd2da41dbd6608c025c9",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/frog-label.txt",
+      "bytes": 672,
+      "sha256": "f7cac85b4f093882847b10e2d8d9c7277240663503da489a05f0bb6672aaa133",
+      "blob": "72c3686cb0d62f23b70db2facbf3eda67076c4f2",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/manifest.json",
+      "bytes": 433,
+      "sha256": "593cf1fea92e8acca70259cd7e6948022e30445e9077078024ef905953124c13",
+      "blob": "437e461dbb393f0fb6d9f852538b65eedec0c6f0",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/pond-post.svg",
+      "bytes": 6069,
+      "sha256": "15f8b14be62a40f2b2d81eeee69ee10067b227c4177f518b910c69ef89c603d2",
+      "blob": "49fa739c569efc2bfd5998d794e6d7a609cb145f",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/samples/pond-post.txt",
+      "bytes": 864,
+      "sha256": "711fc93376eedbd0b19dd3ffda4a03017c45b02bf2963e42fd6cd7e9f4905771",
+      "blob": "d0fd1d11ca9ec310a59f1b2b4586cbdee18882fb",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/test.js",
+      "bytes": 2718,
+      "sha256": "e4b374b8fc21236acc7969ed17625aec34e76689f8d58b069b31168c29a7b2bb",
+      "blob": "3f600db6ba90a716cc47df48b83973270e40a6f9",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "pond-typesetter/test_editor.js",
+      "bytes": 6304,
+      "sha256": "26e7c53e9bb9dac53b1cde628fb3875f5828c3f1ef973cf95e8408e802f56385",
+      "blob": "3878e13eb20ae5975571db6d2b9c3483af524250",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "postbox-snow/README.md",
+      "bytes": 1344,
+      "sha256": "226b90f2e96a1959372f785539b47a9910f03d02a8d6cf256e105e4e27af8d26",
+      "blob": "9cf06c436c14caa71e8123bc4879a9f778128117",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/build.py",
+      "bytes": 411,
+      "sha256": "6edb4b65d60e839d5506dbc29d4bd829727bd66fef74fff5b3448367faf487b2",
+      "blob": "84f238a2349cb71a64d70b9d8cbde3be4dc1fd4c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-00.png",
+      "bytes": 7655,
+      "sha256": "ba3860060906691034085d87b45edd7b316cef557d75156cb1bff1b7f62272da",
+      "blob": "5328739dac16e225cca092d4430129dc518dbd76",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-01.png",
+      "bytes": 8178,
+      "sha256": "fba1e5aacf3c9d3dd50b4649872c15be6a16740c6b41197db673076bdaafc233",
+      "blob": "54e9f7f431733b6811d99ca4f41ca36b704b46ff",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-02.png",
+      "bytes": 8309,
+      "sha256": "cab465c3b7eb90190412a1256bd41cb52d21d1a51e139a3e6c639485277e2059",
+      "blob": "a0ef9339793c61d529a2a63161a0b66f85a0a450",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-03.png",
+      "bytes": 8333,
+      "sha256": "23fa73d94677514c92028eb6a890df60a7c572ab2a41ae5719d32cd91400b99a",
+      "blob": "86a4e97099a784f28f7e1fa244d2c36a96b44df8",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-04.png",
+      "bytes": 8948,
+      "sha256": "dbda48e00fb86decb6cc26f69198e9b6334bfa39d7a0c8b083f7302f71e47d65",
+      "blob": "eba6a51061184423c6c06024e3d3dfe55edbb7c2",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-05.png",
+      "bytes": 8855,
+      "sha256": "bfbf1f1a7ac1cd40370096a1c5c48cf93c286339b5f52de9090a1d401cc623e6",
+      "blob": "0a6e30e5efe4b31f1f1a80612cb5d548cd62872c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-06.png",
+      "bytes": 8939,
+      "sha256": "2f71e5e82322109b154e8dcc353ebf4e558830c0c1c280e147f1976bcbfa1a13",
+      "blob": "35b85d1060c8bba9424567815e0be140b0a634a5",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-07.png",
+      "bytes": 9452,
+      "sha256": "6cba73ee8f88d308f21307b0cb935f5db0f7d91d91f5a6129482ebd7fddece78",
+      "blob": "12a56b557eef404039f6a12cb2d269304d2b339d",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-08.png",
+      "bytes": 9542,
+      "sha256": "dd6adc1e405c631b1efb848f38e5276c5e1f34c8924f1d505c340d10f2614abd",
+      "blob": "eaf416e7920af382d2f0fe39a881fea588a42455",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-09.png",
+      "bytes": 8783,
+      "sha256": "257dcdc89ef89bf21964f0bc3d9c8305718d8f24d17ecab42442def0b3965fc2",
+      "blob": "0d40e4884eda53b403dfb3514076d12a69a91dec",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-10.png",
+      "bytes": 8702,
+      "sha256": "9826d286638dc8436734fc2729674d0f977245ddc02eec1a74c46a123a22821c",
+      "blob": "2a8e72a2c8f06c3ae81b4aeb3c38f2d0eaf4250e",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cel-11.png",
+      "bytes": 8688,
+      "sha256": "09d0fa030ab24d263fe429a2e2139d0a8d8bfc35d283498b187e45d454c79e0a",
+      "blob": "0e32a7cb74d59c2de4cc587ca17ac219c8139582",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/cels.json",
+      "bytes": 2030,
+      "sha256": "11b0bda8accecd34208d7b477dbbbcfa984bb9bb9405257b216689186e7bd82d",
+      "blob": "0f28259b981fc793ddab2d982474bb588989dc84",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/contact.png",
+      "bytes": 60740,
+      "sha256": "8657c9e3ebaefbee5650e283725929bae578b9e56a9cda536d9b86394f3b64a5",
+      "blob": "e1ebcec8193974cfb47168a1dbd19794aa707392",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/draw.py",
+      "bytes": 7090,
+      "sha256": "d4212a0ea812e0e2088e78b78ad404dc30ca566c107537f8fc2ca704d4621076",
+      "blob": "a49a4b594ba5116fff0fb7d28c29ec5cb4c8f389",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/postbox-snow.apng",
+      "bytes": 104409,
+      "sha256": "36adc2f6115ea206f8d2e233c9f964be416e0965df9dedbe75b9bed3ef1f8ff2",
+      "blob": "54510cd5a57912b9dcada5cb28f0fb7fc36ecf53",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/postbox-snow.gpaint",
+      "bytes": 83224,
+      "sha256": "0f00c8bcf7e3c1d100588149b6eb37d4b5ae1c6b332282eec24817d6e81df6eb",
+      "blob": "d70c8d24cadffb6e31c01e36cf37855716e89405",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/template.html",
+      "bytes": 4469,
+      "sha256": "e9bef7476dbe66211d918f7369adf92afbf04f1a55312084041ee8e1459936e0",
+      "blob": "63bfb27d7692d97ee5b867fdc1cac1553e66f6c0",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/test.js",
+      "bytes": 2127,
+      "sha256": "9cfe8695514cb84ae89c83c2b4eee088500eba9584063bb68ace26c94addbfdc",
+      "blob": "17e99dab0674831183ae367fa4fd7cb2e8a1e590",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/test.py",
+      "bytes": 1253,
+      "sha256": "73b6958e26c7eed4065351a82b44fc90f9073e55e4698e190b87fe0727431b41",
+      "blob": "1618ef9cf52dd84f645997b6608a697c362d378b",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/timeline.js",
+      "bytes": 342,
+      "sha256": "52a4b175085560f06cf55a321d842a306a53ad5038bb75ab7e68cb0d1099b965",
+      "blob": "fb82af46e9ae7392ccdde2694ee081515284f97f",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postbox-snow/watch.html",
+      "bytes": 145959,
+      "sha256": "57e274138370a2b9738377ee06502cfba281845e27be51ea6166939e594d3089",
+      "blob": "af9fcb8befe8580d801984272e4b3b2ee020f5fa",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "postcard-press/README.md",
+      "bytes": 2191,
+      "sha256": "da0829d0d6223124bd1972fb00c87347ec481d1aaa7a6c355a97c1ef86029dd4",
+      "blob": "bb00b3785b747124fdf59420f60e9cc896075956",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/build.py",
+      "bytes": 590,
+      "sha256": "bc7aa72116be630c06a6ed2dea765a5ed297a497f93e41474e5ae1b7d460a42f",
+      "blob": "ffa521db5cc3e2b9fe1e2eb81dbd893aa7d6e6bf",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a",
+      "blob": "c1a1da941ed1f3337fb7af09630096f060a320c0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/example.json",
+      "bytes": 181,
+      "sha256": "886ed8c7fdf03d878d6904375c60e29d7f752c0106f9d38e6246aeee8ac097db",
+      "blob": "791514e6d60510e6f6f9e1dac29bd94a184e5022",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/model.js",
+      "bytes": 2329,
+      "sha256": "6bbbc27d659eccd695a11c86c50a52b3f8be5c06a51fd71ca71a13d7989f6300",
+      "blob": "cd5c31a7d60ad363c37eaeb0474d63a72d4d34c2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/press.html",
+      "bytes": 18998,
+      "sha256": "15618d91c615e919b05e5d02e206e650e8b3d9455c7a347290e79100302dd524",
+      "blob": "248948e148a6e9bd53eade7fec0144abe30746ae",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/press.js",
+      "bytes": 3202,
+      "sha256": "7669f6f35ba32ed08505052b9627c172286025e4eac998d3c4c4032e369d7c26",
+      "blob": "6e4442a5128310745036bb993721c0f77037d121",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f",
+      "blob": "74733b3524767484f413b3adb6d865ad08b9cc58",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747",
+      "blob": "39de83fe159f964ea7ccfb8a489682a63db109fc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/template.html",
+      "bytes": 5308,
+      "sha256": "f1eace10d7586d906554af7c3a4a756168050ea0cd9dfe9f9b2587c97aae6f3b",
+      "blob": "9e1541012647490d9aec1142d3f3e4a7e559734a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/test-ui.js",
+      "bytes": 3436,
+      "sha256": "532f861ab21dbb8d1f0d174a0e9be77b7a76a963c0357089466ac00ae06bf78b",
+      "blob": "8685cec20ebcb8c1d5c671b77613c95726ec2078",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/test.js",
+      "bytes": 3332,
+      "sha256": "1e38dacb41318dda713b7bf4cef30c5c9b9cc9076c471dc46e271a754eaf850f",
+      "blob": "ff08a534ed30793e773c813083f454155f39f323",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/ui.js",
+      "bytes": 6907,
+      "sha256": "7b1fd9ba52e72d1bcba146ec2f71723c935f501e72f3b2abae837d360d974ed9",
+      "blob": "bfddb3d958cc6ec29da1c75049e6a99dcd99f0ee",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "postcard-press/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c",
+      "blob": "5de59c5c965096ff2fbd7080c2322043144533f9",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/README.md",
+      "bytes": 1323,
+      "sha256": "988eaa53a4bfe48f5269d8b12b7ba955b0543efbde92cbe762cfde7deaf695ba",
+      "blob": "32cfb92b84ffb813d80bd6c06076d336b601bf1c",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/build.py",
+      "bytes": 400,
+      "sha256": "fc8c534bd3dd624f4689f1cd697a39195a533dd9570ff5fbd39f0bb28ad5ee11",
+      "blob": "c7dba1e41589c15443b5e71d7cab3f282b7a3988",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/comic.html",
+      "bytes": 132757,
+      "sha256": "51bef7f9997b2bf29bf23ab59b66fcc99dd7738cf4f1001f7e7ff9d7e841a2b5",
+      "blob": "f2838d632f11ee67ece45a6bf5cdeffae76447bf",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/contact.png",
+      "bytes": 79326,
+      "sha256": "e62e333ec29fdc63c2c815a51267c83173164aacb0f14a008066f673bab47962",
+      "blob": "60925ecdbe347e2d93005e1c56e11955097eca8f",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/draw.py",
+      "bytes": 6516,
+      "sha256": "86a259556bc601d5a242e22770eb46bed4002f3ace6e75d2f89be992ae52ca19",
+      "blob": "e01b5700d3990aa1b681966a41bcfc9ad8d54eac",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/pages.json",
+      "bytes": 2508,
+      "sha256": "90aa0307546dfc3711b1e63ce93456a613aa50ae26f9758c7c4f73e88cc5592e",
+      "blob": "9d6a7c29d2fd111e8cad4374e3b1e48c47c650b4",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-1.gpaint",
+      "bytes": 28134,
+      "sha256": "c9d05bee9de3ff28bb7b52c79bfe9c5edbf02e51b5aeae33f26cc4b2448b2394",
+      "blob": "74f4ac199cb8268ea4cadeba5bf4818ed50f7c12",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-1.png",
+      "bytes": 24347,
+      "sha256": "496d22e2819110d4f1c7659288e713326818b42b7d312acf63808e59beb46c67",
+      "blob": "7d7dc1564a91e01bc38def50431e9cdf1f8c8f4f",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-2.gpaint",
+      "bytes": 30356,
+      "sha256": "6c9153db055ee985659686534cb16fad36e86ec97ecbeaba55ad960f278b636d",
+      "blob": "4a4d322cca16dffc57f3b5fb33ea7502a9332732",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-2.png",
+      "bytes": 25085,
+      "sha256": "9fad7be3f200719167b8d18d520dd3ec9509daa0fcaca891f996b0066d61b733",
+      "blob": "c774c24d21d06cb596f1b7c6b5895b4bef4ca9c3",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-3.gpaint",
+      "bytes": 29606,
+      "sha256": "70e03873b0b5132aeae6f1394d947a8ceaca24e26b32ed94b6c5d3b8e483b2d6",
+      "blob": "3a5803a04943d6b43a726b8ef240ff74e9d436bd",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-3.png",
+      "bytes": 21351,
+      "sha256": "ddd94524680058dfa10b0e8c1bed86e1206f6f462154372acdb376a4a63d5a65",
+      "blob": "14f50f1e0ecdee0efb9a890a397cc2a68c76980a",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-4.gpaint",
+      "bytes": 31771,
+      "sha256": "2937e64b76a477a0e5eca0dfe6ab72311f55017c76a397cada840793f9a33f07",
+      "blob": "39ef023259f2b522167e477c2e4afa8bcf58c82e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/panel-4.png",
+      "bytes": 23269,
+      "sha256": "e085aad376be34c3073cb00c029f7a62e22e77a0549965734ba0ce6566b2c0f8",
+      "blob": "30c04090244e3fa286572e8a0cea4fc2f1f48272",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/template.html",
+      "bytes": 2801,
+      "sha256": "1303964b6b7ab851200877e20d288da02f365c954d6fb62fbe3d7b4611dd12dc",
+      "blob": "e53be25b0f3369f4fc4a305e8ccf883966edbd19",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/test.js",
+      "bytes": 3217,
+      "sha256": "7602c8567d9ed4f83614172b56e765e5fada4ed5b6be3c26ceeb87300442b6c8",
+      "blob": "c99ec0be5c6dc3bfb82a74282632ee15dc0d9ed6",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/ui.js",
+      "bytes": 2337,
+      "sha256": "45df9c68e605e1c8cd227da930ba463c30621ed2eb3fb3b51c8e0a3ceffe5783",
+      "blob": "9a47bcd7ca1bd0ef79ddccb35a0d25f5447b7987",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "puddle-umbrella/verify.py",
+      "bytes": 1047,
+      "sha256": "9b0c2c7a44aa7a52ea20a45d03154839e79a972d13fdd819227e05c72a95bcd9",
+      "blob": "77b8ff4b910f780753db9cdc60a39e96b3862ffa",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "rainbell-courier/MANIFEST.json",
+      "bytes": 1158,
+      "sha256": "3a5ba60e532f532fbfbf8a8746dacd8251188cb2f2a32a3c71a3f9e91c995a62",
+      "blob": "a401f2bfcc380f57f6040412086c7a7076bd693b",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/README.md",
+      "bytes": 2010,
+      "sha256": "a2efdd59c0266792829cc45b97cde4f08dc0f9c8bb0c451fbe713c064c874a32",
+      "blob": "47505d1ef7ff1e587393243c99859177cfab62fd",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/back.png",
+      "bytes": 233903,
+      "sha256": "3ed94c8268c8706fcf4dca321cd3483fea60fe2862878024ed817256d3f80889",
+      "blob": "ac4520e73b5556468d426fb708c08228c06ee908",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/front.png",
+      "bytes": 236966,
+      "sha256": "1b45b2276ea0ed9ae0b514a24f7b989cce8d12aa731607e91aa18fc84b72f1c3",
+      "blob": "a81fe552c0f3ff144e8ab41d2ed66972d3cd75aa",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/index.html",
+      "bytes": 946466,
+      "sha256": "7987502835a5359ff025a2812d6c3a97dc690a11e183e84391d459f52047f913",
+      "blob": "d45aa55d6d8a9a06a206d46ccb644bb9245c1298",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/rainbell-courier.zip",
+      "bytes": 2181479,
+      "sha256": "907c4e47db61561cff32783724ba1bd5fd404d46ce7a8d5b120fb93c15ff4b32",
+      "blob": "8f062b32892fade39d36b10f16f929bf86336564",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-courier/threequarter.png",
+      "bytes": 236759,
+      "sha256": "4922131c1edbd43cb2f017b4273681d766d3411f62caa95e0a223ff43da366c1",
+      "blob": "7744ab6ff5fa8cd99dc138f6719034534733d138",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/MANIFEST.json",
+      "bytes": 1002,
+      "sha256": "6456cd5177a077a80b0e29c51fb83eefccd16175653c4a8513ff13cf5eb7021b",
+      "blob": "1e3748ff5096c7f5cdd2438855676ec2780471f6",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/README.md",
+      "bytes": 1992,
+      "sha256": "56509dd26bc59641bd65a45fb8543373c0cf05ac0be56f61d23e092874b1979b",
+      "blob": "9b7dbaef5470fb4a3544c4dd3767afbd1b913af8",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/index.html",
+      "bytes": 905664,
+      "sha256": "8475e144c0627a2cf972a1079bfb22a919796482d154377140ff3de3c61bc03c",
+      "blob": "2cbd2099a159664222bc8d93982e400ba38a1de8",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/poster.png",
+      "bytes": 219231,
+      "sha256": "78ef038fddf6c3447443fa08333e9df7338e7ffcc9359350928b776398216583",
+      "blob": "45e6e9f67bd0a5d059370d02dc4a5e3f46a07ae1",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/rainbell-rain.zip",
+      "bytes": 1303705,
+      "sha256": "8b392c0a842dafff0fe5339fbaa9e213ce20a7fa2ae6740561f6012ae2499bd0",
+      "blob": "5ea39d97552a383250ba5fce766976d39fba9e0d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/review.png",
+      "bytes": 458376,
+      "sha256": "49b1808cd601e68db4a72bed92eeee376f9f2713ed12737e515f4940b5c4a19b",
+      "blob": "27eed9ea0b356b2137f06794824dabf76041769d",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "rainbell-rain/validation.json",
+      "bytes": 4820,
+      "sha256": "7ad99110904c0250c55ade918c3e9072a8889a8642145831b215b24c3a3a33c3",
+      "blob": "d2ab872cb141ef9f365eae276be1e00465b98100",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/README.md",
+      "bytes": 1935,
+      "sha256": "5d34ad1203a764f758f8a863932ca1c5ceedeaf695c0b7f08794871f440d4dd4",
+      "blob": "4e2f869fed624dedb0d909345f250f1e1d649505",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/build.py",
+      "bytes": 394,
+      "sha256": "d7d871aa5e0dddfd707c408f37d4e9b4ba0bb7acef246a42122d6b1255f085b0",
+      "blob": "e21d22e234fafa30527fc3d152a184db4796a021",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/draw.py",
+      "bytes": 3669,
+      "sha256": "aa005f8e54fde0776fba6c0186cce117c3a14113d7fb9d382ad0c2ec7c585936",
+      "blob": "609a6399a7e7be5850ce91b73bf9f4ee8e5b438f",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/ferry-motion.apng",
+      "bytes": 314556,
+      "sha256": "88b68c4ceaa4383a47630d307e3a15961acc3a0ea99c3eb0d9e865157895d78e",
+      "blob": "f9214427ae9e7641c43edc54a65cd1563d595163",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/ferry-motion.gpaint",
+      "bytes": 460400,
+      "sha256": "8d356d073d74be00a56e7d29a74543b31f81110f037566cd1abf2504bea550a7",
+      "blob": "d109172d98689da20f86a5c8a26b0a6da3db569b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-00.png",
+      "bytes": 38954,
+      "sha256": "075f61cfc9556ac7ec7b4af7f0652585c64a6ac55c63b94e00ee57f0b7ddb5e3",
+      "blob": "4553377dd047dd8aa640f738c9fbb011dceab13b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-01.png",
+      "bytes": 38556,
+      "sha256": "2b3b3cd26e0de2201b7b5fb07d1449f5f9b6d3fe4b50020701085ba665efced8",
+      "blob": "c9c3c4a50045c874f1e0a7740644a5bcef602bca",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-02.png",
+      "bytes": 38539,
+      "sha256": "6465e5ed5fbff1efd16cbb5e2cd97d24f4e18e6f79876de45e92d78e6c6d61b1",
+      "blob": "92c491411e009b0948fb1c54add35306dcbb27b0",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-03.png",
+      "bytes": 39508,
+      "sha256": "72d2d3ba699d6eaaef41971693b5f5c005fb8b9480eaa2c2368614251a6b270a",
+      "blob": "7e137c402415f94f8fd86304ea56cca609af59f8",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-04.png",
+      "bytes": 39639,
+      "sha256": "fc69d1b3c60d1ecf1c17aa7e80ebd2e03bad1ad55b6d2ebf0311f0557b7db85f",
+      "blob": "84cea4754aa5134841d04abc6f93347c19028374",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-05.png",
+      "bytes": 39850,
+      "sha256": "4d6c85955c296507166c6d896645aa572a5955fcd4a30034348e3c34a5c79317",
+      "blob": "bd0432e113bb0a9c568282b121ea6bf3b9743290",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-06.png",
+      "bytes": 39791,
+      "sha256": "e74d4a11d36c3b6b1b4d59feb5caf4e93c01e2364d66fc7571c42e9c75bed17f",
+      "blob": "b6b5aa1474e1a061aa579825b9ecbf69b287feff",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/frame-07.png",
+      "bytes": 39682,
+      "sha256": "afc4ebf76a05c122db141fad2bbac7c03e0d751e07659c23ff10d6577b3ab093",
+      "blob": "6a481e53fb30e09cb7f42a2b76bb2c834fa50ff5",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/poses.json",
+      "bytes": 2337,
+      "sha256": "a1bc19b3e466f337a9c6d1ac545d0e1bf248a0dfc9ba7d258b39f2efa4b8e2b3",
+      "blob": "863dfc5d98a4fefbb95aeb76ec330a446d31361a",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/poses.png",
+      "bytes": 202099,
+      "sha256": "b39c2a82ed19190e236366f247605a93105cfea9d2505864b0527b8f6ce122fd",
+      "blob": "338a30049ee69216a0b6db8859ef792dc2b81edf",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/study.html",
+      "bytes": 428181,
+      "sha256": "7b72034f33767b9db1b42c0d0126fd4eacd423795fb7c870e9c1932cd408b31b",
+      "blob": "aa7a8a68680a2094d50dbc4be65d78cc16f5f2ca",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/template.html",
+      "bytes": 3830,
+      "sha256": "025b4a6e0706ec1c17daa175b1cb28bdd2bd3c9bdc92374b33aeed53417e832e",
+      "blob": "f0e44538ec6f72e747dc9b44fc7468bc7abf927c",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/test.js",
+      "bytes": 2717,
+      "sha256": "a655e75b5579ab654524b8ab885cfaa61e99b0d2911e5d4145a6306da5bd71f5",
+      "blob": "15e854aa4a8441e9df8c9bd86d45fc90c263cb71",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/ui.js",
+      "bytes": 3234,
+      "sha256": "bea258ff55be831b62740a0a42462d5b129922d005b53b2b832dd58a521eac09",
+      "blob": "ee38a8e05d0b6520d27d37003d22425f2d31d322",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-ferry/verify.py",
+      "bytes": 1873,
+      "sha256": "0380d3fe0c78cec770914f21c05125615a2d3457c7dd18d7271df767499d4440",
+      "blob": "cc280940fcf22d625cdb8d0c3bd61a1103328dd4",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/README.md",
+      "bytes": 2114,
+      "sha256": "8bedca63af54ad70f28781f34464a78a5238adf557e7034d7cd61a4cacfa6ef0",
+      "blob": "7e2de9bb45a99358b4953fd7fed9c0ab8a48c2ce",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/answers.json",
+      "bytes": 469,
+      "sha256": "be7cca5b9a7b54a23e960355f77f9ba24df0f70f79cf142b2deceda5b7fbd02a",
+      "blob": "b0759cda82d3164ba2a4215bcdd134825a94aefe",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/build.py",
+      "bytes": 628,
+      "sha256": "70957e2977897693946eea105f60c672f2a5ca3737981e6465d808165abc02ed",
+      "blob": "21318f0b235b3af55051cf90fd754356638489d7",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/fixtures.json",
+      "bytes": 74206,
+      "sha256": "bc0b0d1ee1709fce913dd6a7b4a46059f5a4723ee00cf9a0dbdf00871f4ddfa2",
+      "blob": "266cbe80348462d4a5245627b28110a7d16facaa",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/levels.json",
+      "bytes": 312,
+      "sha256": "6ebcc5a09243f9b27c1139f6fd3c6a8c44af98986380664005267b48ad5649e0",
+      "blob": "5455affd0967ee1fd1de0df258d79b31415acbae",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/model.js",
+      "bytes": 1724,
+      "sha256": "be15b70f0309c03b5e94a11524da52465503c4d6e9a82c665b93ce071ce2f88e",
+      "blob": "ee06637f03bf74668f252ff4f46bb66a09bc4090",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/play.html",
+      "bytes": 39467,
+      "sha256": "d3a4f56f88b337bca31173980b5f80956a32a6671af8b5963bf34d1853cabc60",
+      "blob": "59b142f94533ac0f216e3e3138240af750f0b2cd",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/solver.py",
+      "bytes": 2745,
+      "sha256": "1252f5b6df1ce03fefd274493d85a470dc7e6292c7605c5b164a422d322bb6a8",
+      "blob": "8b419b7b0af9ce999bf6edf896f0e646ca0410f5",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/template.html",
+      "bytes": 4792,
+      "sha256": "668a92f566e3ad8a942c252ac7b83725701ea7b86cf0c3ff7a3e2733195d0df4",
+      "blob": "8b3273a07d8c8f8e22dfdfd74fb385abad98f224",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/test.js",
+      "bytes": 3766,
+      "sha256": "5a1073d0f32cada5052af1f90938728729763547c44adcb9bad1e59ff978d65a",
+      "blob": "cafab5562960da712c999bf7032e8dc71d988568",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/ui.js",
+      "bytes": 4299,
+      "sha256": "f395985b765feaf71affa54fe3a0bdbc77ef8dbc2d9fce98b40e2ae4fbd8bcfa",
+      "blob": "7276f5ca95970569474dc7153858877329136c24",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost-seed-ferry/verify.py",
+      "bytes": 2527,
+      "sha256": "67c9fd83f938fd3891dc48dc3c1b8e8b83d627aad80c3119d868e691b5e49652",
+      "blob": "03bf098c703fbd4021cefd15db7d9dfa2abf8831",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/README.md",
+      "bytes": 1874,
+      "sha256": "f4ac0f32ce511431448ce61599ac3650e91b00ecd23994bca95379d5171e0314",
+      "blob": "e05f41a95a248f1d37039bac3581ea23a508927f",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/awning-moss.gpaint",
+      "bytes": 32065,
+      "sha256": "7e3f082d2b02a6d1d9895c118bf7a909385159cc8d8c7635d922839c6bf43c9f",
+      "blob": "7733034dda4d3d41166c54a305c8dea2fecffc98",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/awning-moss.png",
+      "bytes": 20872,
+      "sha256": "37a4650f15cc505b7f811de94d106ebbae1b495a5f2519cfa9a2c41f2cf0ca25",
+      "blob": "71433afb9944ff5ae7a1bcee449d183444c8800b",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/awning-violet.gpaint",
+      "bytes": 32089,
+      "sha256": "93916b608ad0158d547f338009d04aecb50a53ce57ae835069fd1bd093415b2f",
+      "blob": "dfb3cdaeef457ab2fa17345cd9196cc9892e8bd5",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/awning-violet.png",
+      "bytes": 20817,
+      "sha256": "48c0f5c678ecba44d8d84c2c3dbc834c22566802545d55af3ce9298f98430182",
+      "blob": "e9161f8619186b1a4fb99cdc0a60d93f198b2221",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/beacon-moss.gpaint",
+      "bytes": 34028,
+      "sha256": "76b926edd57caa03aca194dec7e670cc8fac8ff605cd6433329f571d4cf7f067",
+      "blob": "bfda97d48491aedf4637c1888b899c9dfd734ac8",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/beacon-moss.png",
+      "bytes": 22529,
+      "sha256": "28533f01e7a188b50dbdecb8bb34c5de1b8d006ce51cb0e5e6b26b4d63f55ff2",
+      "blob": "31e1400e59cf32fbb487b27cf7cce5680ce4a485",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/beacon-violet.gpaint",
+      "bytes": 34038,
+      "sha256": "717db829c0ac5ca6a9bb3bed11361aeb3ea622e8b9c83df4f7ed3740e45c2660",
+      "blob": "5e625f6411f127917edcd4501438dda55e55b36d",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/beacon-violet.png",
+      "bytes": 22571,
+      "sha256": "b6dba454b89277c63436602bf681f296c9b8db64567f70ef24651440210339e0",
+      "blob": "4d27205a37af3126a39121bdac007107d6ac4e2e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/build.py",
+      "bytes": 1617,
+      "sha256": "6a681dc6f3fd34981df399540114eefb611652645737432533aaaf2a6430ea3b",
+      "blob": "ee66b787578991027ec50b6ec7c3bd94000265e8",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/cards.json",
+      "bytes": 4973,
+      "sha256": "ed51bc9306de2f2fd46e04537b1fd353808e4940d3125c1d5f2cfea77762f02b",
+      "blob": "9f8a4a47a39054a0cb7b3cd6c6d36a0ff058e8bd",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/check.json",
+      "bytes": 69,
+      "sha256": "750396500f12456923e20ab308a41c58616c2f4c6955cb361e1ef5849b089725",
+      "blob": "eb59dd630d1243ea040aeae253158b172d1f7bb9",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/comparison.json",
+      "bytes": 743,
+      "sha256": "c312d6f11435eec490e92d3f950e75167ea8315ba8150771e4ca442e9ffe1dfb",
+      "blob": "70ceed96d6aa3eacf182e3354a51eda5992bbc12",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/contact.png",
+      "bytes": 123690,
+      "sha256": "05c1b9767455bfbdcc3226c77871e5d360d0f081ccb89372ca3758189f802d00",
+      "blob": "dbb7da678fbde417cf366e4fcd010b4900265cf0",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/draw.py",
+      "bytes": 6195,
+      "sha256": "86aa59515a154596c3b99f70aaa436a03ba9f2eda3bd4b0bd183b9268e5e4476",
+      "blob": "6a2313d90730fdc7ae4e4b6ff4179afa54fd5941",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/ferry-moss.gpaint",
+      "bytes": 32686,
+      "sha256": "c360bf7dbedec7b3ae9540cba70ee2465fa829734707e5a35b4294938c011c31",
+      "blob": "e7ae2d61ed74420d7897c79669c89b062e041c8f",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/ferry-moss.png",
+      "bytes": 21335,
+      "sha256": "70ea2674e931b291372397cf538636a4056cac689bff1baf0ad145fb4d56a1d4",
+      "blob": "55de6e48adf7ee9b10293a7038eef43ed12c0077",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/ferry-violet.gpaint",
+      "bytes": 32677,
+      "sha256": "ef5e4a895d11cd0613314a7c8ae4217ecc11681b6f2d29c6cec81cfc767deb1e",
+      "blob": "fae809b0f0084af4a4c15cb63ce71210393f587a",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/ferry-violet.png",
+      "bytes": 21279,
+      "sha256": "559063edfd28da40076581001c2256bf52346074fee31412846f5d8541f6662e",
+      "blob": "0f64ffeb2fb7e5a5885116d16215bdd19c0f481e",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/template.html",
+      "bytes": 5078,
+      "sha256": "4f557b1ed5f0e4fec8131287814907c851d80457bcccaff903ee6ba27a4ea35c",
+      "blob": "7ec50bb2b071d95d2e2a5d32b7a617a070f095c0",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/test.js",
+      "bytes": 1706,
+      "sha256": "e86630db033132e237fda98f2df3b05055fd5c82bfff7e298aa3cf10e49a36d9",
+      "blob": "46dab338f4e5bd7169b81291d19ed26ff7131362",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/ui.js",
+      "bytes": 1863,
+      "sha256": "4a2d3e9b995a3abffdadda64cca8e5f86bcf9d041a3cdb0485e97ec1eb07541e",
+      "blob": "94364dc1ab37df6502db00c10af36b8870891329",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/verify.py",
+      "bytes": 1365,
+      "sha256": "9457d19d9de0bebf4ad8db5f15a56064af88be81062a96b42e349e2dda19d4ba",
+      "blob": "e8ea7f3ae0183031e850d0cbcc40cbfc9cc02435",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "sedgepost/view.html",
+      "bytes": 264096,
+      "sha256": "e0c8e3599fcb22ad576a4d92fdc0db980b3515bf4d78446275b42d5034b5925a",
+      "blob": "dea5d794b3d460e5a59e7c1abb8c6e70bbdade24",
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "path": "snail-painter/README.md",
+      "bytes": 1654,
+      "sha256": "3ee988d01f10c390c5a9943731223d0b8e6e045917d970c2d2002db0af64dbdf",
+      "blob": "61451176ba0c526124225849700b7726ba5bbd03",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/build.py",
+      "bytes": 411,
+      "sha256": "6edb4b65d60e839d5506dbc29d4bd829727bd66fef74fff5b3448367faf487b2",
+      "blob": "84f238a2349cb71a64d70b9d8cbde3be4dc1fd4c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-00.png",
+      "bytes": 14222,
+      "sha256": "0b55542e9ecdcf69b483e8557069f9123125f6add89660a3ede4f8885119e464",
+      "blob": "8753d62d520ecf5d4fe94db0f5c89ee146dfea49",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-01.png",
+      "bytes": 14533,
+      "sha256": "781caa8bae03308a69af7aaea89f0d118bb47e0018133c5d8f4d8e7a0aa69164",
+      "blob": "8e019792b8cdc4191d5d9059df2daf30f80f7423",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-02.png",
+      "bytes": 14725,
+      "sha256": "d7eadbcc465354198d0d29471a186e385b403539b57ca70526baa78239a6432c",
+      "blob": "9492d8d77b1b6cfe9f755d6353fb5108b8eb8d22",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-03.png",
+      "bytes": 14763,
+      "sha256": "3458aa186f7174ede196e4641f4f8f3870b0d1f6a0e388a3a65f2208a7ea3e4f",
+      "blob": "7a703bd472930be8b9039adc6576bca53741765f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-04.png",
+      "bytes": 14727,
+      "sha256": "cf2ad2fb8a3cd6606b08fb13397f388c505f0b527e28c9dd45df9f5879897896",
+      "blob": "c07af55b6cb7e43eb6d17a7e8d8af1ce046bf2b1",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-05.png",
+      "bytes": 14958,
+      "sha256": "f402ac1e027ea570c77d512178db0d029c8ea36ef02a7cf9fd67515a4079b5a7",
+      "blob": "aaca3a9ac1f7050199060574008ff392bdd0b56f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-06.png",
+      "bytes": 15052,
+      "sha256": "6d3a2dcfee7de7ac9ebf4eec90417f50a172d5b6df7f9bc3ffd4799adb1a3cd4",
+      "blob": "446a5c50ff6a6cafcb655f45d7dd454fa8eb657a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-07.png",
+      "bytes": 15200,
+      "sha256": "bcc1e43246f318452ffa367501b29ac7d38a107d104f9b6ef3b65115f4f29d2f",
+      "blob": "9a9f439e8f7bfd03e4503b8cf7e536adbdc6774c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-08.png",
+      "bytes": 15518,
+      "sha256": "6c14a726807acf81d9a966700be087aa461a9002d1436a9fc1f9fb0dcbbf62d1",
+      "blob": "ea3712d80d856c1e2612a692239d576243ba1c6c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-09.png",
+      "bytes": 15621,
+      "sha256": "c84167b6b37426bbc46850b7c4b090c7d92b30f8096dc7df48f0087b57b965e6",
+      "blob": "4b8b271bca968bee40542b0f636651e712db399a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-10.png",
+      "bytes": 15724,
+      "sha256": "2f8d0405e9e9bf17c620e0cd52e4842e90291b5d972228507e6175c26fb9773a",
+      "blob": "f2edbf91c1b546f83a9c83989bc81983a12f8acb",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cel-11.png",
+      "bytes": 15557,
+      "sha256": "61ba0b519210cfe667815a588140ac44ab7a3c913752e563e3588ab43a30f567",
+      "blob": "b2c65e27665aa11eb8dfac13ee6eb96e57c36294",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/cels.json",
+      "bytes": 2081,
+      "sha256": "59d4ad0b720a6d418f6819e61c5ca8558de52917f9f986fa81ecd1ad30a6fe9c",
+      "blob": "5fe2f93e72481082e458fdba2cdd842529d89b92",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/contact.png",
+      "bytes": 85057,
+      "sha256": "1f3d8ed93a7ab47830020fd4ab33719432885c9bc69fbc4bbc4c4c76bc566e30",
+      "blob": "6d07de5ffa78aedd2de09a91f304500d51487db6",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/draw.py",
+      "bytes": 7150,
+      "sha256": "d1ab269dce9ac39ea0e70a6ea6b82444c4499803af0dcded44ca6541eeec45b2",
+      "blob": "9bf0a7311e0a485aea838553f0cbfcb10b938549",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/snail-painter.apng",
+      "bytes": 180625,
+      "sha256": "149cd2b0986513f17da68d4d45c745e0d1f84956bc5678d04255de15dfc629ca",
+      "blob": "76e00d656d2d3698efc1300c07078c718ca73b06",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/snail-painter.gpaint",
+      "bytes": 286776,
+      "sha256": "7f647893e295f614c9f7cae84413002118206da67ef09f01b149cd9cbd5a8e79",
+      "blob": "6d2c563d1dd708cd1e00aa30a53858bab8f3d375",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/template.html",
+      "bytes": 4612,
+      "sha256": "4371f511818d7df28e09bf84f9c3d0fb56026c8dd9cf746eb36ed946a14d9058",
+      "blob": "69878c7defb2006592808437324d1c3ebb4fdf2d",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/test.js",
+      "bytes": 2127,
+      "sha256": "9cfe8695514cb84ae89c83c2b4eee088500eba9584063bb68ace26c94addbfdc",
+      "blob": "17e99dab0674831183ae367fa4fd7cb2e8a1e590",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/test.py",
+      "bytes": 1401,
+      "sha256": "ec3d6018650472787a3918abe4e3fb17ebca5d921f378c12ff9c2d66b1942eb7",
+      "blob": "b196bc508d4695c99b19fcbf81b952e45679a508",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/timeline.js",
+      "bytes": 342,
+      "sha256": "52a4b175085560f06cf55a321d842a306a53ad5038bb75ab7e68cb0d1099b965",
+      "blob": "fb82af46e9ae7392ccdde2694ee081515284f97f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-painter/watch.html",
+      "bytes": 247777,
+      "sha256": "a10311f85fcaa54a6454610bd0b88db69b72e8b8f8b1bfa0d9e6cfd52b25a47b",
+      "blob": "d9d9c2775daddb07e4250c81344e711ec627d9f5",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snail-photobomb/README.md",
+      "bytes": 1271,
+      "sha256": "f4aee7c98b7d8b35be5ac71ac3de6450052c3690d181b83ebf82e6ea9bc6b60f",
+      "blob": "78e34cba5706e7dcd45bc8ed81ee072e02153b29",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/art.json",
+      "bytes": 799,
+      "sha256": "17e326f70646edf21cc88dcc4588d53426033935c8277a465b5a42b7779d206c",
+      "blob": "f7a589961fd176db7889f2dc2fad771d9263145e",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/build.py",
+      "bytes": 348,
+      "sha256": "70b4f0ddcac27539ddc3424c2e796c6658f5e0f66eea4759bc16016baa752da7",
+      "blob": "966af3a7bee2bcab860d1520e723b47b5d8032b0",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/draw.py",
+      "bytes": 5112,
+      "sha256": "811bebc219292065e7ac6a527dc19a10a956a114c8878d7851aeade67dc64e8e",
+      "blob": "6cab433a2a62c9e19e458adaa53ea251b494d64f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/garden.gpaint",
+      "bytes": 59486,
+      "sha256": "8409756249300de469e430871d850ad6618380ac90945f229f837a5db8358d5b",
+      "blob": "cc332917c7ce934f3d2839d2f215d2a5ad66c82f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/garden.png",
+      "bytes": 47627,
+      "sha256": "3b88aa7277435d1471df8be111a816a588eb69c4151736918b3f0aee5813dac4",
+      "blob": "20d6c73699f16df2b06421a9c56bd8997f582f47",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/mock.js",
+      "bytes": 1519,
+      "sha256": "6afe0b03ea6dc872962b012fbd16ea3292e70cf218adb5a061165d401aa9b968",
+      "blob": "9c67807981e91fb58109ae1fc242bbecb4ac67e8",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/postcard-1.png",
+      "bytes": 29474,
+      "sha256": "2b9ef7475fe7431ddaeeec4c57c0b0395789629bc07ce0de56bdb366926d163c",
+      "blob": "1f628d23e423f58d03419b2f65fa773c556254ea",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/postcard-2.png",
+      "bytes": 32300,
+      "sha256": "56c34b625588a6eaecdfb8e1430a6cf6b9b7a582d2e7a34db6259c6485077b88",
+      "blob": "22e6d252afc24e7a74ccf2b1efff711ea75f4c2f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/postcard-3.png",
+      "bytes": 33560,
+      "sha256": "fb6308799324c47c677ca64ef6e2ea67c3620e8942b950e202e27d393752ac9c",
+      "blob": "03360e20406f4001261cf6da2346f6bd75eb6aa1",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/read.html",
+      "bytes": 196589,
+      "sha256": "d3cc113fb49e0bda5fbd736964affbbd4ce55977162a6d8f9b9f5f43e44d3a56",
+      "blob": "1ebea2a4aa4a5da6d44111f46130d08eabdcd80f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/template.html",
+      "bytes": 5897,
+      "sha256": "e1e5c78ed136382afe83fe84d6c824f81958fc049797043af8c1c62a2ef4ed02",
+      "blob": "bc2e57910e33cb8ce3448ea2ba49e681be14b1ec",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snail-photobomb/verify.py",
+      "bytes": 941,
+      "sha256": "d2e6e112024610187551148629dddcdde0b73cb5fe5c34ddbcbc4a87f824f084",
+      "blob": "5ce7801329feb2eb0aa26a9367000ef79472cf35",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/README.md",
+      "bytes": 1788,
+      "sha256": "52b7d19d6f412d4cc35beb13ec6984818157218ca9c12ddd62b846a23a932c3d",
+      "blob": "69d8f7b342ada89d1d8948a061e9ab70f4f7dd0a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/build.py",
+      "bytes": 199,
+      "sha256": "e9ca6b33df630ec06d7a1099592db793ca6fbbcee808cef5ec019013246e4229",
+      "blob": "da3d4402d01f20be5551bf0bfc5951b6c390bd1f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/model.js",
+      "bytes": 4034,
+      "sha256": "f5aa0e258df76daabb19cb7a284b8ef7ae03ef0c6a59f6fa0879cab363e7156e",
+      "blob": "7da70e48385544e62d1be3282a6adfd7cdcae79f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/plate.js",
+      "bytes": 652,
+      "sha256": "5f3dd2b23d6a7d8362070c4dea8907707451e4142a5bc5c930b7d35864538ac7",
+      "blob": "6e965a84c48a26ef7e177acabc9fe9f02adc80ff",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/play.html",
+      "bytes": 12868,
+      "sha256": "3e515ecbdacae7754dede48fb45e00f80545f8e3d00ae8c65d0fab4c3856b81d",
+      "blob": "910be3b4d03a1328c4fbe974fb9037a95995cb68",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/snowprints.svg",
+      "bytes": 28529,
+      "sha256": "50f38c671cdbef75f98fc82825560ec0f6f86061c4dfbb5a594bee99adef0ec8",
+      "blob": "77586c1ec07a38b77d4d12af81a67137e58c7ebc",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/template.html",
+      "bytes": 5085,
+      "sha256": "426aab8f02aced07b7268f18e9a90e94ed01b57489f2bfa6ff8c7e32cf67d965",
+      "blob": "71c36bed6a5de19655b46c9e6abf0ebbbb8298d6",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/test-ui.js",
+      "bytes": 3347,
+      "sha256": "b65fe36fa833238398bde926d5a974a610aa1f628472c313e04953d5f15b5e55",
+      "blob": "3c812ebc09a414eaa99140ae8aaa7eb336b833b3",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/test.js",
+      "bytes": 3552,
+      "sha256": "de74113526c441c1c6783d9ed097af8afa559d207e7bf40b4693686654a31185",
+      "blob": "5c986cdcfbf79a374af613a7f0c9683b9fff7262",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "snowprint-atelier/ui.js",
+      "bytes": 3764,
+      "sha256": "ecb645e1822250a7eb50578fc40f9448df394f2c158c2b3580da654d3490ec97",
+      "blob": "0c3f72aa8d67ab2fbad6d57f40312ab7b6a3f02d",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "stamp-snail/README.md",
+      "bytes": 1912,
+      "sha256": "a284260ac1f2717f54517166034b614232e4ed148a166ffaba2e42b53fce7e49",
+      "blob": "fffc13547fa21c3aaa7d1afe9751123487e8b7e0",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/build.py",
+      "bytes": 780,
+      "sha256": "50d10adf12209e663251fe5d774e013f55c275f007d4c15e12e1485ffccee884",
+      "blob": "5940fa472664b6f7e5a2c967061f52905d10a52d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/cells.json",
+      "bytes": 8252,
+      "sha256": "6a11a3bc2e09c2609bc97dcbfd7d23a0b8f8eb955b24c5ee9f7f3829b65e16d7",
+      "blob": "5b80f60636fb630372c8d923dccb6408742495c2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/check.json",
+      "bytes": 1496,
+      "sha256": "db84d3eb1491226b4cbaae61071ddfe5cee5c966adabbb0799a34007757602de",
+      "blob": "675a8544acf796547f1586a0436da84fea7f4d79",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/contact-045.png",
+      "bytes": 13680,
+      "sha256": "d112b46c7a5a20f7bffaf290c7824843ecb5c0f4a882f394a2bcfee589c4d05d",
+      "blob": "d6560f378a2ddb3d7972f44bdccd035202e4823a",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/contact-135.png",
+      "bytes": 12883,
+      "sha256": "afd3e1fd04517cd0d65347665738cefa53970f84567805f8f3606ea909559dd3",
+      "blob": "24bb56eac6d7c728a48ebd46a1de4cd890442e8f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/contact-225.png",
+      "bytes": 13772,
+      "sha256": "258a867e9674e2002b5366456e784b7ed1a377fc1753479a426481e2e2db9cde",
+      "blob": "baa7c433577fa62b2118d8b606d6b2d8142ed7b2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/contact-315.png",
+      "bytes": 13024,
+      "sha256": "8f22e56fcffacfe30b335322513915d7ffff1519e35cecfa0d3c1501bf79196c",
+      "blob": "6472ff32be54fb65e3ee248a9e742857a0f9cfdc",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/hover-045.png",
+      "bytes": 14399,
+      "sha256": "a56be2c7dbb4c37a95384226fd152ad54443282b3aa14c8dca34cffa2e05f815",
+      "blob": "6cd625c27f85bedacb9d52e7e83bdad87d4c9fcf",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/hover-135.png",
+      "bytes": 13749,
+      "sha256": "f1efac044d07610fb5768dd7ae0877b53d8e0abd487d0ea2e4963c1c6b785457",
+      "blob": "3229025dd9b645318d6c83678b924e1e3471f0cb",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/hover-225.png",
+      "bytes": 14512,
+      "sha256": "25d2cb5af17ca93375ce8c2aef2affdb9565f41fa575f46208c27e1cfe135239",
+      "blob": "b26d3bf61611f030825d48e703a9be3c62d44759",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/hover-315.png",
+      "bytes": 14067,
+      "sha256": "5cfc7986381e05dd23f0001fdbc7c6fb005b0478e4a473a0ddd3e937a07c69ce",
+      "blob": "cec0b5b5da618b564672e199deeb4b8238d9a57f",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/hovering.obj",
+      "bytes": 9390,
+      "sha256": "47a681fe252341a58e8fac99930d320764ea830ca230cffc20d4b73aafa417da",
+      "blob": "e4ec82890c96eb92c7bcf1e99d8a0f41e677049b",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/make.py",
+      "bytes": 4882,
+      "sha256": "38386374591b795503851322cd3f0004fdb7eaccf10a88f115a5c82e42a185cd",
+      "blob": "996daff52afef74af268578a8866b058e57f2cc4",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/resting.obj",
+      "bytes": 9390,
+      "sha256": "781191775c29dd39ac8303eb9483c52152d5ba2ef79fb096e8e8e6d9411ac01d",
+      "blob": "09bfb1539f0b645f4f95a1845655e00daf807bc6",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/snail.mtl",
+      "bytes": 466,
+      "sha256": "0b37bc871af9203179d722f1fb11b2d084213473a7eec573638845699414045f",
+      "blob": "618496e542f83ef653e246866701c6d610176794",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/template.html",
+      "bytes": 6280,
+      "sha256": "39cf5616193fd884f6be745ef8aaf9c0183a9652fea1e81808613b151a0878d8",
+      "blob": "19684d8244e236ba13ad7fd14cb38623deb3d527",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/test.js",
+      "bytes": 2047,
+      "sha256": "c472c1b443d406548d232731d3a2d601df03bc56c08a83579321b6c7b0835aa6",
+      "blob": "7d8a0d696728a4681898e00dd76264db1208a219",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/verify.py",
+      "bytes": 4166,
+      "sha256": "8caacdc31216623b0586f4a6cd8cb761005592380f0d7f8065a0a2e6ddfb7bfe",
+      "blob": "fae95f668b8ad6dde71cfcbe06d5044b7723a1b1",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/view.html",
+      "bytes": 176987,
+      "sha256": "1a76b751610bcc53e1f72684b91fd12643525d0f06cacfd8463207d2fdaeecf9",
+      "blob": "d09499ca67dd7671ff5361746368acca0dee7772",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "stamp-snail/welded.obj",
+      "bytes": 7755,
+      "sha256": "6a7c3efdb434cd6fe76c5f453ffafbb1cbe32898a372f23f93807cf548320193",
+      "blob": "8d26ad40ef12acccd4b8d8f3f14c09b6c66f1d16",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "station-star/README.md",
+      "bytes": 1110,
+      "sha256": "dfc6a7b05d3a02e95245fc1f609dc38f0f02c8c379d289a64dc517ce7a489daa",
+      "blob": "e2da75333aae62ad165cff92f444a42e4aa7f956",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/build.py",
+      "bytes": 2928,
+      "sha256": "3dafae4c6796d4c9428d033dc7603804c273160b1e2fba7e16026155ff818f79",
+      "blob": "5b4dbb64f09d12752f2b1e9aef697090ca249d98",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/contact.png",
+      "bytes": 33972,
+      "sha256": "3414ccdf1211d4913b59fc573a96323db29d8d922e77908f39e838ef40100e4f",
+      "blob": "95e985ada661f21bc38d4817b6fc4f1a41128da5",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/draw.py",
+      "bytes": 7297,
+      "sha256": "d3f9f4e3e3f9f989e30a98a74a71c0f1fac9a469e874bda5f591d9c0de71a7d1",
+      "blob": "63aab77dc9f079358a18f0df57e3f536e67a9990",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-1.gpaint",
+      "bytes": 27987,
+      "sha256": "864fddf36969bfe996680810d1af1c37904f76ec05aaa6f514fdb1dd4badf218",
+      "blob": "800b55f6e3233037d7ebfee37c492290f49d20f8",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-1.png",
+      "bytes": 18462,
+      "sha256": "f507fbcc29290968a4440be4ae82ba3fa7123bfb791f399c52b5cd711d0a9fda",
+      "blob": "3427a204e829fdadfae6160aa7b33e7e45811100",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-2.gpaint",
+      "bytes": 28838,
+      "sha256": "8238fa55628a79e32e0381e5b2e0ab3c9e1dcabc6d4617dc0731a6403520697b",
+      "blob": "fdcffc64cfbca2fb441a9c8a1b3bca4b65d85e0c",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-2.png",
+      "bytes": 18923,
+      "sha256": "69853fadfe75d8e9c0b0e6dec15b5f2498657164cd87bfb0b817083cb119c114",
+      "blob": "1d3451ba1f46c5de04ea31d50571ef04e3b52e9e",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-3.gpaint",
+      "bytes": 30156,
+      "sha256": "c20a9fc3af304edf7b7cb1f2874b6bc72ff6effdaf2964d24c04b3114693a43f",
+      "blob": "30f7bb443db3d6cf8e34030cc27eaf0c1a1be591",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/plate-3.png",
+      "bytes": 20147,
+      "sha256": "1e47efd46584e4fb07c796c84028f5656daeaae992c8c75023e92d493ff6766d",
+      "blob": "b727ec3486c79a4812faf1e4a3017b3efd311c6e",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/read.html",
+      "bytes": 80631,
+      "sha256": "197c472431c63e1a4b086d4b91e8f8b5eb393bf5ead9282ab9d9a475ee14c559",
+      "blob": "c9203257e9611ac96943fddf70d8966d4e293587",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/story.md",
+      "bytes": 1347,
+      "sha256": "c10ccd361053a7d1b28127f9dc3bf0ca462290f25cf4f8d72ee709e945683dcc",
+      "blob": "1774167ffb6e882ac280f6bd1223aba5bd5b5528",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "station-star/test.py",
+      "bytes": 1734,
+      "sha256": "f410967859fde5b8cfda4fc9c458145f073e0e948a0870e0a5d6a963ba39a71a",
+      "blob": "41d50f1264b0cb90067636c668bc749151ab9c66",
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "path": "still-carriage/README.md",
+      "bytes": 1937,
+      "sha256": "3d1e05df3ca0ba9f3c6297f46940ce035c11bef9613a07d178e8e31a95d5bd8d",
+      "blob": "81a48e20ca3a8c39910b99573131c5f21d9efe78",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/art.json",
+      "bytes": 1371,
+      "sha256": "c0c5d3e3c5d1a135b6b33efdb666d60d56759dc80634cf9e34553d126dd984c0",
+      "blob": "0cc43896426ab728184c6e77a08b2f21a7eaba0c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/build.py",
+      "bytes": 425,
+      "sha256": "e84d96b7b58598244d02928212044903b846e8e53d1cdda4621cee14d375c825",
+      "blob": "46c6869cd5f56b3b8770b175da4fbccd840c7975",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/carriage.gpaint",
+      "bytes": 3688,
+      "sha256": "3b2ac75daa5ab2d4512a6c3a234598e24b1e748ba3c5b51fd263e9e96e9a9e6e",
+      "blob": "672ca35f96dc198906910a717fda0d885e7d62d2",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/carriage.png",
+      "bytes": 1603,
+      "sha256": "add5782ad6ec4d8eb00079372f03147e69a9dae12a810d8a518592938b1fbde5",
+      "blob": "affa98295da2b82808011a50dc3387bc994dd9e8",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/draw.py",
+      "bytes": 4331,
+      "sha256": "1c6964c650ba22c3b93e036105cb264fda14dbcc2a303d6c87306981c593fee0",
+      "blob": "126196f283c7f491c1750631a995d51d67a80fc0",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/model.js",
+      "bytes": 1341,
+      "sha256": "aad43177ddf9c4000cff5d59824e4e7fe5c64298d600e8dfa802373a5df01947",
+      "blob": "60d87cb73053d8ffcb999a834a0dd376abb974fa",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/plate.js",
+      "bytes": 972,
+      "sha256": "accf3abfb3847c5864a9eaede057e1c3e36c2cb5d530c24cc10e8da93a7ec1c1",
+      "blob": "dfd8beb76cfc502f36c85ec74fe2cc287a05999f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/plate.svg",
+      "bytes": 49872,
+      "sha256": "c0b89c6eb8e565a9a6d8865a55c365996b335d62f882dca08ae6d39b236169a9",
+      "blob": "191747a5374c5cd2391b91d1928746542e846e9e",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/pole.gpaint",
+      "bytes": 1340,
+      "sha256": "cd671372c8acce326f78080d19e42b8c9e69a727fa31c78f9b539e59397fd92e",
+      "blob": "aca3978f412a0050d2c686645b9b99afedb60913",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/pole.png",
+      "bytes": 401,
+      "sha256": "7132fbaf974a851990b3e98288e4202e968365b0066af5848122b2fb62d57d35",
+      "blob": "a144e4aeffaea3f042357252b764b35726e31d56",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/sea.gpaint",
+      "bytes": 6829,
+      "sha256": "cf78c2e9b85c834914c764e7ca49dc99400345bfd5f489abf69ccd4830b0d5c1",
+      "blob": "a765de18af7abbfb4caa7b0b6b20a71e72e6783a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/sea.png",
+      "bytes": 3577,
+      "sha256": "094ffdb5333310a4fbe064acf1bdbeeb349c7ed9d333017a92de9ed0f418b60c",
+      "blob": "abc701b06b028a47b70911a238980bdd1d9a7d99",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/template.html",
+      "bytes": 3673,
+      "sha256": "eb8bfcb1a6879495bcc29b0f9025b1246d900bc04ddd901f93c6b3d16cf806b2",
+      "blob": "0bdc1138690a7d272b926e5da8ce31561cd9cad1",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/test-ui.js",
+      "bytes": 2185,
+      "sha256": "12e7498aa0d00d7ef28418c8230d10b760f6bb1de79be8d74c25d69d9d2d8ee2",
+      "blob": "f21eacef11161c16ddc5f6ed8629392e6b71648f",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/test.js",
+      "bytes": 1473,
+      "sha256": "9d2a562cf1516222addc11f8a23e90f84098d2b2cdb24a84168131a80a2efdd6",
+      "blob": "9e37d04a4adff1fe074a3940eb508990df4c9a72",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/ui.js",
+      "bytes": 1726,
+      "sha256": "deddf6c5f661f35b09a6696e0c83ac5cd99789b5bcfc678a934eb6e50d0380db",
+      "blob": "54e7bd292521a7edcba05c4475e9b6ab92491f0c",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/watch.html",
+      "bytes": 18669,
+      "sha256": "3ce928bb13870c5c29f9fff875e4756b5e00ec3b0bbf2bcb52583c96fcb1f8ea",
+      "blob": "edc4da42db431c4fa1b09cb9a76f82d25080443a",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/window.gpaint",
+      "bytes": 5945,
+      "sha256": "d33ad630479f64f3ee9024ce35c4aba4018099f65b16301588022aa4e9b52cc1",
+      "blob": "845c38b12de7e9adc9617126a621d299f5036444",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "still-carriage/window.png",
+      "bytes": 3279,
+      "sha256": "3c0602be5ca85d4a9bf658531f7ad6ab86c2d9565df6bbb32c2a925ffd134e4c",
+      "blob": "14495879eb66f8e800927f057e258187f07b0b8b",
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "path": "take-a-seat/README.md",
+      "bytes": 2072,
+      "sha256": "9f2c68e90e03cacc706445bdfeb95fe009074e4e27dac180f39448d0dc78fc3e",
+      "blob": "67e8b9835caf625e97769e7ad7b729c5b58dbf26",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/build.py",
+      "bytes": 400,
+      "sha256": "fc8c534bd3dd624f4689f1cd697a39195a533dd9570ff5fbd39f0bb28ad5ee11",
+      "blob": "c7dba1e41589c15443b5e71d7cab3f282b7a3988",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/comic.html",
+      "bytes": 128573,
+      "sha256": "6c2870510b114f448e1f3ff2a9ab0df6151b9277f16d85fceae8fd8c1156f96c",
+      "blob": "5108fa19f8daac17a64d762395e219a95b1cbe9d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/contact.png",
+      "bytes": 73335,
+      "sha256": "c2518b70111b31b10a3b03012f78c3ccff32498cd7e0f2cce4770996a4dd962f",
+      "blob": "4de28a92b9375a011931123007b958e7c267a1bb",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/draw.py",
+      "bytes": 6406,
+      "sha256": "97ff7e27cf05e8f359d5085e2fa0ad91bfbba2daadb847b3d6a768ded10a601f",
+      "blob": "6b4374da19b215cc06d5ce78aae932ef29d044ae",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/pages.json",
+      "bytes": 2316,
+      "sha256": "fddf4ebae63428413ef3f742cc25fd543328ee9da2375490ff5b77482fd1cbf0",
+      "blob": "3e99a09e29ffcf15715fc29f6438cc098370f303",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-1.gpaint",
+      "bytes": 29075,
+      "sha256": "9af4a71046219ff8d3d11122d0c2f0cd710ba3fb284c156a931a6faf390b8bd1",
+      "blob": "8477c5f5908cd6e8288ac660fbc2bb427c3e019c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-1.png",
+      "bytes": 23212,
+      "sha256": "52ca5188dbc92a61702ca1fbcdbb67fcba1d4c1fd105448caee8614782372f75",
+      "blob": "aa00d708f38ff372e5ca47a972bfc7f0ce1234cd",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-2.gpaint",
+      "bytes": 28808,
+      "sha256": "9a780318faf7f03017b01590227bc25e99f86fb208992cef763f20e51032338f",
+      "blob": "1182f46568043f75501e76044082c6eef4052612",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-2.png",
+      "bytes": 22788,
+      "sha256": "19a8a1d819a57e84938d25dd422c44fdedc024a613a4bae846df682707fee0f1",
+      "blob": "3f39cbc9ed8f0be809baa11852afed7b1bc21d2d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-3.gpaint",
+      "bytes": 28688,
+      "sha256": "bf68c552c5664a9c9b0c4a0b6deee5bdd266b9f3bf8631b9194a71a23744594f",
+      "blob": "fcad0b6e5bbc0dab62a50047904ab6bafa5edd07",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-3.png",
+      "bytes": 22309,
+      "sha256": "d4cc960c282745f6a009482e366d995765976b4654e224695b2ea86b913cbd9c",
+      "blob": "21fcc90509451e3321490be6b978772a267904f3",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-4.gpaint",
+      "bytes": 29340,
+      "sha256": "53130976e93f04e6d4a30d56bf423fb9b416a53d83d084f35e1915b689f81e91",
+      "blob": "5e0474da525bf2a153202a5ca83fee8354d7fb3c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/panel-4.png",
+      "bytes": 22764,
+      "sha256": "d62384eac7d6124c68140ee3ad16b8b910d744f2837d954f437dff16567ac83a",
+      "blob": "b7da0b9d80d8814f0b7828ed64fe05e77babf705",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/template.html",
+      "bytes": 2781,
+      "sha256": "9a7c0642ea8dbd5cf13c763dee51b54e6151c0e2086465f3be5622aa9ae83d5e",
+      "blob": "42bff64f5591329c7cbfdd8c821305a2e922d8e5",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/test.js",
+      "bytes": 3217,
+      "sha256": "7602c8567d9ed4f83614172b56e765e5fada4ed5b6be3c26ceeb87300442b6c8",
+      "blob": "c99ec0be5c6dc3bfb82a74282632ee15dc0d9ed6",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "take-a-seat/ui.js",
+      "bytes": 2337,
+      "sha256": "340473aa392870eda60b4a15a32df8f030fb5712d14f5802431e22bf0e1ae9b8",
+      "blob": "9124b823bdf3f320202803f8b0ad07a8ae0007dd",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/README.md",
+      "bytes": 1250,
+      "sha256": "21eae8c45efe73cc426a8a8852ea73855aa306458aa6991e740cd23ac3b5a12a",
+      "blob": "03248af44138202e22156077b93038ea07f90766",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/build.py",
+      "bytes": 400,
+      "sha256": "fc8c534bd3dd624f4689f1cd697a39195a533dd9570ff5fbd39f0bb28ad5ee11",
+      "blob": "c7dba1e41589c15443b5e71d7cab3f282b7a3988",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/comic.html",
+      "bytes": 80569,
+      "sha256": "d2d2336abe95c97daf36926174bcc74b32186b89fa607545d6c483540e702dc2",
+      "blob": "0a2fdcfa8abd0351dc588690de8a3224d4685911",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/contact.png",
+      "bytes": 51434,
+      "sha256": "91f4f7ea8c40f0c5e37d59df81edf24c73ace1a680f8cd877e2e82b0f60648e6",
+      "blob": "132ea54d96c1f5683476dc88aefcd2d13993f13c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/draw.py",
+      "bytes": 6728,
+      "sha256": "9699d333d50352a61345047ff0ba28ce602d01d2a0b51f12345ac8b67da80d16",
+      "blob": "8ee1fb84d1697628e5c6a33938cfcbc5748c5f9d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/pages.json",
+      "bytes": 2560,
+      "sha256": "20747ce78821b82a9d297f19e3283b318d34b20e53163db409350d9574f6b6e0",
+      "blob": "1a48901300810a57a98380c4d6fb4539d6b740d7",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-1.gpaint",
+      "bytes": 20594,
+      "sha256": "d8648ef7659bd6edd8d8660535d98a44f1e8269ebaea400f2b98536904c541bd",
+      "blob": "e15b725a449fca1df4423a0a7cab8d03abee9750",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-1.png",
+      "bytes": 14958,
+      "sha256": "639c8257275aad608a9efa6eec2da73342aaede6a64f366a4795ba3c25ebd710",
+      "blob": "76f6e09f0cd10974252b22081e586bebd112d928",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-2.gpaint",
+      "bytes": 13554,
+      "sha256": "b35061bb07cd3165081022d9da095bdc233efbdaf320b6270d86065ee747e9d2",
+      "blob": "4bdee11c1636a5d083cf6ebe74ef743a10930f62",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-2.png",
+      "bytes": 8587,
+      "sha256": "7407b268ed9d8f367a0c5e4be9873811fad8d3820d31d1c43b594e957ba479aa",
+      "blob": "6705baa67e09dc31c3e25d4829325a4c860a545d",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-3.gpaint",
+      "bytes": 20991,
+      "sha256": "db97ba28fc90a8bbd5b5254298bb5efad98dd688f8830cfe19740348c3089f44",
+      "blob": "0cc7fa14505e3bec2eb304f7fd5fbc83ecf3b54c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-3.png",
+      "bytes": 15544,
+      "sha256": "1e0e5ecc6dad9c073fc3b8196b0aa385280d26be7e2fa5621d3f561a2cd5fa14",
+      "blob": "2c075e6b3cafb5a57addf3613d7fa9286c8d72a2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-4.gpaint",
+      "bytes": 22144,
+      "sha256": "8dc9c5305ebc33e199102e8e4c83067752f17aa48dc0a74f01543e9efc856631",
+      "blob": "e8127e121aa9333758e11c606233cc179fdba586",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/panel-4.png",
+      "bytes": 16224,
+      "sha256": "a4107eb49ef22678091c05bebc66c4212df8f5f4a1c8a8f79e8a990e00dbabf9",
+      "blob": "9f53be992db0566619de2190688e36d07e80ee1c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/template.html",
+      "bytes": 2645,
+      "sha256": "17cf4f3dc6526fdd13a4de74b1801ddef21b9743b6d77e5242ac73919e185def",
+      "blob": "f42d1e9da8604e677d113017c2a3e5f3669611d9",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/test.js",
+      "bytes": 2554,
+      "sha256": "92d9ff34163777c59f219facda5feea87da5283c9e498fbf217a2048d4e23dfc",
+      "blob": "de8bd9f121e3fef88bb6a450abc76a85c7bfe2fe",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "tea-stamp-comic/ui.js",
+      "bytes": 1905,
+      "sha256": "5a8d72b8c83930c19ae5171392c878f8778d89a3d53c1e8108bb68c8c71a62fb",
+      "blob": "6deca1fa1de8b9e6d4c6a2e6dbf663bc6f42ea97",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-places/NOOK.md",
+      "bytes": 1549,
+      "sha256": "44c5a87117ae0a5352af82560d934bb4e21ce40d7ec24b70e99dfe2f5672d935",
+      "blob": "f2041ba4b3b7383bc6f3b976b150b29ada1f867f",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/README.md",
+      "bytes": 2961,
+      "sha256": "0133fe4f8f29d518d574102c401cfa6bc9dacf743e3ef60af819cb05aec8be22",
+      "blob": "ac3da756b7048ffa7f408c0518784ce2b5a48c5e",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/audit.py",
+      "bytes": 2338,
+      "sha256": "2b33340eb78465fb93700daaa6cf8f76ed1d5c3f20a1bebc8a87b1e630c630ef",
+      "blob": "31743c72c5a57174c59cf939ad521656f0dd4000",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/build_nook.py",
+      "bytes": 353,
+      "sha256": "804e9ccbf4ecad5ff14f3fd463a8308a71a53f48e02586c907f70ae36ba4eb6f",
+      "blob": "88de3be8e4c0af3072deaf0379f5eb24b9316ef5",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/check.cjs",
+      "bytes": 3776,
+      "sha256": "cd742334bdf3fe2ae2c0056cf172f84b499678c9e8891e0437e08baa873f73b6",
+      "blob": "a5958e693f3c92d6fa3146bb1f59b88ce97f53fd",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/nook-check.cjs",
+      "bytes": 4284,
+      "sha256": "77971d13a153bc4f304b276d28d9ea9246aeff5ea30a6eb100b70bf7f1099384",
+      "blob": "264587ce5e9d6d3aff39fa8d210e2a52d705627b",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/nook-ui.js",
+      "bytes": 2796,
+      "sha256": "b0c4385ca9fce184669e401e3c4d2b88128d4edb7c9c0f2018a059fa49be3c1a",
+      "blob": "3ae6986f14e5a1ff9a14cdbf096889be294386ec",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/nook.html",
+      "bytes": 19499,
+      "sha256": "33a547b947d115a136de2b5149684d84a0c92434574b889b447ff9c798c06529",
+      "blob": "d37f88d727849ebcb4ee5180240ae64a9bfdaacd",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/nook.template.html",
+      "bytes": 3875,
+      "sha256": "ae6d8cad8c2a81d97a1e1665fd3a25b6c723ae306c79030a44fbb7b7733bdf88",
+      "blob": "226a7659441d8b88bd8702911d247bf7fb037958",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/report.json",
+      "bytes": 72220,
+      "sha256": "b2cc91117531c1ebb0b2dc0fbf5d99bf543e5afea2fe247e13a9b73405f21904",
+      "blob": "0f2f6808a807281a00f240d3944c1bbaa05cf499",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/room.js",
+      "bytes": 3817,
+      "sha256": "706197656bc090832e32bee58555f45b52513918ed2b75a170abd7fcb9844775",
+      "blob": "3ba47ce58263dcb90e21d8ed02f7502574daf553",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-places/scene.svg",
+      "bytes": 9039,
+      "sha256": "3a8262434a526e3d9e19d5311f2d10cc8a4c1dbd5e4164dcbe22eee2f198c6fd",
+      "blob": "b2b5e69d1257ba2182eff3d0c30702500303fa35",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "three-word-still/README.md",
+      "bytes": 837,
+      "sha256": "dd8ddf90d224e831f1d82be24922bd407b263018443e234f325cbb91c97a09db",
+      "blob": "b96aef35eb37dabccf23245ea9c0ffc5d7fde081",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/art.json",
+      "bytes": 949,
+      "sha256": "6a5d026206e89f4355234970084889086387b462ffc3a4330cbe088d495907a7",
+      "blob": "630f3ca07a9cd18737c5fe3b06c8b541a5ad4e03",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/build.py",
+      "bytes": 269,
+      "sha256": "f6c9a81c17bd88e15c24653da770988de68f3777f0940441f5efa55507b8366c",
+      "blob": "0b54265487a58c414ddb507d0f7c9f64f6f19d66",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/contact.png",
+      "bytes": 38474,
+      "sha256": "e3ab43a27beb5e89fa20adf127677d71abf6f2b5ff80ed316f9b69e9e3c580ad",
+      "blob": "fe70b039c33e6046e70c5af518152e1c8881a542",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/draw.py",
+      "bytes": 6359,
+      "sha256": "74afdd77f15411e3d4186de7952e7c54e1c82e799b157b6e5577b1d544b8b63b",
+      "blob": "7c42321783ac38d5608b05e278683d31966112a2",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/dusk.gpaint",
+      "bytes": 27128,
+      "sha256": "854e441ff62a7c8a4d0102c37da121f9d3fa854fec0053d479e8b594b32f045e",
+      "blob": "a4e91e07ffd63f16191e4d0be504363b0a802c1a",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/dusk.png",
+      "bytes": 19951,
+      "sha256": "8a998a059204986d604c9354167f0c023f56677ed06566fac91b833a8c6b0660",
+      "blob": "87e1fdf8051e9e01b9b73f59b721d7425b1354a3",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/night.gpaint",
+      "bytes": 26438,
+      "sha256": "b8233f594b0f1d29fecbf3e29bd7314b2358c025fef78234a72c9ad1af77ef2d",
+      "blob": "10c9936327d52242a934617274d2ec9f276e6b0c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/night.png",
+      "bytes": 18462,
+      "sha256": "abf069161593115cf1cba682d2e6951ee6ec49ce313197ea4e8b26fb7f73a3bd",
+      "blob": "b15940feb4608b3749eff6dc4cba6ade0bee9346",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/prompt.json",
+      "bytes": 500,
+      "sha256": "1ae65f8129305bdac791dec202450b57e00a1cee78dafca4cb87dcf2e4fdf65b",
+      "blob": "0235ca88973f8478502a1da9c4bd178543b32850",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/prompt.py",
+      "bytes": 588,
+      "sha256": "45754768833a6980cce88d8a79e77d9e2c864af3b02b747ba7e7ffb1f9cac436",
+      "blob": "25081f4f39049336af5df743e4c09f99be9e8c9c",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/template.html",
+      "bytes": 3324,
+      "sha256": "6229a90d87051e9be08e2f2492a2a4c1f849fccd6c57effbc7307f21c88ae1cc",
+      "blob": "aa182d4fa68c52805d28b397df94e7d1379aa948",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/test-ui.js",
+      "bytes": 1314,
+      "sha256": "ae29df538a677cdaea5584abcb7a8f74ae2637b4f4b379282d587610080c6f16",
+      "blob": "6588976ed202faa9665442bb099cce50418e8e15",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/ui.js",
+      "bytes": 750,
+      "sha256": "9364dd12d30a5bdc3a8b79ce60266979891f252068f319bcd77ffbe70cde8637",
+      "blob": "9fc6ea9cd3a6bead0731b8a4be03fc0c2b729557",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "three-word-still/view.html",
+      "bytes": 55271,
+      "sha256": "1caac75eab14dd32f74ae4c82ebbd2c0d8a8b84846559fb25e1920960a990dd4",
+      "blob": "119324e4a1b7b25bcbf6ece24588341d49da51d8",
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "path": "unsent-postcard/READER.md",
+      "bytes": 1355,
+      "sha256": "1d4da12d4e6be7cdcaf894f8e412f498346e743e5efde5533a8b629add463b60",
+      "blob": "6e29485779eed4110e8af2aec7d679f9c04101aa",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/README.md",
+      "bytes": 1601,
+      "sha256": "e1ceff1a49d033c9b8313455c14931633d9c092a1c14b9698f5dc6a9e5dc92dd",
+      "blob": "0acd5f65c5ec0d5d2be2a20182b5d97316915306",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/build_reader.py",
+      "bytes": 991,
+      "sha256": "a4c76d335e710040f8b63d2860ca21c952297b8add936cc0b20c4d39d4054210",
+      "blob": "d24196399b323ea4595fd43185e2fcf9bbb4b492",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/check.py",
+      "bytes": 1135,
+      "sha256": "0def6efcb096ddd68f31c8e992d6d41778bd73cccb086594e04331234992a8ed",
+      "blob": "64b563fb2d77a7240e5970c1e41c9ec3de6d7c84",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/contact.png",
+      "bytes": 25157,
+      "sha256": "4ca539bce073fef02ea17dcf9918bcecc114f284de3dc44a011dd613c7807676",
+      "blob": "6591db6e2e8e6c5cd0327a9104c7aadeba04e5cc",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/counter.gpaint",
+      "bytes": 20821,
+      "sha256": "ca43c6982750860f0f4042fdb34edddae01ab5ecc28fa423385f5efd3eacc4b0",
+      "blob": "886268c4e434b37231b6f1bc5224aa7877c06934",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/counter.png",
+      "bytes": 14562,
+      "sha256": "e7e4c47b64f986ece46ff29f0a25a8b5ac21d61715655fbb08fcc51da9c4c824",
+      "blob": "1d0ec30a3b9777cf7a4a547a2f995a152f557698",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/draw.py",
+      "bytes": 5618,
+      "sha256": "09a194521825e75b270d1dabd6338b9dec37d42a662facb30198e848ecb25915",
+      "blob": "52d19a1b0b54cad7ca0f720b6740906a1560f5b5",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/read.html",
+      "bytes": 88906,
+      "sha256": "54789314501eb05f91959941d9d8e014a1e783a353d9283fa45eb1a447617eea",
+      "blob": "5b6042f7fba054107cf29959cf691e9d080a312b",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/reader-check.cjs",
+      "bytes": 3085,
+      "sha256": "0233d118fa8d00a908a2f967ad53416d902726d78373b60c8f03f76e534717f0",
+      "blob": "5b665c3624bae7f2b8b323dd5bcd791a9da9ec19",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/reader-ui.js",
+      "bytes": 1520,
+      "sha256": "e0f87a13abf82fcb1ac7a2ddd50f7de26f560165523f91392150c73da537e73c",
+      "blob": "ee841d9def58c19a2bb90e888e285b80d8f661a5",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/reader.template.html",
+      "bytes": 3289,
+      "sha256": "5a9636fa09230b0345f54f437ee2f1e2fa53670afdfbfef14499d3b9c2964720",
+      "blob": "134f5cb119cccecfb556113c20ef0c2c3b32dee2",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/story.json",
+      "bytes": 2760,
+      "sha256": "1ef0d2a15e48e9e36f3a2d1ffa65b043cfd01e858cd06fdd4fc9af3ff5488c29",
+      "blob": "b586d5beb27f604019c8db168d08f7798eddc310",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/summer.gpaint",
+      "bytes": 22484,
+      "sha256": "a16bcba90a5233913ca6b63cc72cbca7afb1cf94ec587b903f5f7087b5c8d712",
+      "blob": "8db2fbc9f01cdc33906025ec00b4b40858fb21bf",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/summer.png",
+      "bytes": 15394,
+      "sha256": "6987e9bdde5e6a079560bd036ed79c858baac208099771d0aa52ac7e41bddbf9",
+      "blob": "0cc92162f06b5d4fdb0c662e99dcf5df885f83d7",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/verify_reader.py",
+      "bytes": 1525,
+      "sha256": "aef751c48b3dd60eb37c057d42c4fa385a6a489b60a2635ba32caed7e3849ac6",
+      "blob": "67a7fada9c821792bde74d8c2596e8b0619149d5",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/winter.gpaint",
+      "bytes": 23513,
+      "sha256": "db76aa638108990925aa0df05acd2e46e57e6a72e29fb9ae2a44113a87000855",
+      "blob": "2b32f493908e744ee72e5ee755b55ead1e185f0a",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "unsent-postcard/winter.png",
+      "bytes": 16214,
+      "sha256": "c02e3a655d19a4707e31102d2db4e8372d734354762f1eb3f053caaa68916946",
+      "blob": "7b8c79e51842bbd8d4d950183c12c2c75d68b8fa",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/README.md",
+      "bytes": 2096,
+      "sha256": "254050522c7833c4712ae93ec57fc13c0c4dd42fc5ffaaea27413d9bc5ef0c90",
+      "blob": "67831891810823e27b4d7c71e8a8eecfd5d79efc",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/SHADOWS.md",
+      "bytes": 2652,
+      "sha256": "81e22e16a19b33c4b82274dab516c42a94c310912143939a718aa059c7edbbd3",
+      "blob": "b7d75285729f2d639c8b1cb7048a3ecfd12d00ab",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/build-shadow.py",
+      "bytes": 276,
+      "sha256": "98c6bbb1b770a3612a4f2daf12be0e514856a50aeb0857788c9d10ab814c31f6",
+      "blob": "8ce43daba52b6dfa28c6c1afa7053ee77fa854d0",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/build.py",
+      "bytes": 263,
+      "sha256": "503b23471d6a0b9d6978dc32e75185e37cef052d32fa43a28b85ba965abb12d7",
+      "blob": "3ab321431b11dd56490f66157e359c5d99a2d84c",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/check-shadow.cjs",
+      "bytes": 2018,
+      "sha256": "4b62c65814ab693479b822d2099054d45564cf22db0048cce119e2ba30f4f3e6",
+      "blob": "34e136ba91ce306ed0da6466a27904436087d176",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/gallery.js",
+      "bytes": 662,
+      "sha256": "e1079ffd7a12fbdcb7f46d3084458408e1b0a6950cf6f0f99af5b090a291c1b0",
+      "blob": "651dde0cfe19eccc8751bb4a611385f9d4dfebf4",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/gallery.png",
+      "bytes": 23401,
+      "sha256": "7342d896260cf912c885d3bf3daadfce7ee633c3182d164288db5f7c861289f2",
+      "blob": "5f3c69bdf9a457ed44e09fe93f9aa8dd7004f9fe",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/gallery.py",
+      "bytes": 882,
+      "sha256": "cae8ccc1a0d72656e2b9e9750f3c7fcbcbcc62d1d5367be68195865d54f1b2c8",
+      "blob": "3a45a70bbb1e4b983b4cd1797c24720394f5b3a4",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/gallery.svg",
+      "bytes": 118104,
+      "sha256": "299bef04ac58a96af0ffa6ca92e4e0a337b156e3520f163e7d1a346880e9ee65",
+      "blob": "4a46b4e44b36ca6ca1d1bdebbd780b99243156fb",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/orbit.js",
+      "bytes": 5063,
+      "sha256": "c334ae0a184ec7dd50b2110d17b9d9e74de70fe9bcebc113bf11d52069e0bad0",
+      "blob": "f262ebb3aab35208e59060fe6a4d9d2cd588d12f",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow-gallery.png",
+      "bytes": 16576,
+      "sha256": "eda3530d93ff57901658fef872478d735c0bbc14feafc43222f9ad8bbe6d4189",
+      "blob": "430b756571ade60bd1e4ea9d142d824da0f43c05",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow-gallery.py",
+      "bytes": 1446,
+      "sha256": "05a5c26579471087906482ae253a0d41a5209738c2414c3c88f1af8352ba7805",
+      "blob": "8166dc5d1b18f2769e4a1baeee49818ce800cb38",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow-report.json",
+      "bytes": 1088,
+      "sha256": "25bd7d9562782ec8c18d1fd1c73199fc296d5b2cfe7d4327f5ac82d334bff339",
+      "blob": "d9f1bfccc439b85891282565fe0e0264118a1215",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow-template.html",
+      "bytes": 4490,
+      "sha256": "7d1740da6be9282f43afb72f5a7dbd2dbc6ff141533301bb8eee35831068a1c4",
+      "blob": "bb1e548c5cf298a8a7a6936b55029f3ba6f466bc",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow-ui.js",
+      "bytes": 3355,
+      "sha256": "caa2147ecf0af141563efdec4be6cc116b17371f0f1fcf5a05ad3f31727d5e5b",
+      "blob": "f0a9fc78124cec293ae366b60fca1cde5614fc62",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow.html",
+      "bytes": 16150,
+      "sha256": "b14b77899fe950a6b58272a2aa09215ecd5e281199c51dfe81b08d30ebb9724b",
+      "blob": "b7ed47a433b99b829213588b08bfa30159912660",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/shadow.js",
+      "bytes": 3267,
+      "sha256": "37c41c8763cfdfc76d67369ffec9f4d2c13182b5298613e211e6e40ca7009090",
+      "blob": "c90d12291d6bd5a8c5f850afd5cfa8175ca233ce",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/template.html",
+      "bytes": 4056,
+      "sha256": "b692187fd00d4d5ec573ba96b3d253c35da017ff441199178b0e8cbd08d6113f",
+      "blob": "8c0d25e9e92cb0083a3e6d150237f09753256ce1",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/test-shadow-ui.cjs",
+      "bytes": 2901,
+      "sha256": "6d0ac3bbc1a09f92729e11d952fab8113e1a48066c200e51f102917f14ba4cd4",
+      "blob": "ff004643b6fbc9051c9544d0bab9edc71737703a",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/test-ui.cjs",
+      "bytes": 2652,
+      "sha256": "6c2c5fe2333de9fd827f84cd988f18ad60c96a8af1d487baaad46bad23632621",
+      "blob": "85f34a704fcae1d191c90bbac5af178bcfcef24f",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/test.cjs",
+      "bytes": 2164,
+      "sha256": "be8908af93d63dc54adee4b62e736fd1335ab59d95bca80e3feab79306d67d6c",
+      "blob": "4a5fb835533fef485093438f8bc4b882c67fb552",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/ui.js",
+      "bytes": 908,
+      "sha256": "352e76db31339f46fa3bc5f7555c64eab4c9ded9568fbcc9ce63516c6f85060f",
+      "blob": "f9d95b81eb1b3da60380338becc84b82b73c8fbf",
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "path": "wick-turntable/view.html",
+      "bytes": 10012,
+      "sha256": "ff98e6ab6e22da3ea5bb296c188cec0095bce87e70ad43d2e82e4971b203649a",
+      "blob": "4450e26e42f62587cee8a6336d1074d101c55521",
+      "dates": [
+        "2026-12-24"
+      ]
+    }
+  ]
+}

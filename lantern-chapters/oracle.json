@@ -1,0 +1,7 @@
+{
+  "states": 1281,
+  "actions": 46,
+  "transitions": 58926,
+  "rejected_seeks": 26830,
+  "sha256": "ce0ea5852b83e1c08abb6d67e783a269e16bbd60cb7603c2fbe87e823560026a"
+}

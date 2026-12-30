@@ -1,0 +1,9 @@
+# The Still Carriage
+
+Open `watch.html` for a small, silent, illustrated motion study. A red tram always travels forward at 12 stylized world units/second; the viewer can stay still, match that speed, or overtake at 20. The 49-position time slider runs from 0 to 12 seconds, in quarter seconds, and changing the viewpoint preserves the time. At 12 seconds, the red tram has moved 144 world units in every mode, while its left edge in the window is x=252, x=108 or x=12 respectively. Relative speeds are +12, 0 or -8. Signal poles are fixed to the track and slide backward as the viewing carriage advances. The far sky and headland are treated as infinitely distant. A simplified reflection uses the same train x position, mirrored about the waterline; no physical water simulation. No autoplay or music.
+
+Four original editable GPT Paint projects include a five-layer coastal background, five-layer train, three-layer signal pole and four-layer cedar frame. Each native document reopens to exactly the exported RGBA PNG. The HTML embeds all four PNGs and links to their native documents. `plate.svg` shows all three views at 12 seconds, directly using the same model/assets and clipping each viewport independently.
+
+Rebuild art with `PYTHONPATH=<GPT-Paint-v1 source> python draw.py`. Then `python build.py` and `node plate.js`. Run `node test.js` for independent positions and exact image embedding, and `node test-ui.js` for all 147 mock control states, mode changes, reset and focus. The three-view plate was rendered and visually inspected with Inkscape; actual desktop Chrome acceptance and phone/screen-reader tests are pending. No external resources.
+
+A second independent art build reproduced all four PNGs, art.json, the HTML, and the view plate byte-for-byte; the four native container bytes changed but their reopened RGBA pixels remained exact. This is pixel reproducibility, not byte-identical native project serialization.

@@ -1,0 +1,65 @@
+[
+  {
+    "title": "The address",
+    "story": "The last letter in Moss’s tray had no house number. In the address box somebody had drawn a little yellow lamp, and beneath it they had written: For the light at the end of the pier.",
+    "alt": "A green frog in a rust-colored coat at a wooden sorting counter, holding a cream envelope. A lamp glows beside the dark evening window.",
+    "file": "plate-1.png",
+    "project": "plate-1.gpaint",
+    "layers": [
+      "Background",
+      "Post office wall",
+      "Sorting shelves",
+      "Counter and desk lamp",
+      "Moss the evening clerk",
+      "Letter and stamp"
+    ],
+    "rgba": "861a6d9353644d8faf23defa7bcd345faf8887593f42e515819b44c38e41ffff"
+  },
+  {
+    "title": "The delivery",
+    "story": "Moss tucked the letter under one arm and walked out to the harbor. Nobody was waiting at the end of the pier except the keeper, who wore his slippers in all weathers.",
+    "alt": "A frog with a small envelope walks the brown pier toward a pale light tower. Town roofs and wavering gold reflections lie across blue water.",
+    "file": "plate-2.png",
+    "project": "plate-2.gpaint",
+    "layers": [
+      "Background",
+      "Evening sky and distant town",
+      "Harbor water",
+      "Light station across the water",
+      "Pier walkway",
+      "Courier with letter",
+      "Shimmer on water"
+    ],
+    "rgba": "ca0a45a5561b01edf6239b1ca72e1286663df87c77e3407f38abd4b2d689ce5d"
+  },
+  {
+    "title": "What was inside",
+    "story": "“Letters are for people,” said the keeper. “I know,” said Moss, “but it seems this one is for a window.” Inside was a sheet of paper with seven crooked stars cut out of it. The keeper fetched a wooden clip.",
+    "alt": "The frog and an owl keeper stand on either side of a table. A pale unfolded sheet with star-shaped holes lies near a small lamp.",
+    "file": "plate-3.png",
+    "project": "plate-3.gpaint",
+    "layers": [
+      "Background",
+      "Lantern room and broad window",
+      "Floor and table",
+      "Clerk and lighthouse keeper",
+      "Unfolded paper with cutout holes"
+    ],
+    "rgba": "07301b12225391dd5064f68eefda90fced357a74f6c18b2a2d8827611f9a9725"
+  },
+  {
+    "title": "A different kind of reply",
+    "story": "They clipped the paper to the inside of the spare window, with the little electric lamp safely behind it. When evening came, seven crooked stars shone out across the harbor. Somewhere in town, someone looking up knew that their letter had arrived.",
+    "alt": "In the lighthouse window a warm paper screen glows with seven bright stars. The frog and owl stand together looking up at the light.",
+    "file": "plate-4.png",
+    "project": "plate-4.gpaint",
+    "layers": [
+      "Background",
+      "Lantern room and broad window",
+      "Floor and table",
+      "Warm paper stars in the window",
+      "Friends looking at the window"
+    ],
+    "rgba": "467c4c0e73133cd4b28a519cb81faaf506dc71f23499df090932394e9f655ae2"
+  }
+]

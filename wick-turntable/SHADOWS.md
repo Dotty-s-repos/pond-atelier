@@ -1,0 +1,13 @@
+# The Turned Photograph
+
+A two-part visual deduction puzzle based on the unchanged 311-voxel Wick sculpture. The clerk has one of four axis-aligned, level photographs (front, lantern side, back, unladen side). A print may have been turned over; a reflection-normalized silhouette cannot identify which of an opposite pair made it. First select **all** compatible directions, then uncover one exact material swatch and narrow to one. There are four cards, one for each original direction.
+
+Open `shadow.html` offline. The reference prints show actual nearest voxel materials without simulated lighting, with textual coordinates available. The shadow rows expose occupied column numbers, not just pictorial shapes, and every sample is described in words. All selection controls are native buttons, progress is local to each card, and reset preserves other cards. It does not depend on distinguishing two colors by sight.
+
+## Why the ambiguity happens
+
+Let the cardinal screen coordinate and viewing depth be (x,z), (-z,x), (-x,-z), or (z,-x). Each occupied screen cell contains the material of the voxel with maximum viewing depth. The opposite direction negates the screen coordinate and depth. Thus the occupied cells alone are a horizontal reflection, even though the visible material may change. Normalizing a shadow to the lexicographically smaller of its left-to-right and reversed occupancy patterns removes this orientation difference. For Wick, front/back share one pattern and the two profile views share a different pattern. Each pattern is asymmetric, so its normalization specifies the matching mirrored material print unambiguously.
+
+One marked material coordinate can distinguish the actual direction in each card. Front/back have 31 differing occupied cells; the two profiles have 10. Eighty-two directed one-cell choices total, or 41 physical paired coordinates. Each of the eight puzzles (four shadow-only, four with sample) has precisely one complete selection of possible directions. First-stage answers contain two directions, not one.
+
+Use `node check-shadow.cjs` for an independent brute range-ray check. All 420 rays, 1,244 voxel visits, and 128 candidate-answer masks match the implementation; all 82 distinguishing sample choices are tested against the opposite view. `python build-shadow.py` rebuilds the standalone page from the exact unchanged orbit.js, shadow.js and UI. `node test-shadow-ui.cjs` clears all four cards with the same code inside the page in a mock DOM. `python shadow-gallery.py` renders a four-card proof sheet via Pillow, which was visually inspected. This is not an actual-browser or physical-phone test.

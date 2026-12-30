@@ -1,0 +1,330 @@
+{
+  "title": "Night Signal",
+  "size": [
+    480,
+    300
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "image": "frame-00.png",
+      "duration": 180,
+      "rgba": "1c3dc03da3aa791679a4dc8ee7b19bd087bae63bd202d359fd797d92705bcf62",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 1,
+      "image": "frame-01.png",
+      "duration": 130,
+      "rgba": "cb401df26d91941442cb98fe65ede1e563a07159134cb3e0832590851d3493b1",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 2,
+      "image": "frame-02.png",
+      "duration": 110,
+      "rgba": "272e52ed7b944a9202dcd0a667883d3aa31a203cbecffeeee25e92e62ba549b8",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 3,
+      "image": "frame-03.png",
+      "duration": 100,
+      "rgba": "0a25c77517eca88004a655dcf80d592223c6a011a89c7dc947c0ea8c344a7234",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 4,
+      "image": "frame-04.png",
+      "duration": 100,
+      "rgba": "61ba971f53f16dfe7f47ebab58bac820dfe5b8a1a4726244a35dbf78256510a6",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 5,
+      "image": "frame-05.png",
+      "duration": 110,
+      "rgba": "e0a9f4a33ffc094736516746ac29bb84151ac5eaeb5d35f152081ed9c7cbbe2e",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 6,
+      "image": "frame-06.png",
+      "duration": 130,
+      "rgba": "e5a39567eb6178738fa313e3c68db36e3625af216d73f62cbeef5174aee38c97",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 7,
+      "image": "frame-07.png",
+      "duration": 180,
+      "rgba": "c2b5ea67d03e8b2e07835601aab20a80a5bf267c1f7605e75d1db881af382c9e",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 8,
+      "image": "frame-08.png",
+      "duration": 180,
+      "rgba": "4acb6b5e0ba004e4f99f2811cf31cdf2efeb91c3ad283e698ef709da46bed6af",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 9,
+      "image": "frame-09.png",
+      "duration": 130,
+      "rgba": "18da2d515b05edebfa1f7751304a0308df43550640c7d0c8b905dbff7fea4f93",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 10,
+      "image": "frame-10.png",
+      "duration": 110,
+      "rgba": "cecade1ba82fcec7ded989af39917ee4f91e6de7a4ef7082f0b3f5eea2eb8b8e",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 11,
+      "image": "frame-11.png",
+      "duration": 100,
+      "rgba": "e96bc7958df9c8b8b4f3999978e418e735fdb951d3f6ca33093b35ac8ce0e661",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 12,
+      "image": "frame-12.png",
+      "duration": 100,
+      "rgba": "17c5f345580493e9a155fa6b7070a63142b6f07b469927d5c873b048d9d70095",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 13,
+      "image": "frame-13.png",
+      "duration": 110,
+      "rgba": "0101132f73e0af2d43d9d01b4ee70bb74536134191bcc3317bb4d9c50479a60f",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 14,
+      "image": "frame-14.png",
+      "duration": 130,
+      "rgba": "e9158e501eb49b00dc540b32c334cd1acdd3ea1d7ea2bcd50e9e1e354783e36e",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    },
+    {
+      "frame": 15,
+      "image": "frame-15.png",
+      "duration": 180,
+      "rgba": "3b314a608881de812fa1779ca6369520f8467126cd76665d05727a9bc1a446e5",
+      "layers": [
+        "Background",
+        "Twilight and moon",
+        "Distant islands and sea",
+        "Moving light reflected on the water",
+        "Sweeping lantern halo",
+        "Beam 1.0",
+        "Beam 0.66",
+        "Beam 0.28",
+        "Rock and ledge",
+        "Lighthouse masonry",
+        "Lantern house and turning shutter",
+        "Near rocks and foamy tide"
+      ]
+    }
+  ],
+  "total_ms": 2080
+}

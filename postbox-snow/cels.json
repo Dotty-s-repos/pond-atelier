@@ -1,0 +1,67 @@
+{
+  "width": 300,
+  "height": 200,
+  "cels": [
+    {
+      "caption": "A letter for the little frog?",
+      "duration": 520,
+      "rgba": "b3746a63009f2e17b72d7ae9cb95224cf0971bcd7171a69df4b5c57cd023603d"
+    },
+    {
+      "caption": "The latch gives a little click.",
+      "duration": 200,
+      "rgba": "0be8f4f7045967556ec86726bfb37eb42de1203d414092f278df3dbb59969191"
+    },
+    {
+      "caption": "The old box opens.",
+      "duration": 180,
+      "rgba": "362c075141fdb45a3d6690a030e3ce469d80169e412e1463e6866cfc4ecdd4ca"
+    },
+    {
+      "caption": "Something white peeks out.",
+      "duration": 170,
+      "rgba": "07cf2db532b6e79515f5d4c283a9a79d0045e5c119759de67c3d83e29a819c78"
+    },
+    {
+      "caption": "Not a letter!",
+      "duration": 150,
+      "rgba": "76b4beff0ddcd5a139fa959515929bcdabd6f5e1d47db8db888edd2681576412"
+    },
+    {
+      "caption": "A whole handful of paper snow.",
+      "duration": 160,
+      "rgba": "d890105b4b2bf34cc1cbcc252e008a014a285e6a045a2e8eb3acb1dfafd7c9c9"
+    },
+    {
+      "caption": "It catches the winter wind.",
+      "duration": 160,
+      "rgba": "6657e8dff983eaa32ed104abe5120a7c5360f04f10ed93cc14548929f2f4c0ce"
+    },
+    {
+      "caption": "Pieces flutter over the scarf.",
+      "duration": 180,
+      "rgba": "9ff8f6e08a390f5f8a1dd1b3c1632f0df3b4e6ea1c3f5b75e35eab7393cee0f2"
+    },
+    {
+      "caption": "One star is staying.",
+      "duration": 180,
+      "rgba": "b099d8075f7941101bcfcdb9e646b0f3f33a37b7871e61b66baa7b55500be477"
+    },
+    {
+      "caption": "One star is staying.",
+      "duration": 210,
+      "rgba": "47b6572fa98aac50232ce3df98084a78732e3f40351f1a08f7d3ee93e17bada7"
+    },
+    {
+      "caption": "A small surprise in the mail.",
+      "duration": 300,
+      "rgba": "e49af804798a906015de8c318aebf01b6e16a9bb17ac5dcc592560e3cf60ec36"
+    },
+    {
+      "caption": "A small surprise in the mail.",
+      "duration": 780,
+      "rgba": "7e4e81ed0fb3f5c0b9be28840152ec23fa7ec86d5835844924d3531882eb7839"
+    }
+  ],
+  "duration": 3190
+}

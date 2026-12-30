@@ -1,0 +1,70 @@
+[
+  {
+    "title": "A seat at the stop",
+    "story": "Moss saw a fellow traveller and pointed to the spare chair.",
+    "dialogue": "MOSS: Take a seat!",
+    "alt": "At a garden bus stop, a green frog points toward a wooden chair between him and a little orange-shelled snail.",
+    "file": "panel-1.png",
+    "project": "panel-1.gpaint",
+    "layers": [
+      "Background",
+      "Garden sky and path",
+      "Hedges and gate",
+      "Shadows and chair",
+      "Snail and frog",
+      "Motion and foreground"
+    ],
+    "rgba": "e7121f8d80780bf277a76637a1e0a3748914140d885d29c51510833229eba54f"
+  },
+  {
+    "title": "A very literal passenger",
+    "story": "The snail took the chair.",
+    "dialogue": "MOSS: Oh.",
+    "alt": "The snail balances the entire wooden chair on its shell, while the frog raises both hands in surprise.",
+    "file": "panel-2.png",
+    "project": "panel-2.gpaint",
+    "layers": [
+      "Background",
+      "Garden sky and path",
+      "Hedges and gate",
+      "Shadows and chair",
+      "Snail and frog",
+      "Motion and foreground"
+    ],
+    "rgba": "9f77323532b4b46af97951cd7e213298eccb0dc9874426b00cd74fb17d625f3a"
+  },
+  {
+    "title": "No sense wasting a chair",
+    "story": "Moss climbed aboard.",
+    "dialogue": "MOSS: Well, then.",
+    "alt": "The frog is seated on the wooden chair on top of the snail’s shell, with his feet dangling.",
+    "file": "panel-3.png",
+    "project": "panel-3.gpaint",
+    "layers": [
+      "Background",
+      "Garden sky and path",
+      "Hedges and gate",
+      "Shadows and chair",
+      "Snail and frog",
+      "Motion and foreground"
+    ],
+    "rgba": "6507735a6311b152a1dee627a6ef43dfd961e16bfe1b932df72c395d22cf8195"
+  },
+  {
+    "title": "The bus can wait",
+    "story": "They set off at the snail’s customary speed.",
+    "dialogue": "MOSS: Next stop, the next stop.",
+    "alt": "The snail carries the frog sitting on the chair to the right of the bus stop, leaving the sign and the empty path behind.",
+    "file": "panel-4.png",
+    "project": "panel-4.gpaint",
+    "layers": [
+      "Background",
+      "Garden sky and path",
+      "Hedges and gate",
+      "Shadows and chair",
+      "Snail and frog",
+      "Motion and foreground"
+    ],
+    "rgba": "16af594af0c4ebcb181271cd6a04725a76fa53d6a26821bdb33538e87466efd9"
+  }
+]

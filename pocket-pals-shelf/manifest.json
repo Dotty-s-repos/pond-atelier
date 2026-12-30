@@ -1,0 +1,422 @@
+{
+  "format": 1,
+  "entry": "pocket-pals-shelf/index.html",
+  "projects": [
+    {
+      "title": "The field guide",
+      "path": "pocket-pals/guide.html",
+      "sha256": "216daf1ac7f45ac5aee280d30f4f1d2ad6d7d05d96bcaa701840708fd0f8e503",
+      "files": 27
+    },
+    {
+      "title": "Lost Postcards",
+      "path": "pal-postcards/play.html",
+      "sha256": "5f2fd503ab2bbb982f11b9544c1bed9a5f3103a09545703c4e841ee37a2782bd",
+      "files": 18
+    },
+    {
+      "title": "Postcard Press",
+      "path": "postcard-press/press.html",
+      "sha256": "15618d91c615e919b05e5d02e206e650e8b3d9455c7a347290e79100302dd524",
+      "files": 14
+    },
+    {
+      "title": "Four Pocket Pals",
+      "path": "pocket-pals-music/listen.html",
+      "sha256": "3008f45f19d2b80d5483cbcc61df27c5c78d0656eced01e0c631a85abe9feaa6",
+      "files": 17
+    }
+  ],
+  "files": [
+    {
+      "path": "START-HERE.md",
+      "bytes": 498,
+      "sha256": "c7387fafb76742aaa12b33763e63bdc2f30b7d199844afe914daedb6245f8d6a"
+    },
+    {
+      "path": "pal-postcards/README.md",
+      "bytes": 2146,
+      "sha256": "100a614da94e067bac46d32d05aef5ec626e610f4c535571b5884807131ce63f"
+    },
+    {
+      "path": "pal-postcards/build.py",
+      "bytes": 671,
+      "sha256": "13c7995c673b76b7d41387bbcc8e63b606950341ae1c79ea041d7039949fed4d"
+    },
+    {
+      "path": "pal-postcards/cards.json",
+      "bytes": 1757,
+      "sha256": "0ef4dfea4d3c309447e343c6063b72c84cea6dabb4e38fa54d8a360a3befbe77"
+    },
+    {
+      "path": "pal-postcards/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a"
+    },
+    {
+      "path": "pal-postcards/cupwinkle-shiny.png",
+      "bytes": 192,
+      "sha256": "33607f914c0b9625095c521023ed00983fa32506c159c47403e13c0f54d486a4"
+    },
+    {
+      "path": "pal-postcards/generate.py",
+      "bytes": 2510,
+      "sha256": "e65188ec1be25230b7e3be2d49cfa446e2989af9df85cea90d32d16b80eb3cac"
+    },
+    {
+      "path": "pal-postcards/model.js",
+      "bytes": 2329,
+      "sha256": "6bbbc27d659eccd695a11c86c50a52b3f8be5c06a51fd71ca71a13d7989f6300"
+    },
+    {
+      "path": "pal-postcards/play.html",
+      "bytes": 15025,
+      "sha256": "5f2fd503ab2bbb982f11b9544c1bed9a5f3103a09545703c4e841ee37a2782bd"
+    },
+    {
+      "path": "pal-postcards/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f"
+    },
+    {
+      "path": "pal-postcards/rillcap-shiny.png",
+      "bytes": 206,
+      "sha256": "429ee94f6fd0871a9ecb2fc71d1d93efd3aa01e734fbfc2a20836cffc8b6fa20"
+    },
+    {
+      "path": "pal-postcards/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747"
+    },
+    {
+      "path": "pal-postcards/siltseed-shiny.png",
+      "bytes": 186,
+      "sha256": "92fd1d726374724a85adc109e1f0bc2f2ff22755648ae5d43526f6b6244e43e7"
+    },
+    {
+      "path": "pal-postcards/template.html",
+      "bytes": 5180,
+      "sha256": "01f758d47db8f3c9ed98dd40bb1c528a29c1e9451bea3c8b99af566c0fa77f70"
+    },
+    {
+      "path": "pal-postcards/test-ui.js",
+      "bytes": 3384,
+      "sha256": "d199fbc7faca290d990ebb76837ca4a42b607afc2e44690789f83286c0259089"
+    },
+    {
+      "path": "pal-postcards/test.js",
+      "bytes": 1970,
+      "sha256": "1a9c9a656ee625417aa958e6c3e860cda1d265e6a465376c9691cca94d63f54c"
+    },
+    {
+      "path": "pal-postcards/ui.js",
+      "bytes": 4746,
+      "sha256": "9e9b08451880a50d1a90a5f4aa491bf7ec7ab2ef22606f21b49a2a83446534f8"
+    },
+    {
+      "path": "pal-postcards/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c"
+    },
+    {
+      "path": "pal-postcards/wickflutter-shiny.png",
+      "bytes": 211,
+      "sha256": "b7898cd19604ffb9c6912a2b97fb1955fd6ac96877c8c66ff9a9c49f6b1ca3ce"
+    },
+    {
+      "path": "pocket-pals-music/README.md",
+      "bytes": 1680,
+      "sha256": "39e6c655c09f45e6ac0c7515ac66caa49d044394933bb85a49ce21b2023c87b4"
+    },
+    {
+      "path": "pocket-pals-music/build.py",
+      "bytes": 482,
+      "sha256": "a3d69047db803445c7262604e7c5776ed759da8cd629a4427eecfc6ca521fde4"
+    },
+    {
+      "path": "pocket-pals-music/check.json",
+      "bytes": 282,
+      "sha256": "eba68af8be3acc7418b360317436b03ee18d3b854c454b8e5e958179449cfb6f"
+    },
+    {
+      "path": "pocket-pals-music/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a"
+    },
+    {
+      "path": "pocket-pals-music/listen.html",
+      "bytes": 263331,
+      "sha256": "3008f45f19d2b80d5483cbcc61df27c5c78d0656eced01e0c631a85abe9feaa6"
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.gstudio",
+      "bytes": 2247,
+      "sha256": "83f57098a5317c7316d420e26e12d9a32b564bb3a2430db7d3bd8d1c95f624f6"
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.mid",
+      "bytes": 1226,
+      "sha256": "57855339d32c763d50ece1975f04f2d3a1f4deb8573b4e72993a0df8d8d942a5"
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.mp3",
+      "bytes": 193004,
+      "sha256": "cad748786631151c7ed56758b2614814f3a7a8abff13a36220a8d317e8fb6f00"
+    },
+    {
+      "path": "pocket-pals-music/pocket-pals.wav",
+      "bytes": 1536044,
+      "sha256": "a96531fa4d4eaabdcd804e1579097681db0acd2bf0ef160736748018d6390aeb"
+    },
+    {
+      "path": "pocket-pals-music/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f"
+    },
+    {
+      "path": "pocket-pals-music/score.py",
+      "bytes": 4457,
+      "sha256": "be827b5a76fbe2728a43dd6190b2daf2764ce0f3105ef08e472358201119cbb5"
+    },
+    {
+      "path": "pocket-pals-music/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747"
+    },
+    {
+      "path": "pocket-pals-music/template.html",
+      "bytes": 3314,
+      "sha256": "b2e228b9944d79238facc0cc2b0401b13f34103f949ea4f9c8b5258ab002d21c"
+    },
+    {
+      "path": "pocket-pals-music/test-ui.js",
+      "bytes": 1873,
+      "sha256": "cd3e2250c322cdbf0cea82925fbf7df942eaee173e5c2ec7763dd83a1e8e4d0a"
+    },
+    {
+      "path": "pocket-pals-music/timing.json",
+      "bytes": 25539,
+      "sha256": "d6439ac5a565a442d7621d3544af673aa1f09b5df0c3034ac32c49608a95b001"
+    },
+    {
+      "path": "pocket-pals-music/ui.js",
+      "bytes": 1492,
+      "sha256": "414d05303d43c4dc044a8e7c24914d15c2980cf7e5247a45758052510c8bfa55"
+    },
+    {
+      "path": "pocket-pals-music/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c"
+    },
+    {
+      "path": "pocket-pals-shelf/index.html",
+      "bytes": 4383,
+      "sha256": "b9efe54e0eb5ee100deafb2676254bc6f50e072de2cd16e7701870df9cd1b469"
+    },
+    {
+      "path": "pocket-pals/README.md",
+      "bytes": 2308,
+      "sha256": "4b4480afc605ce57d51abb1afadde169daf8531da510ff7e9e452e2d033c3e02"
+    },
+    {
+      "path": "pocket-pals/build.py",
+      "bytes": 249,
+      "sha256": "1a6e7014b9fd4372bda8a9aa0ff6c4780b04888f969c4f9a788385262b57c056"
+    },
+    {
+      "path": "pocket-pals/contact.png",
+      "bytes": 8500,
+      "sha256": "63e5313b8901caaedb9c578867a430fcffda4b99c20f21cfa970388b72a68825"
+    },
+    {
+      "path": "pocket-pals/cupwinkle-normal.gpaint",
+      "bytes": 1487,
+      "sha256": "3c3e74ec84172ee6710e66289b3f8093e4090b4099d7d4433295be1534ad9f44"
+    },
+    {
+      "path": "pocket-pals/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a"
+    },
+    {
+      "path": "pocket-pals/cupwinkle-shiny.gpaint",
+      "bytes": 1487,
+      "sha256": "a58d14d38e2aa39868ff4df46f8c3e8745fe1a3edfac3c46675ff67a4812736b"
+    },
+    {
+      "path": "pocket-pals/cupwinkle-shiny.png",
+      "bytes": 192,
+      "sha256": "33607f914c0b9625095c521023ed00983fa32506c159c47403e13c0f54d486a4"
+    },
+    {
+      "path": "pocket-pals/draw.py",
+      "bytes": 5949,
+      "sha256": "14ad170414f4a5a70475026f664dbc70b80637ac454c143ec3f973c0d1eef870"
+    },
+    {
+      "path": "pocket-pals/guide.html",
+      "bytes": 14415,
+      "sha256": "216daf1ac7f45ac5aee280d30f4f1d2ad6d7d05d96bcaa701840708fd0f8e503"
+    },
+    {
+      "path": "pocket-pals/model.js",
+      "bytes": 1380,
+      "sha256": "40448588e32404a4cda3b2eed4a0bc75e9da2903446af1c77f3486a0d669e793"
+    },
+    {
+      "path": "pocket-pals/rillcap-normal.gpaint",
+      "bytes": 1511,
+      "sha256": "274d1ae890e8fe0023876376b91bfaa6e0b5d969fa1aaadb864e406c4075c322"
+    },
+    {
+      "path": "pocket-pals/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f"
+    },
+    {
+      "path": "pocket-pals/rillcap-shiny.gpaint",
+      "bytes": 1511,
+      "sha256": "260973b57edc2c71aeed835f1ae22d726088a50ae0bfa5e3eea94599076869b8"
+    },
+    {
+      "path": "pocket-pals/rillcap-shiny.png",
+      "bytes": 206,
+      "sha256": "429ee94f6fd0871a9ecb2fc71d1d93efd3aa01e734fbfc2a20836cffc8b6fa20"
+    },
+    {
+      "path": "pocket-pals/siltseed-normal.gpaint",
+      "bytes": 1460,
+      "sha256": "ca0a8bd82f61fcc86cb966ddbc2ed1bb6fea2c9ecfbcda3ac15636bc9fb7eb1d"
+    },
+    {
+      "path": "pocket-pals/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747"
+    },
+    {
+      "path": "pocket-pals/siltseed-shiny.gpaint",
+      "bytes": 1461,
+      "sha256": "becc08b46698549a2f11f513ec78950ade24fce4f76abc6a24c5f1851940dceb"
+    },
+    {
+      "path": "pocket-pals/siltseed-shiny.png",
+      "bytes": 186,
+      "sha256": "92fd1d726374724a85adc109e1f0bc2f2ff22755648ae5d43526f6b6244e43e7"
+    },
+    {
+      "path": "pocket-pals/sprites.json",
+      "bytes": 5481,
+      "sha256": "518fe5610b58bce9cd5444b19af5c4163304939d22e49756e6428154a0fee7cb"
+    },
+    {
+      "path": "pocket-pals/template.html",
+      "bytes": 4522,
+      "sha256": "993ddc3277d82e03448377833a098291b1eac7155bbd6e4ec56d878050891e46"
+    },
+    {
+      "path": "pocket-pals/test-ui.js",
+      "bytes": 1783,
+      "sha256": "53d66127c31361d0252f5351378597a59e8aaf4dd6c4ffabe629d90d4055f5a2"
+    },
+    {
+      "path": "pocket-pals/test.js",
+      "bytes": 1681,
+      "sha256": "3f40fc10fbb4685d9e28934c09d9f21b06ede7b12c7b10b729453e4b91354202"
+    },
+    {
+      "path": "pocket-pals/ui.js",
+      "bytes": 3055,
+      "sha256": "455febe69c9c7178b0e166d06dc2a0c3250a2f2ac5f849beec27bfccf0b2169e"
+    },
+    {
+      "path": "pocket-pals/wickflutter-normal.gpaint",
+      "bytes": 1529,
+      "sha256": "53bb02d8638e1732ff57f03ad05c6703753a17f45633fd9551322be1188efdd6"
+    },
+    {
+      "path": "pocket-pals/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c"
+    },
+    {
+      "path": "pocket-pals/wickflutter-shiny.gpaint",
+      "bytes": 1530,
+      "sha256": "4394326749ccd4d8d1044884c49bb064fb213487e34b4d1d5aa6e235de81f71b"
+    },
+    {
+      "path": "pocket-pals/wickflutter-shiny.png",
+      "bytes": 211,
+      "sha256": "b7898cd19604ffb9c6912a2b97fb1955fd6ac96877c8c66ff9a9c49f6b1ca3ce"
+    },
+    {
+      "path": "postcard-press/README.md",
+      "bytes": 2191,
+      "sha256": "da0829d0d6223124bd1972fb00c87347ec481d1aaa7a6c355a97c1ef86029dd4"
+    },
+    {
+      "path": "postcard-press/build.py",
+      "bytes": 590,
+      "sha256": "bc7aa72116be630c06a6ed2dea765a5ed297a497f93e41474e5ae1b7d460a42f"
+    },
+    {
+      "path": "postcard-press/cupwinkle-normal.png",
+      "bytes": 192,
+      "sha256": "e27f6e6348e784018099ec84ee9a1f556451b03e682e3ffb736782c2f995042a"
+    },
+    {
+      "path": "postcard-press/example.json",
+      "bytes": 181,
+      "sha256": "886ed8c7fdf03d878d6904375c60e29d7f752c0106f9d38e6246aeee8ac097db"
+    },
+    {
+      "path": "postcard-press/model.js",
+      "bytes": 2329,
+      "sha256": "6bbbc27d659eccd695a11c86c50a52b3f8be5c06a51fd71ca71a13d7989f6300"
+    },
+    {
+      "path": "postcard-press/press.html",
+      "bytes": 18998,
+      "sha256": "15618d91c615e919b05e5d02e206e650e8b3d9455c7a347290e79100302dd524"
+    },
+    {
+      "path": "postcard-press/press.js",
+      "bytes": 3202,
+      "sha256": "7669f6f35ba32ed08505052b9627c172286025e4eac998d3c4c4032e369d7c26"
+    },
+    {
+      "path": "postcard-press/rillcap-normal.png",
+      "bytes": 206,
+      "sha256": "1a40080cde68606e012dd2ba00cf6c265cbf056add8a49a94a5d24f71098be1f"
+    },
+    {
+      "path": "postcard-press/siltseed-normal.png",
+      "bytes": 186,
+      "sha256": "be645eca4220315616b8fdf31fbc49c23cd64ea3a973f1dd1377dad0a9d5e747"
+    },
+    {
+      "path": "postcard-press/template.html",
+      "bytes": 5308,
+      "sha256": "f1eace10d7586d906554af7c3a4a756168050ea0cd9dfe9f9b2587c97aae6f3b"
+    },
+    {
+      "path": "postcard-press/test-ui.js",
+      "bytes": 3436,
+      "sha256": "532f861ab21dbb8d1f0d174a0e9be77b7a76a963c0357089466ac00ae06bf78b"
+    },
+    {
+      "path": "postcard-press/test.js",
+      "bytes": 3332,
+      "sha256": "1e38dacb41318dda713b7bf4cef30c5c9b9cc9076c471dc46e271a754eaf850f"
+    },
+    {
+      "path": "postcard-press/ui.js",
+      "bytes": 6907,
+      "sha256": "7b1fd9ba52e72d1bcba146ec2f71723c935f501e72f3b2abae837d360d974ed9"
+    },
+    {
+      "path": "postcard-press/wickflutter-normal.png",
+      "bytes": 211,
+      "sha256": "7db711b5180c7e42e6d254f32b2527620f1b0d2b7571ac66b2510b32928f026c"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pond Shutter</title>
+<style>
+:root{color-scheme:light;--paper:#fffbed;--ink:#173b36;--muted:#365b54;--border:#b2c8ac;--leaf:#c7e3af;--dark:#182a2d;font-family:system-ui,sans-serif;line-height:1.5;color:var(--ink);background:#e1eee0}
+*{box-sizing:border-box}body{margin:0}main{max-width:1050px;margin:auto;padding:24px clamp(14px,4vw,40px) 42px}header{border-top:8px solid #548b68;padding:16px 0 12px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.045em;line-height:1.15}h2{font-size:1.2rem;line-height:1.25}h3{font-size:1rem}.eyebrow{font-size:.8rem;text-transform:uppercase;letter-spacing:.17em;color:#30574d;font-weight:800}p{max-width:70ch}section{background:var(--paper);border:1px solid var(--border);border-radius:16px;padding:18px;margin:12px 0}fieldset{border:0;margin:0;padding:0}legend{font-weight:700;margin-bottom:7px}button,select{font:inherit;color:inherit;background:#fffdf1;border:1px solid #698a72;border-radius:9px;padding:9px 14px;min-height:44px;cursor:pointer}button[aria-pressed=true]{background:#21483d;color:white;border-color:#21483d}button:hover{border-color:#173b36}button:focus-visible,input:focus-visible{outline:3px solid #b66e20;outline-offset:3px}button:disabled{opacity:.5;cursor:not-allowed}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.slider{display:grid;grid-template-columns:1fr auto;gap:4px 16px;margin:12px 0 4px}.slider input{grid-column:1/-1;width:100%;accent-color:#306c51;min-height:44px}.panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}.pane{min-width:0}.pane p{font-size:.93rem;color:var(--muted)}.picture{background:var(--dark);border:2px solid var(--dark);border-radius:7px;overflow:hidden}.picture svg{display:block;width:100%;height:auto;image-rendering:pixelated}.label{display:block;min-height:1.5em;color:var(--muted);font-size:.92rem}.swatches{display:flex;gap:6px;align-items:center;margin:12px 0}.swatch{flex:1;padding:6px;text-align:center;background:var(--dark);color:white;border:2px solid transparent;border-radius:6px;font-size:.81rem}.swatch.selected{background:#d4edb8;color:var(--ink);border-color:#416f40;font-weight:800}.small{font-size:.9rem;color:var(--muted)}.note{border-left:3px solid #91ad6d;padding-left:12px;margin:14px 0 0}footer{margin-top:22px;font-size:.9rem;color:var(--muted)}@media(max-width:620px){.panes{grid-template-columns:1fr}section{padding:14px}.swatch{font-size:.75rem}main{padding-top:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="eyebrow">Pond optics • No. 01</div><h1>The Pond Shutter</h1><p>Four little frog pictures share one striped image. Slide a dark shutter one stripe at a time, and watch the same image tell a tiny story.</p></header>
+<section aria-labelledby="scene-title">
+<h2 id="scene-title">Slide the shutter</h2>
+<div class="controls" role="group" aria-label="Playback">
+<button id="prev">← Previous</button><button id="play" aria-pressed="false">Play</button><button id="next">Next →</button>
+<button id="show" aria-pressed="false">Show all stripes</button>
+</div>
+<div class="slider"><label for="phase">Shutter position</label><output id="position" for="phase">1 / 4</output><input id="phase" type="range" min="0" max="3" step="1" value="0"></div>
+<div class="swatches" aria-hidden="true"><span class="swatch">Lane A</span><span class="swatch">Lane B</span><span class="swatch">Lane C</span><span class="swatch">Lane D</span></div>
+<div class="panes">
+<div class="pane"><h3 id="strip-heading">Behind the shutter</h3><div class="picture" id="stripe-view" role="img" aria-label="Striped picture with only the first lane revealed"></div><span class="label" id="strip-label">One visible lane out of every four.</span></div>
+<div class="pane"><h3>Recovered picture</h3><div class="picture" id="clean-view" role="img" aria-label="A fly approaches"></div><span class="label" id="pose-label">A fly approaches</span></div>
+</div>
+<p id="announcement" class="small note" role="status" aria-live="polite">Position 1: A fly approaches.</p>
+</section>
+<section aria-labelledby="mechanics-title"><h2 id="mechanics-title">How it works</h2><p>Every logical pixel is divided into four narrow lanes. Lane A stores the first picture's color, lane B the second, and so on. A shutter with one opening per four lanes reveals exactly one picture at a time.</p><p>The clean preview spreads the visible lane back to the whole pixel, so you can compare the underlying stripes with the recovered frame. This is an exact digital model, not a claim about printing alignment or physical viewing angle.</p>
+<div class="controls"><button id="save-strip">Download striped SVG</button><button id="save-frame">Download recovered SVG</button></div>
+</section>
+<footer>Original pixel art and barrier-grid encoder. Works offline; no downloads or accounts required to play.</footer>
+</main>
+<script>
+/* Original barrier-grid encoder. One logical pixel has n physical lanes. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.PondShutter=api;})(globalThis,function(){
+'use strict';
+function validate(frames){
+  if(!Array.isArray(frames)||frames.length<2||frames.length>6)throw Error('Expected 2–6 frames');
+  const h=frames[0]?.length,w=frames[0]?.[0]?.length;
+  if(!Number.isInteger(h)||!Number.isInteger(w)||h<1||w<1||h>64||w>64)throw Error('Expected a 1–64 pixel rectangular frame');
+  for(const f of frames){
+    if(!Array.isArray(f)||f.length!==h||f.some(r=>typeof r!=='string'||r.length!==w||!/^[\x21-\x7e]+$/.test(r)))throw Error('Frame dimensions or glyphs disagree');
+  }
+  return {w,h,n:frames.length};
+}
+function encode(frames){
+  const {w,h,n}=validate(frames);
+  return Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>frames.map(f=>f[y][x]).join('')).join(''));
+}
+function validateEncoded(rows,n){
+  if(!Number.isInteger(n)||n<2||n>6||!Array.isArray(rows)||!rows.length||rows.length>64||typeof rows[0]!=='string'||rows[0].length%n!==0||rows[0].length/n<1||rows[0].length/n>64||rows.some(r=>typeof r!=='string'||r.length!==rows[0].length||!/^[\x21-\x7e]+$/.test(r)))throw Error('Invalid encoded strip raster');
+}
+function phaseIndex(n,k){
+  if(!Number.isInteger(k)||k<0||k>=n)throw Error('Phase out of range');
+}
+function recover(rows,n,k){
+  validateEncoded(rows,n);phaseIndex(n,k);
+  return rows.map(r=>Array.from({length:r.length/n},(_,x)=>r[x*n+k]).join(''));
+}
+function mask(rows,n,k,ink='#'){
+  validateEncoded(rows,n);phaseIndex(n,k);
+  if(typeof ink!=='string'||ink.length!==1||!/^[\x21-\x7e]$/.test(ink))throw Error('Invalid mask ink');
+  return rows.map(r=>Array.from(r,(c,x)=>x%n===k?c:ink).join(''));
+}
+function svg(rows,palette,sx=4,sy=sx){
+  if(!Array.isArray(rows)||!rows.length||typeof rows[0]!=='string'||!rows[0].length||rows.some(r=>typeof r!=='string'||r.length!==rows[0].length))throw Error('Invalid raster');
+  if(!Number.isInteger(sx)||!Number.isInteger(sy)||sx<1||sy<1||sx>32||sy>32)throw Error('Invalid scale');
+  const w=rows[0].length,h=rows.length,parts=[];
+  for(let y=0;y<h;y++){
+    let i=0;
+    while(i<w){
+      const color=palette[rows[y][i]];
+      if(typeof color!=='string'||!/^#[0-9a-fA-F]{6}$/.test(color))throw Error('Missing or invalid hex color');
+      let j=i+1;while(j<w&&rows[y][j]===rows[y][i])j++;
+      parts.push('<rect x="'+(i*sx)+'" y="'+(y*sy)+'" width="'+((j-i)*sx)+'" height="'+sy+'" fill="'+color+'"/>');i=j;
+    }
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+w*sx+'" height="'+h*sy+'" viewBox="0 0 '+w*sx+' '+h*sy+'" shape-rendering="crispEdges">\n'+parts.join('\n')+'\n</svg>\n';
+}
+return {validate,encode,recover,mask,svg};
+});
+
+globalThis.POND_ART={"title":"The Pond Shutter — a fly at the pond","width":32,"height":24,"palette":{".":"#b8e0d7","w":"#84c5c1","s":"#4b9b9b","l":"#376b55","p":"#759e4a","g":"#9dce60","d":"#294e43","y":"#e9db8b","e":"#fff8da","b":"#142b2c","r":"#f0a28c","x":"#f2ce75"},"labels":["A fly approaches","Up on tiptoes","Jump!","Back to the lily pad"],"frames":[["................................","................................","................................","................................",".........................e.e....",".........................xb.....",".ppp............................","..ll............................","..ll............................","..llpp.....d.......d............","..ll.l....dgd.....dgd...........","..ll.l....dgd..g..dgd...........","..ll.l...dgebggggggebd..........","..ll.l....dgggggggggd...........","wwllwlwwwwgggggggggggwwwwwwwwwww","wssssssswdggrgggggrggdwwwwwwwwww","wwwwwwwwwpdggyyyyyggdpppwwwwwwww","wwwwwwwpppddgggggggddpppppwwwwww","wwssssppppdddddgdddddppppppwwwww","wwwwwwlppppppppdpppppppppplwwwww","wwwwwwwllpppppppppppppppllsssssw","wwwwwwwwwlllllllplllllllwwwwwwww","wwwwwwssssssswwwlwwwwwwwwwwwwwww","wwwwwwwwwwwwwwwwwwwwwwwwwsssssww"],["................................","................................","................................","................................","................................",".......................e.e......",".ppp...................xb.......","..ll.......d.......d............","..ll......dgd.....dgd...........","..llpp....dgd..g..dgd...........","..ll.l...dgebggggggebd..........","..ll.l....dgggggggggd...........","..ll.l....ggggggggggg...........","..ll.l...dggrgggggrggd..........","wwllwlwwwwdggyyyyyggdwwwwwwwwwww","wssssssswwddgggggggddwwwwwwwwwww","wwwwwwwwwpdddddgdddddpppwwwwwwww","wwwwwwwpppgggggdgggggpppppwwwwww","wwsssspppppppppppppppppppppwwwww","wwwwwwlppppppppppppppppppplwwwww","wwwwwwwllpppppppppppppppllsssssw","wwwwwwwwwlllllllplllllllwwwwwwww","wwwwwwssssssswwwlwwwwwwwwwwwwwww","wwwwwwwwwwwwwwwwwwwwwwwwwsssssww"],["................................","................................","................................",".............d.......d..........","............dgd.....dgd.........","............dgd..g..dgd.........",".ppp.......dgebggggggebde.e.....","..ll........dgggggggggd.xb......","..ll........gggggggggrrrrr......","..llpp.....dggrgggggrggd........","..ll.l......dggyyyyyggd.........","..ll.l......ddgggggggdd.........","..ll.l........dddgddd...........","..ll.l...gggg....d....gggg......","wwllwlwwwwwwwwwwwwwwwwwwwwwwwwww","wssssssswwwwwwwwpwwwwwwwwwwwwwww","wwwwwwwwwpppppppppppppppwwwwwwww","wwwwwwwpppgggggggggggpppppwwwwww","wwsssspppppppppppppppppppppwwwww","wwwwwwlppppppppppppppppppplwwwww","wwwwwwwllpppppppppppppppllsssssw","wwwwwwwwwlllllllplllllllwwwwwwww","wwwwwwssssssswwwlwwwwwwwwwwwwwww","wwwwwwwwwwwwwwwwwwwwwwwwwsssssww"],["................................","................................","................................","................................","................................","................................",".ppp............................","..ll............................","..ll............................","..llpp.......d.......d..........","..ll.l......dgd.....dgd.........","..ll.l......dgd..g..dgd.........","..ll.l.....dbbbgggggbbbd........","..ll.l......dgggggggggd.........","wwllwlwwwwwwgggggggggggwwwwwwwww","wssssssswwwdggrgggggrggdwwwwwwww","wwwwwwwwwpppdggyyyyyggdpwwwwwwww","wwwwwwwpppggddgggggggddpppwwwwww","wwssssppppppdddddgdddddppppwwwww","wwwwwwlppppppppppdppppeeeeewwwww","wwwwweeeeeppppppppppppppllsssssw","wwwwwwwwssslllllplllllllwwwwwwww","wwwwwwssssssswwwlwwwwwwwwwwwwwww","wwwwwwwwwwwwwwwwwwwwwwwwwsssssww"]]};
+(function(){
+'use strict';
+const m=globalThis.PondShutter,a=globalThis.POND_ART;
+const $=id=>document.getElementById(id);
+const n=a.frames.length,rows=m.encode(a.frames),palette={...a.palette,'#':'#182a2d'};
+let phase=0,all=false,timer=null;
+const lanes=[...document.querySelectorAll('.swatch')];
+function render(announce=true){
+  $('phase').value=String(phase);
+  $('position').textContent=(phase+1)+' / '+n;
+  $('stripe-view').innerHTML=m.svg(all?rows:m.mask(rows,n,phase),palette,3,12);
+  $('clean-view').innerHTML=m.svg(m.recover(rows,n,phase),palette,12,12);
+  const title=a.labels[phase];
+  $('strip-heading').textContent=all?'All four frames interleaved':'Behind the shutter';
+  $('stripe-view').setAttribute('aria-label',all?'All striped lanes revealed':'Striped picture, lane '+String.fromCharCode(65+phase)+' revealed');
+  $('strip-label').textContent=all?'All four lanes are visible; the slider still selects the clean preview.':'One visible lane out of every four.';
+  $('clean-view').setAttribute('aria-label',title);
+  $('pose-label').textContent=title;
+  $('show').setAttribute('aria-pressed',String(all));
+  $('show').textContent=all?'Hide extra stripes':'Show all stripes';
+  lanes.forEach((e,i)=>e.classList.toggle('selected',all||i===phase));
+  if(announce)$('announcement').textContent='Position '+(phase+1)+': '+title+(all?' All stripes visible.':'.');
+}
+function stop(){
+  if(timer!==null){clearInterval(timer);timer=null;}
+  $('play').textContent='Play';$('play').setAttribute('aria-pressed','false');
+}
+function move(delta,announce=true){phase=(phase+delta+n)%n;render(announce);}
+$('prev').addEventListener('click',()=>{stop();move(-1);});
+$('next').addEventListener('click',()=>{stop();move(1);});
+$('phase').addEventListener('input',e=>{stop();phase=Number(e.target.value);render();});
+$('show').addEventListener('click',()=>{stop();all=!all;render();});
+$('play').addEventListener('click',()=>{
+  if(timer!==null){stop();render();return;}
+  all=false;render();
+  $('play').textContent='Pause';$('play').setAttribute('aria-pressed','true');
+  // Never auto-start. Live region is quiet during playback.
+  timer=setInterval(()=>move(1,false),650);
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+function download(name,svg){
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
+  const link=document.createElement('a');link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('save-strip').addEventListener('click',()=>download('pond-shutter-composite.svg',m.svg(rows,palette,3,12)));
+$('save-frame').addEventListener('click',()=>download('pond-shutter-frame-'+(phase+1)+'.svg',m.svg(m.recover(rows,n,phase),palette,12,12)));
+render();
+})();
+
+</script>
+</body>
+</html>

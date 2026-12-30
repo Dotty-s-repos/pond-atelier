@@ -1,0 +1,11 @@
+# Pond Pocket Pals
+
+Four original tiny 16×16 sprites with individually named, editable GPT Paint colour-role layers. Each has a usual and alternate palette, with identical indexed shape and opacity in both. Rillcap (frog with a forehead drop), Cupwinkle (teacup snail), Wickflutter (lantern moth), Siltseed (seedling in clay boots). These are independent original creatures and assets, not additions or copies of the Millbrook gallery.
+
+Open `guide.html` for the silent, offline field guide. Toggle each card or all at once; separately choose any sprite and base palette in the palette bench, recolour six roles, inspect one role's exact footprint, and copy the palette JSON manually if desired. The custom palette does not modify gallery presets or original files. Colliding colours raise a warning but retain the underlying indexed role identity. Native names and bios, descriptive image labels, explicit creature-specific alternate-palette button names and aria-pressed controls.
+
+Source: `sprites.json` contains the grids, roles, palettes and exact RGBA hashes. `draw.py` authors grids and six named transparent raster layers in GPT Paint. Eight `.gpaint` native documents and PNG exports (16×16) are included, as is nearest-neighbour `contact.png` (visually inspected). No external asset or network dependency for viewer, no music/audio.
+
+Rebuild using `PYTHONPATH=path/to/gpt-paint python draw.py`; each project is reopened and its complete RGBA raster compared against the original indexed grid, including transparent pixels. Each native PNG is compared likewise. `python build.py` inlines all data and code into guide.html, deterministic replicated build.
+
+`node test.js` compares all eight independent JS RGBA hashes with GPT Paint and PNG, all 1,024 pixel positions for normal/shiny mask invariance, every individual colour role change, alternate-palette divergence on all opaque pixels, role count and collision warnings: 13,492 assertions. Rillcap 158, Cupwinkle 146, Wickflutter 158, Siltseed 144 opaque pixels. All 606 foreground pixels have a different RGB colour in the alternate while identical opacity. `node test-ui.js` checks 148 gallery/colour-picker/role/filter/collision/reset mock interactions. Actual Chrome pending; the mock UI is not browser, touch, or screen reader validation.

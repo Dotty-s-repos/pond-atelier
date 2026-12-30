@@ -1,0 +1,61 @@
+{
+  "voxels": 311,
+  "rays": 420,
+  "rayVoxelVisits": 1244,
+  "guesses": 128,
+  "distinguishingSamples": 82,
+  "perCard": [
+    {
+      "camera": "Front",
+      "shadowCandidates": [
+        "Front",
+        "Back"
+      ],
+      "sample": {
+        "row": 6,
+        "col": 10,
+        "material": "gold"
+      },
+      "oneSampleCandidates": 31
+    },
+    {
+      "camera": "Lantern side",
+      "shadowCandidates": [
+        "Lantern side",
+        "Unladen side"
+      ],
+      "sample": {
+        "row": 6,
+        "col": 2,
+        "material": "glass"
+      },
+      "oneSampleCandidates": 10
+    },
+    {
+      "camera": "Back",
+      "shadowCandidates": [
+        "Front",
+        "Back"
+      ],
+      "sample": {
+        "row": 4,
+        "col": 4,
+        "material": "bag"
+      },
+      "oneSampleCandidates": 31
+    },
+    {
+      "camera": "Unladen side",
+      "shadowCandidates": [
+        "Lantern side",
+        "Unladen side"
+      ],
+      "sample": {
+        "row": 1,
+        "col": 2,
+        "material": "eye"
+      },
+      "oneSampleCandidates": 10
+    }
+  ]
+}

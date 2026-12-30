@@ -1,0 +1,70 @@
+[
+  {
+    "title": "First report",
+    "story": "A snail brings Moss a note claiming the tea at Bench Seven is hot. Moss stamps the paper.",
+    "dialogue": "SNAIL: Bench Seven’s tea is hot!\nMOSS: Received.",
+    "alt": "A snail with a golden shell visits a frog clerk. One cream slip marked HOT bears a green RECEIVED stamp.",
+    "file": "panel-1.png",
+    "project": "panel-1.gpaint",
+    "layers": [
+      "Background",
+      "Post office wall and window",
+      "Timber desk",
+      "Characters",
+      "Paperwork and tools",
+      "Spot details"
+    ],
+    "rgba": "23b4f4ad75dc07fc1a740182a72a29c30b5b0189224786a6d4f8b46ce728cd49"
+  },
+  {
+    "title": "Second report",
+    "story": "A second slip reports the opposite. The stamp is just as green.",
+    "dialogue": "MOSS: Well, now I have two stamped reports and only one cup of tea.",
+    "alt": "Moss looks puzzled at two cream cards on the desk, HOT and COLD, both stamped RECEIVED.",
+    "file": "panel-2.png",
+    "project": "panel-2.gpaint",
+    "layers": [
+      "Background",
+      "Post office wall and window",
+      "Timber desk",
+      "Characters",
+      "Paperwork and tools",
+      "Spot details"
+    ],
+    "rgba": "21b5a1a9ecef56967ebad222ef4addde807777e48f21662b62f5efe808ab6951"
+  },
+  {
+    "title": "The extra instrument",
+    "story": "The snail returns carrying the actual cup. The thermometer settles halfway up.",
+    "dialogue": "SNAIL: I thought we might try inspecting the tea.\nMOSS: Ah. Warm.",
+    "alt": "The frog looks surprised; a cup of tea and a thermometer sit between the two characters. The thermometer is marked WARM.",
+    "file": "panel-3.png",
+    "project": "panel-3.gpaint",
+    "layers": [
+      "Background",
+      "Post office wall and window",
+      "Timber desk",
+      "Characters",
+      "Paperwork and tools",
+      "Spot details"
+    ],
+    "rgba": "76787e3fa1aff0a8ab0a1f050ff710408fd3b77ebdb3237014caf163246d34bb"
+  },
+  {
+    "title": "New filing policy",
+    "story": "Moss writes a fresh note and stamps that one, too.",
+    "dialogue": "MOSS: My stamp is very good at receiving paper.\nSNAIL: And terrible at brewing tea.",
+    "alt": "Both friends smile beside a fresh WARM report and a mug. The stamp sits on the desk.",
+    "file": "panel-4.png",
+    "project": "panel-4.gpaint",
+    "layers": [
+      "Background",
+      "Post office wall and window",
+      "Timber desk",
+      "Characters",
+      "Paperwork and tools",
+      "Spot details"
+    ],
+    "rgba": "0327091c959d167c1665039c54f4ade45bcf190ea007d5c190c3ed30695f3780"
+  }
+]

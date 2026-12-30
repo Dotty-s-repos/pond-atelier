@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pocket Snow</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#192a38;color:#efe8d7;line-height:1.55}
+*{box-sizing:border-box} body{max-width:780px;margin:0 auto;padding:24px 16px 44px} h1{color:#f3d5a1;font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.4rem);line-height:1;margin:.3em 0}
+header small{color:#b8cbc9;letter-spacing:.15em;text-transform:uppercase} p{margin:.6em 0} .intro{max-width:55ch;color:#c4d1ce}
+.card{background:#253647;border:1px solid #687d7f;border-radius:18px;padding:clamp(10px,3vw,22px);margin:20px 0}
+.stage{aspect-ratio:420/328;position:relative;overflow:hidden;background:#202c3e;border:1px solid #a99277;border-radius:8px;max-width:630px;margin:auto}
+.stage img,.stage svg{display:block;position:absolute;width:100%;height:100%;inset:0;image-rendering:pixelated}
+[hidden]{display:none!important}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-weight:650;min-height:46px;padding:8px 15px;color:#eaf0dc;background:#3e5d62;border:1px solid #93ada5;border-radius:8px;cursor:pointer}
+button:first-child{color:#273b42;background:#e2c28a;border-color:#ffe3ae}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffe5a6;outline-offset:3px}
+.scrub{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:9px;margin:8px 0}.scrub input{min-width:0;width:100%;accent-color:#dfba84}.track{font-variant-numeric:tabular-nums;min-width:5.8em;text-align:right;color:#e2d1ac}
+.mode{display:inline-flex;align-items:center;gap:9px;min-height:44px}.mode input{width:20px;height:20px;accent-color:#e4c18a}
+#state{min-height:1.6em;color:#b8d3cd} footer{font-size:.93rem;color:#b8cbc9} a{color:#ffe0a4} .downloads{display:flex;flex-wrap:wrap;gap:16px} @media(max-width:370px){body{padding:16px 10px}.scrub{grid-template-columns:1fr auto}.scrub label{grid-column:1/-1} button{flex:1 1 100px}}
+</style></head><body><header><small>A quiet winter postcard</small><h1>Pocket Snow</h1><p class="intro">The frog keeps one tiny winter on the desk. Outside, the moon is rising; inside, the lantern is already on.</p></header>
+<main class="card">
+<div class="stage" role="img" aria-label="A raspberry-scarfed green frog in a snow globe beside fir trees and a brass lantern, on a warm desk by a moonlit window.">
+<img id="still" alt="" src="@@STILL@@">
+<svg id="moving" viewBox="0 0 420 328" aria-hidden="true" hidden xmlns="http://www.w3.org/2000/svg"><image width="420" height="328" href="@@BASE@@"/>@@FLAKES@@<image width="420" height="328" href="@@GLASS@@"/></svg>
+</div>
+<div class="controls"><button id="shake" type="button">Shake the globe</button><button id="pause" type="button" disabled>Resume</button><button id="reset" type="button">Return to stillness</button></div>
+<div class="scrub"><label for="seek">Snow frame</label><input id="seek" type="range" value="0" min="0" max="144" step="1"><span class="track" id="frame-number">Still</span></div>
+<label class="mode"><input id="reduce" type="checkbox">Reduced motion (still frames only)</label>
+<p id="state" role="status" aria-live="polite">The globe is still.</p>
+<noscript><p>The original still is visible. JavaScript enables the snow controls.</p></noscript>
+</main><footer><p>27 pixel snowflakes. Six seconds of stylized motion, no sound and no autoplay. Editable art has 12 layers.</p><div class="downloads"><a download="pocket-snow.png" href="@@STILL@@">Download postcard PNG</a><a download="pocket-snow.gpaint" href="@@NATIVE@@">Download editable GPT Paint project</a></div></footer>
+<script>const snow=@@DATA@@;</script><script>@@MOTION@@</script><script>@@UI@@</script></body></html>

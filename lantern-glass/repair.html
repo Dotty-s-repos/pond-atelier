@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Window That Could Be Repaired Two Ways</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#dce9e1;color:#233c38;font:1rem/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:1rem}h1{font:clamp(2rem,6vw,3.4rem)/1.08 Georgia,serif;margin:.3em 0}header{padding:1rem 0}small{text-transform:uppercase;letter-spacing:.12em}.card{background:#fffaf0;border:2px solid #9ab5a6;border-radius:12px;padding:1rem;margin-bottom:1rem}h2{font-size:1.3rem;margin:.2em 0 .7em}button,textarea,input{font:inherit;background:white;color:#233c38;border:2px solid #598479;border-radius:6px;padding:.55rem;min-height:44px}button:disabled{opacity:.5}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #a04c16;outline-offset:3px}button[aria-pressed=true]{background:#ceeaca}.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}textarea{display:block;max-width:100%;font-family:monospace;letter-spacing:.15em}#slider{width:100%;accent-color:#278075;border:none;padding:0}.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.plate{background:#273d38;border:5px solid #a7804c;padding:.4rem;border-radius:8px}table{width:100%;border-collapse:separate;border-spacing:2px;color:white;table-layout:fixed}th{font-size:.8rem;font-weight:normal}td{text-align:center;height:clamp(22px,5vw,39px);border-radius:3px;font-weight:700;font-size:.82em}td.clear{background:#e9ece1;color:#233c38}td.amber{background:#e8b45c;color:#233c38}td.teal{background:#207b76;color:#fff}td.changed{box-shadow:inset 0 0 0 3px #773dac;outline:1px solid #fff}h3{margin:.5em 0}.status{background:#e2eee1;border-left:5px solid #397b67;padding:.7rem;border-radius:4px}.numbers{display:flex;gap:2rem;flex-wrap:wrap}.numbers strong{font-size:2rem;display:block}.reasons{overflow-wrap:anywhere}.reasons li{margin:.35em 0}a{color:#1b6154}p{margin:.6em 0}
+</style>
+<main><header><small>Lantern bench / restoration study</small><h1>The window that could be repaired two ways</h1><p>Some broken patterns have just one smallest repair. Others can be fixed equally well in hundreds of different ways.</p></header>
+<section class="card"><h2>Choose a source</h2><div class="row"><button id="p0">Whole window</button><button id="p1">Two chips</button><button id="p2">Split panes</button><button id="p3">Half and half</button></div>
+<form id="form"><label for="draft">Custom 7×7 window (C clear, A amber, T teal)</label><textarea id="draft" rows="7" cols="10" spellcheck="false" autocomplete="off"></textarea><div class="row"><button type="submit">Compare draft</button><button id="restore" type="button">Restore current source</button></div></form><p id="note" role="status"></p></section>
+<section class="card"><h2 id="case"></h2><div class="numbers"><div>Minimum changed panes<strong id="minimum"></strong></div><div>Distinct minimum repairs<strong id="count"></strong></div></div><p id="explain" class="status"></p><div class="boards"><div><h3>Source window</h3><div class="plate" id="source"></div></div><div><h3>Proposed repair</h3><div class="plate" id="target"></div></div></div><p id="changes"></p><label for="slider" id="rank"></label><input id="slider" type="range" min="1" max="1" step="1" value="1"><div class="row"><button id="prev">Previous repair</button><button id="next">Next repair</button></div><p>Outlined cells change. C, A and T identify colors without depending on the fills.</p>
+<details><summary>Why these ten groups?</summary><ol id="reasons" class="reasons"></ol></details></section>
+<section class="card"><h2>Why majority wins</h2><p>Each symmetry group must finish all one color. Keep the most frequent color and change the others. If two colors occur equally often and are the most common, either fixes the same number of cells. Multiply the number of tied choices over the groups to find all minimum repairs.</p><p>Independent enumeration checked all 59,049 symmetric outputs against 36 example windows.</p><p><a href="bench.html">Return to Glass at the Lantern Bench</a></p></section></main>
+<script>'use strict';
+const Lantern=(()=>{
+ const modes=['single','mirror','quarter','eight'],colors=['clear','amber','teal'];
+ const coord=(n,i)=>[Math.floor(i/n),i%n], index=(n,r,c)=>r*n+c;
+ function orbit(n,i,mode){
+   if(!Number.isInteger(n)||n<1||!Number.isInteger(i)||i<0||i>=n*n||!modes.includes(mode))throw Error('invalid orbit');
+   let [r,c]=coord(n,i), points=[[r,c]];
+   if(mode==='mirror')points.push([r,n-1-c]);
+   if(mode==='quarter'||mode==='eight'){
+     for(let k=0;k<3;k++){[r,c]=[c,n-1-r];points.push([r,c])}
+     if(mode==='eight')points.push(...points.map(([a,b])=>[a,n-1-b]));
+   }
+   return [...new Set(points.map(([r,c])=>index(n,r,c)))].sort((a,b)=>a-b);
+ }
+ function classes(n,mode){const unseen=new Set(Array.from({length:n*n},(_,i)=>i)),out=[];
+   while(unseen.size){const o=orbit(n,unseen.values().next().value,mode);out.push(o);o.forEach(i=>unseen.delete(i))}
+   return out;
+ }
+ function paint(board,n,i,mode,color){
+   if(![0,1,2].includes(color)||board.length!==n*n)throw Error('invalid board or color');
+   const targets=orbit(n,i,mode),changed=targets.filter(j=>board[j]!==color),next=board.slice();
+   changed.forEach(j=>next[j]=color);
+   return {next,targets,changed};
+ }
+ function symmetry(board,n,mode){return classes(n,mode).every(o=>o.every(i=>board[i]===board[o[0]]))}
+ function counts(board){const a=[0,0,0];for(const v of board)a[v]++;return a}
+ function journal(n){
+   let board=Array(n*n).fill(0),past=[],future=[];
+   const commit=next=>{if(board.every((v,i)=>v===next[i]))return false;past.push(board);board=next.slice();future=[];return true};
+   return {
+     get board(){return board.slice()},get undos(){return past.length},get redos(){return future.length},
+     paint(i,mode,color){const result=paint(board,n,i,mode,color);commit(result.next);return result},
+     clear(){return commit(Array(n*n).fill(0))},
+     undo(){if(!past.length)return false;future.push(board);board=past.pop();return true},
+     redo(){if(!future.length)return false;past.push(board);board=future.pop();return true}
+   }
+ }
+ return {modes,colors,coord,index,orbit,classes,paint,symmetry,counts,journal};
+})();
+if(typeof module!=='undefined')module.exports=Lantern;
+</script><script>'use strict';
+const Repair=(()=>{
+ const L=typeof module!=='undefined'?require('./model.js'):Lantern;
+ const symbols='CAT',groups=L.classes(7,'eight');
+ const valid=b=>Array.isArray(b)&&b.length===49&&b.every(x=>[0,1,2].includes(x));
+ const decode=s=>{const a=s.toUpperCase().replace(/\s/g,'');if(!/^[CAT]{49}$/.test(a))throw Error('Expected 49 C/A/T letters.');return [...a].map(x=>symbols.indexOf(x))};
+ const encode=b=>b.map(x=>symbols[x]).join('');
+ function solve(b){
+  if(!valid(b))throw Error('Invalid window');
+  const choices=groups.map(cells=>{
+   const counts=[0,0,0];cells.forEach(i=>counts[b[i]]++);
+   const max=Math.max(...counts),allowed=counts.map((x,i)=>x===max?i:-1).filter(x=>x>=0);
+   return {cells,counts,allowed,cost:cells.length-max};
+  });
+  return {choices,minimum:choices.reduce((sum,o)=>sum+o.cost,0),count:choices.reduce((num,o)=>num*o.allowed.length,1)};
+ }
+ function solution(b,r=solve(b),rank=0){
+  if(!Number.isInteger(rank)||rank<0||rank>=r.count)throw Error('Invalid repair index');
+  const next=b.slice(),picked=[];
+  for(const o of r.choices){const c=o.allowed[rank%o.allowed.length];rank=Math.floor(rank/o.allowed.length);picked.push(c);o.cells.forEach(i=>next[i]=c)}
+  return {next,picked,changed:next.map((c,i)=>c!==b[i]?i:-1).filter(x=>x>=0)};
+ }
+ return {decode,encode,solve,solution};
+})();
+if(typeof module!=='undefined')module.exports=Repair;
+</script><script>const PRESETS=[
+  {
+    "name": "Whole window",
+    "board": "ATTCTTATCAAACTTACTCATCATATACTACTCATTCAAACTATTCTTA",
+    "minimum": 0,
+    "count": 1
+  },
+  {
+    "name": "Two chips",
+    "board": "ATCCTTATCAAACTTACTCATCATATACTACTCATTCAATCTATTCTTA",
+    "minimum": 2,
+    "count": 1
+  },
+  {
+    "name": "Split panes",
+    "board": "ATTCTTATCAAACTTACCCATCACAAACTACACATTCAAACTATTCTTA",
+    "minimum": 2,
+    "count": 2
+  },
+  {
+    "name": "Half and half",
+    "board": "AAAAAAAAAAAAAAAAAAAAAAAAATTTTTTTTTTTTTTTTTTTTTTTT",
+    "minimum": 24,
+    "count": 512
+  }
+]
+;</script><script>'use strict';
+const $=id=>document.getElementById(id),letters='ABCDEFG',labels='CAT';
+const nm=i=>letters[i%7]+(Math.floor(i/7)+1),formatted=b=>Repair.encode(b).match(/.{7}/g).join('\n');
+let b,r,rank=0,title='',presetIndex=-1;
+function grid(board,changes,caption){
+ let s='<table aria-label="'+caption+'"><thead><tr><th></th>'+[...letters].map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>';
+ for(let y=0;y<7;y++){
+  s+='<tr><th scope="row">'+(y+1)+'</th>';
+  for(let x=0;x<7;x++){
+   const i=y*7+x,changed=changes.includes(i);
+   s+='<td class="'+Lantern.colors[board[i]]+(changed?' changed':'')+'" aria-label="'+nm(i)+', '+Lantern.colors[board[i]]+(changed?', changed':'')+'">'+labels[board[i]]+'</td>';
+  }
+  s+='</tr>';
+ }
+ return s+'</tbody></table>';
+}
+function render(){
+ const p=Repair.solution(b,r,rank);
+ $('case').textContent=title;$('minimum').textContent=r.minimum;$('count').textContent=r.count;
+ $('explain').textContent=r.minimum===0?'The source already has eight-way symmetry.':r.count===1?'There is exactly one minimum repair.':r.count+' different finished windows tie for the minimum.';
+ $('source').innerHTML=grid(b,p.changed,'Original window, outlined cells change');
+ $('target').innerHTML=grid(p.next,p.changed,'Proposed symmetric repair, outlined cells change');
+ $('changes').textContent=p.changed.length?'Changes: '+p.changed.map(i=>nm(i)+' '+labels[b[i]]+' → '+labels[p.next[i]]).join('; ')+'.':'No panes change.';
+ $('rank').textContent='Repair '+(rank+1)+' of '+r.count;
+ $('slider').max=r.count;$('slider').value=rank+1;$('slider').disabled=r.count===1;
+ $('prev').disabled=rank===0;$('next').disabled=rank===r.count-1;
+ $('reasons').innerHTML=r.choices.map((o,i)=>'<li>'+o.cells.map(nm).join(', ')+' · source C/A/T '+o.counts.join('/')+' · '+o.cost+' change(s); '+o.allowed.map(x=>labels[x]).join(' or ')+' allowed; selected '+labels[p.picked[i]]+'.</li>').join('');
+ for(let i=0;i<4;i++)$('p'+i).setAttribute('aria-pressed',String(presetIndex===i));
+}
+function set(board,label,i=-1){
+ b=board;r=Repair.solve(b);rank=0;title=label;presetIndex=i;$('draft').value=formatted(b);$('note').textContent='Now comparing '+title+'.';render();
+}
+for(let i=0;i<4;i++)$('p'+i).addEventListener('click',()=>set(Repair.decode(PRESETS[i].board),PRESETS[i].name,i));
+$('form').addEventListener('submit',e=>{e.preventDefault();let next;try{next=Repair.decode($('draft').value)}catch(_){$('note').textContent='Enter exactly 49 C/A/T letters (spaces and newlines allowed). Current comparison retained.';return}set(next,'Custom window')});
+$('restore').addEventListener('click',()=>{$('draft').value=formatted(b);$('note').textContent='Draft restored; current repair unchanged.'});
+$('slider').addEventListener('input',()=>{rank=Math.max(0,Math.min(r.count-1,Math.round(Number($('slider').value))-1));render()});
+$('prev').addEventListener('click',()=>{if(rank>0)rank--;render();if($('prev').disabled&&!$('next').disabled)$('next').focus()});
+$('next').addEventListener('click',()=>{if(rank<r.count-1)rank++;render();if($('next').disabled&&!$('prev').disabled)$('prev').focus()});
+set(Repair.decode(PRESETS[2].board),PRESETS[2].name,2);
+</script></html>

@@ -1,0 +1,50 @@
+{
+  "title": "The Unsent Postcard",
+  "start": "counter",
+  "scenes": {
+    "counter": {
+      "heading": "The last collection",
+      "art": "counter.png",
+      "alt": "A blue winter post-office window above a walnut counter. A cream postcard has a green frog stamp and an empty picture frame; a red pencil rests alongside.",
+      "body": [
+        "At six, the clerk turned the sign in the window and started counting the stamps. Pip, a frog in a scarf entirely too long for him, was the only customer left.",
+        "A postcard had arrived from his sister, who lived on the other side of the hills. It had his name on one side and a perfectly empty picture frame on the other. In the margin she had written: Draw me the view from where you are.",
+        "Through the window there was snow. Beyond the snow there was more snow. Pip had not seen the pond since November."
+      ],
+      "choices": [
+        {
+          "label": "Draw the view as it is",
+          "to": "winter"
+        },
+        {
+          "label": "Draw the pond as he remembers it",
+          "to": "summer"
+        }
+      ]
+    },
+    "winter": {
+      "heading": "Six o'clock in blue",
+      "art": "winter.png",
+      "alt": "The postcard frame contains a blue snowy scene, small warm window and dark fir.",
+      "body": [
+        "Pip drew the window opposite, including its little yellow square of light. The pencil slipped halfway down the roof, so he made the mistake into a trail of snow.",
+        "He drew the empty bench and almost left himself out, but added a tiny green frog beside the bench, just large enough to be noticed.",
+        "The clerk took the card just as the mailbag opened. Three weeks later a reply arrived. His sister had drawn the same picture from the other side of the window.",
+        "There was a frog on either side of the glass now. Between them, in two different hands, was the yellow light."
+      ],
+      "choices": []
+    },
+    "summer": {
+      "heading": "Six o'clock in green",
+      "art": "summer.png",
+      "alt": "The postcard frame contains a green summer pond with lilypads, a yellow flower and pink sunset.",
+      "body": [
+        "Pip drew the pond with the lily pad that always drifted toward the steps. He put the moon where the afternoon sun ought to have been, because he had never got the hang of drawing circles.",
+        "Under the picture he wrote: This is where I am, but not today.",
+        "Three weeks later a reply arrived. His sister had added two little paper boats to the pond and written the date of the spring ferry along the shore.",
+        "Pip set the card against the window. It did not make the snow outside melt, but it gave him a day to count toward."
+      ],
+      "choices": []
+    }
+  }
+}

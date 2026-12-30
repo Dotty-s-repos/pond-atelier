@@ -1,0 +1,40 @@
+{
+  "practice": {
+    "min": 5,
+    "ways": 1,
+    "route": [
+      "E",
+      "E",
+      "W",
+      "N",
+      "W"
+    ],
+    "states": 31,
+    "dead": 0,
+    "actions": 102
+  },
+  "main": {
+    "min": 15,
+    "ways": 1,
+    "route": [
+      "E",
+      "Wait",
+      "W",
+      "W",
+      "S",
+      "S",
+      "S",
+      "E",
+      "N",
+      "N",
+      "N",
+      "E",
+      "E",
+      "E",
+      "E"
+    ],
+    "states": 82,
+    "dead": 0,
+    "actions": 278
+  }
+}

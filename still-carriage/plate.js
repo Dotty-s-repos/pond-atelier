@@ -1,0 +1,4 @@
+"use strict";
+const c=require('./model.js'),fs=require('fs'),imgs=Object.fromEntries(['sea','carriage','pole','window'].map(n=>[n,'data:image/png;base64,'+fs.readFileSync(n+'.png').toString('base64')]));
+let a=['ground','match','fast'].map((m,i)=>'<g transform="translate('+(i*480)+',24)" clip-path="url(#panel)">'+c.scene(c.calc(48,m),imgs).replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'').replace('id="water"','id="water'+i+'"').replace('url(#water)','url(#water'+i+')')+'</g>').join("");
+fs.writeFileSync('plate.svg','<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="294" viewBox="0 0 1440 294"><defs><clipPath id="panel"><rect width="480" height="270"/></clipPath></defs><rect width="1440" height="294" fill="#f1e4cb"/>'+['Ground at 12 s','Matching at 12 s','Overtaking at 12 s'].map((m,i)=>'<text x="'+(i*480+10)+'" y="18" font-size="15">'+m+'</text>').join('')+a.replaceAll(' href=',' xlink:href=')+'</svg>\n')

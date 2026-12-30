@@ -1,0 +1,67 @@
+[
+  {
+    "name": "sea",
+    "png": "sea.png",
+    "project": "sea.gpaint",
+    "size": [
+      480,
+      270
+    ],
+    "layers": [
+      "Background",
+      "Overcast peach sky",
+      "Distant headland and lamp town",
+      "Tidal water",
+      "Rails on the causeway"
+    ],
+    "rgba": "b8beaba39a168c3dfdc236ca559a1410c099f1035fd3ab283b166d03d1eeba12"
+  },
+  {
+    "name": "carriage",
+    "png": "carriage.png",
+    "project": "carriage.gpaint",
+    "size": [
+      188,
+      89
+    ],
+    "layers": [
+      "Background",
+      "Tram chassis and wheels",
+      "Crimson carriage",
+      "Lit windows and doors",
+      "Pantograph"
+    ],
+    "rgba": "c56a548b5dfa2dcbb7ea02f69290ed651d8f8959a50d770cf00917df469e7d3d"
+  },
+  {
+    "name": "pole",
+    "png": "pole.png",
+    "project": "pole.gpaint",
+    "size": [
+      36,
+      200
+    ],
+    "layers": [
+      "Background",
+      "Trackside signal and base",
+      "Water reflection"
+    ],
+    "rgba": "8edecdc474283962af7a4464daa95f5872735dc20a6e7bf10b6f2e1944b4dd7f"
+  },
+  {
+    "name": "window",
+    "png": "window.png",
+    "project": "window.gpaint",
+    "size": [
+      480,
+      270
+    ],
+    "layers": [
+      "Background",
+      "Dark cedar frame and mullion",
+      "Table and pocket ticket",
+      "Cup"
+    ],
+    "rgba": "22f0448fa35bd94b50cd355adef4db892390cc1777c54a7719b8e115ec418b7f"
+  }
+]

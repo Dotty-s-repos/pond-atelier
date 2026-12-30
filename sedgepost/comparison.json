@@ -1,0 +1,47 @@
+{
+  "awning-awning": {
+    "onlyA": 0,
+    "onlyB": 0,
+    "shared": 49857
+  },
+  "awning-ferry": {
+    "onlyA": 20960,
+    "onlyB": 11363,
+    "shared": 28897
+  },
+  "awning-beacon": {
+    "onlyA": 13672,
+    "onlyB": 1630,
+    "shared": 36185
+  },
+  "ferry-awning": {
+    "onlyA": 11363,
+    "onlyB": 20960,
+    "shared": 28897
+  },
+  "ferry-ferry": {
+    "onlyA": 0,
+    "onlyB": 0,
+    "shared": 40260
+  },
+  "ferry-beacon": {
+    "onlyA": 12147,
+    "onlyB": 9702,
+    "shared": 28113
+  },
+  "beacon-awning": {
+    "onlyA": 1630,
+    "onlyB": 13672,
+    "shared": 36185
+  },
+  "beacon-ferry": {
+    "onlyA": 9702,
+    "onlyB": 12147,
+    "shared": 28113
+  },
+  "beacon-beacon": {
+    "onlyA": 0,
+    "onlyB": 0,
+    "shared": 37815
+  }
+}

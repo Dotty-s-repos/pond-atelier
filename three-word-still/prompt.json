@@ -1,0 +1,35 @@
+{
+  "pool": [
+    "acorn",
+    "bell",
+    "bridge",
+    "button",
+    "candle",
+    "cup",
+    "feather",
+    "fern",
+    "flag",
+    "flower",
+    "gate",
+    "glove",
+    "key",
+    "kite",
+    "ladder",
+    "leaf",
+    "mirror",
+    "pebble",
+    "ribbon",
+    "shell",
+    "spool",
+    "stair",
+    "teapot",
+    "umbrella"
+  ],
+  "seed": 202612270730,
+  "rule": "Draw three distinct entries with random.Random(seed).sample; no rerolls.",
+  "words": [
+    "candle",
+    "gate",
+    "flag"
+  ]
+}

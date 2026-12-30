@@ -1,0 +1,184 @@
+{
+  "roles": {
+    "o": "Outline",
+    "b": "Body",
+    "s": "Secondary",
+    "a": "Accent",
+    "l": "Light",
+    "e": "Eye / dark details"
+  },
+  "creatures": [
+    {
+      "id": "rillcap",
+      "name": "Rillcap",
+      "habitat": "Shallow steps beside the rain barrel",
+      "bio": "A tiny frog with a cap shaped like a ripple. It keeps one drop balanced on its forehead until someone remembers to water the plants.",
+      "normal": {
+        "o": "#273d46",
+        "b": "#7ab57c",
+        "s": "#a7ce96",
+        "a": "#e5b760",
+        "l": "#f5e6c1",
+        "e": "#21363f"
+      },
+      "shiny": {
+        "o": "#4a3858",
+        "b": "#a793ca",
+        "s": "#cfb9e4",
+        "a": "#61c5b3",
+        "l": "#fae7b9",
+        "e": "#382b50"
+      },
+      "grid": [
+        "................",
+        ".......oo.......",
+        "......oaao......",
+        "...ooooaaoooo...",
+        "..ossssaosssso..",
+        ".ossllsoosllsso.",
+        ".osssesbbsessso.",
+        "..ossssbbsssso..",
+        "..obssbbbbssbo..",
+        "..oabbebbebbao..",
+        "..obbbbeebbbbo..",
+        "..obbssssssbbo..",
+        "..obbssssssbbo..",
+        ".obbbbssssbbbbo.",
+        "..obboooooobbo..",
+        "...oo......oo..."
+      ],
+      "description": "Round frog with broad eyes and a balanced drop",
+      "normalRGBA": "72de01ab2ec3afbb1e24a241d6ef8c9242ca3b64574a6a8dfcb24405c176b312",
+      "shinyRGBA": "62716970929e4a37057b9c27e842a34ed05ee975f2cae811e6643d0218496d15"
+    },
+    {
+      "id": "cupwinkle",
+      "name": "Cupwinkle",
+      "habitat": "A dry teacup on a windowsill",
+      "bio": "Its spiral shell is shaped like a teacup with a handle. It walks around looking for exactly one leaf of mint, then promptly goes to sleep.",
+      "normal": {
+        "o": "#38414b",
+        "b": "#e4b16f",
+        "s": "#ab6d51",
+        "a": "#5c9c9b",
+        "l": "#f7e2bb",
+        "e": "#29363e"
+      },
+      "shiny": {
+        "o": "#2e4359",
+        "b": "#89b7d6",
+        "s": "#5878aa",
+        "a": "#e7b86b",
+        "l": "#f4e2b9",
+        "e": "#2b3f55"
+      },
+      "grid": [
+        "................",
+        "................",
+        ".............o..",
+        "...........ooeo.",
+        "...oooooo.oeobo.",
+        "..oaaaaaaoobobo.",
+        "..ollaaaaoobobo.",
+        ".osssssssaaobbo.",
+        ".osssaasssoabbo.",
+        ".ossaasassbaebo.",
+        ".ossaasasaabbeo.",
+        "..ossaassbbbbbo.",
+        ".obbsslsbbbbbbo.",
+        "..oobbbbbbbbbo..",
+        "....ooooooooo...",
+        "................"
+      ],
+      "description": "Snail with spiral teacup shell and two eye stalks",
+      "normalRGBA": "e66f97b2f82c5104841b329a35db59bdbca52c86bccac2a2c530e8def8d75c41",
+      "shinyRGBA": "9c22142b855ed7005ef3dbd62aa433be2d9069d46d13e1aba673b88e34e19266"
+    },
+    {
+      "id": "wickflutter",
+      "name": "Wickflutter",
+      "habitat": "Near the lamp in the potting shed",
+      "bio": "It folds its wings like paper lantern doors. When the lamp goes out, it carries a little spot of reflected light to the next shelf.",
+      "normal": {
+        "o": "#3c3d55",
+        "b": "#c8a882",
+        "s": "#85698d",
+        "a": "#efc16a",
+        "l": "#f7edd4",
+        "e": "#352e44"
+      },
+      "shiny": {
+        "o": "#263f56",
+        "b": "#80aca7",
+        "s": "#496f98",
+        "a": "#f0a5b5",
+        "l": "#fbe8b6",
+        "e": "#2b3a57"
+      },
+      "grid": [
+        ".....o....o.....",
+        "....obo..obo....",
+        "....oobooboo....",
+        "...osoobbooso...",
+        "..osssbbbbssso..",
+        ".ossssebbesssso.",
+        ".osaasbbbbsaaso.",
+        ".ossasbbbbsasso.",
+        ".ossbbbbbbbbsso.",
+        ".oslbbbllbbblso.",
+        "..oblbbbbbblbo..",
+        "..obbbbbbbbbbo..",
+        "..obbbbaabbbbo..",
+        "...obboooobbo...",
+        "....oo....oo....",
+        "................"
+      ],
+      "description": "Symmetrical lantern moth with antennae and patterned wings",
+      "normalRGBA": "96c560ef67f7dd9be1efeb285426e0b0dbf4637d2fc108a994b3f5566dcd98fa",
+      "shinyRGBA": "aa57d9af6169579e46194ed6d3148af5a2341b3f0d0631f1ef2ec4777c283651"
+    },
+    {
+      "id": "siltseed",
+      "name": "Siltseed",
+      "habitat": "At the edge of the smallest pond",
+      "bio": "A seedling with little clay boots. It waters itself by walking through puddles and keeps a shiny stone between its leaves.",
+      "normal": {
+        "o": "#39483e",
+        "b": "#8eaa68",
+        "s": "#b68a62",
+        "a": "#79c4bc",
+        "l": "#dce9af",
+        "e": "#334238"
+      },
+      "shiny": {
+        "o": "#4f364a",
+        "b": "#d6a0a2",
+        "s": "#9874ad",
+        "a": "#99cf9b",
+        "l": "#f6dabc",
+        "e": "#483146"
+      },
+      "grid": [
+        "................",
+        ".......oo.......",
+        "...ooooaaoooo...",
+        "..obbbbaabbbbo..",
+        "..obllbaabllbbo.",
+        "..obbbbbbbbbbbo.",
+        "..obbbbbbbbbbo..",
+        "...ooolbblooo...",
+        "...obbbbbbbbo...",
+        "...obbebbebbo...",
+        "...obbbbbbbbo...",
+        "...oabbeebbao...",
+        "...obssbbssbo...",
+        "...osssssssso...",
+        "....ossoosso....",
+        ".....oo..oo....."
+      ],
+      "description": "Round seed with two spreading leaves and stubby clay boots",
+      "normalRGBA": "c8a2f70da2cc8c6e0f048d4832200e44c0774be440643b3cb6c35adf6e087afd",
+      "shinyRGBA": "bd38577039d8340c91a9f6fd459f6143357adcc6004350894d76d2a1ad767107"
+    }
+  ]
+}

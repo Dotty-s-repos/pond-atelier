@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Turned Photograph · Wick</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e4;color:#163c3c;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px}h1{font:clamp(2rem,5vw,3.3rem)/1.1 Georgia,serif;margin:.25em 0}h2{font-size:1.25rem}h3{margin:.5em 0}header p{max-width:65ch}small{letter-spacing:.13em;font-weight:800;text-transform:uppercase}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.7fr);gap:18px;align-items:start}.paper{background:#fff;border:1px solid #b2c3b5;box-shadow:0 3px 9px #263a4320;border-radius:14px;padding:18px}.grid{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:2px;max-width:350px;margin:12px auto;padding:6px;border:1px dashed #a2b8aa;background:#f5f3e8}.square{display:grid;place-items:center;aspect-ratio:1;border-radius:2px}.sample{outline:2px solid #25232a;outline-offset:1px;color:#291d0c;font-size:1.15rem;font-weight:800}
+nav,.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}button{font:inherit;font-weight:700;padding:10px 8px;border:1px solid #81a99c;border-radius:9px;min-height:46px;cursor:pointer;color:#163c3c;background:#e7eee3}button[aria-pressed="true"]{background:#214e4d;color:#fff;border-color:#214e4d}button[aria-disabled="true"]{opacity:.68;cursor:default}button:focus-visible,summary:focus-visible{outline:3px solid #ac6619;outline-offset:3px}.check{background:#f7cf75;width:100%;margin:12px 0}.bar{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}#status,#clue{background:#e4eee5;padding:10px;border-radius:8px;min-height:3em}#status:empty{display:none}.reference{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.reference .paper{padding:10px}.reference .grid{gap:1px;padding:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.35 monospace;max-height:250px;overflow:auto}details{margin:10px 0}summary{cursor:pointer;font-weight:700}.note{font-size:.9rem}
+@media(max-width:750px){main{padding:14px}.layout{grid-template-columns:1fr}.reference{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{max-width:300px}.paper{padding:12px}}
+</style><main><header><small>Little lamp keepers · shadow desk</small><h1>The Turned Photograph</h1><p>The clerk photographs Wick from one of four level directions, then may turn the print over. Find <b>every</b> possible camera direction from the shadow. One material swatch will be uncovered to distinguish the remaining candidates. Compare the reference prints below. No guessing or timer.</p></header><div class="layout">
+<section class="paper" aria-labelledby="phase"><div class="bar"><strong id="card"></strong><span id="progress"></span></div><h2 id="phase"></h2><div id="board"></div><details><summary>Read the shadow rows</summary><p class="note">■ occupied, · empty. Rows count from the top; columns from the left.</p><pre id="rowtext"></pre></details><p id="clue"></p></section>
+<section class="paper" aria-label="Answer and navigation"><h2>Possible cameras</h2><p>Choose all directions that fit.</p><div class="choices"><button type="button" data-dir="0" aria-pressed="false">Front</button><button type="button" data-dir="1" aria-pressed="false">Lantern side</button><button type="button" data-dir="2" aria-pressed="false">Back</button><button type="button" data-dir="3" aria-pressed="false">Unladen side</button></div><button class="check" id="check" type="button">Check selection</button><p id="status" role="status" aria-live="polite"></p><nav aria-label="Card navigation"><button id="previous" type="button">← Previous</button><button id="next" type="button">Next →</button><button id="reset" type="button">Reset card</button></nav></section></div>
+<h2>Reference prints</h2><p>Each print is normalized to the same orientation as its reflected shadow. This deliberately removes left-versus-right information. Material labels are available without relying on colors.</p><section class="reference" aria-label="Four direction references">
+<div class="paper"><h3>Front</h3><div id="ref0"></div></div><div class="paper"><h3>Lantern side</h3><div id="ref1"></div></div><div class="paper"><h3>Back</h3><div id="ref2"></div></div><div class="paper"><h3>Unladen side</h3><div id="ref3"></div></div>
+</section></main><script>(function(root){
+'use strict';
+const key=(x,y,z)=>[x,y,z].join(',');
+const palette={moss:'#68ad78',leaf:'#8dcd82',shade:'#40865c',cream:'#f4e7b2',ink:'#263a43',eye:'#fff1d4',boot:'#314c56',coat:'#477e93',seam:'#5e9ca8',bag:'#a57148',brass:'#c79243',gold:'#ffd36d',glass:'#ffe9a2',base:'#3c635e',stone:'#6d8782'};
+const voxels=new Map();
+function put(x,y,z,c){voxels.set(key(x,y,z),{x,y,z,c})}
+function block(x0,x1,y0,y1,z0,z1,c){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++)put(x,y,z,c)}
+// Original sculpture: Wick, a tiny frog lamplighter, on a clipped stone plinth.
+for(let x=-5;x<=6;x++)for(let z=-4;z<=4;z++)if(Math.abs(x-.5)+Math.abs(z)<8)put(x,-1,z,'base');
+block(-4,5,0,0,-3,-3,'stone');block(-4,5,0,0,3,3,'stone');
+block(-2,-1,0,1,0,2,'boot');block(1,2,0,1,0,2,'boot');
+block(-2,2,2,4,-1,1,'coat');block(-1,1,3,4,2,2,'cream');
+block(-2,2,2,2,2,2,'seam');block(-3,-3,2,4,0,1,'moss');block(3,3,2,4,0,1,'moss');
+put(-3,2,2,'leaf');put(3,3,2,'leaf');block(-1,1,3,4,-2,-2,'bag');
+block(-1,1,4,4,-3,-3,'bag');put(0,4,-4,'brass');put(0,3,-3,'brass');
+block(-2,2,5,6,-1,2,'moss');block(-3,3,6,6,0,1,'leaf');block(-2,2,5,5,3,3,'cream');
+put(-1,5,3,'ink');put(0,5,3,'ink');put(1,5,3,'ink');put(-2,6,2,'leaf');put(2,6,2,'leaf');
+for(const x of [-3,1]){block(x,x+1,7,8,0,1,'leaf');block(x,x+1,7,8,2,2,'eye');put(x+1,7,2,'ink')}
+block(4,5,1,1,1,2,'brass');block(4,5,3,3,1,2,'brass');block(4,5,2,2,1,2,'glass');
+put(4,2,3,'brass');put(5,2,3,'gold');put(4,4,1,'brass');put(4,4,2,'brass');put(3,4,2,'brass');
+const dirs=[
+ {n:[1,0,0],c:[[1,0,0],[1,1,0],[1,1,1],[1,0,1]],shade:.83},
+ {n:[-1,0,0],c:[[0,0,1],[0,1,1],[0,1,0],[0,0,0]],shade:.66},
+ {n:[0,1,0],c:[[0,1,1],[1,1,1],[1,1,0],[0,1,0]],shade:1.1},
+ {n:[0,-1,0],c:[[0,0,0],[1,0,0],[1,0,1],[0,0,1]],shade:.53},
+ {n:[0,0,1],c:[[0,0,1],[1,0,1],[1,1,1],[0,1,1]],shade:.96},
+ {n:[0,0,-1],c:[[1,0,0],[0,0,0],[0,1,0],[1,1,0]],shade:.76}
+];
+const faces=[];
+for(const v of voxels.values())for(let i=0;i<dirs.length;i++){const d=dirs[i];if(!voxels.has(key(v.x+d.n[0],v.y+d.n[1],v.z+d.n[2])))faces.push({i,c:v.c,cell:[v.x,v.y,v.z],points:d.c.map(([x,y,z])=>[v.x+x,v.y+y,v.z+z])})}
+const mod=(a,b)=>(a%b+b)%b,clamp=(n,l,h)=>Math.max(l,Math.min(h,n));
+const base={az:30,el:15,zoom:100};
+function next(s,action){switch(action){
+case 'left':return {...s,az:mod(s.az-15,360)};
+case 'right':return {...s,az:mod(s.az+15,360)};
+case 'up':return {...s,el:clamp(s.el+15,0,60)};
+case 'down':return {...s,el:clamp(s.el-15,0,60)};
+case 'in':return {...s,zoom:clamp(s.zoom+10,70,150)};
+case 'out':return {...s,zoom:clamp(s.zoom-10,70,150)};
+case 'front':return {az:0,el:0,zoom:100};
+case 'back':return {az:180,el:0,zoom:100};
+case 'top':return {az:30,el:60,zoom:80};
+case 'reset':return {...base};
+default:return s}}
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function camera(s){
+ const a=s.az*Math.PI/180,e=s.el*Math.PI/180;
+ return {right:[Math.cos(a),0,-Math.sin(a)],up:[-Math.sin(e)*Math.sin(a),Math.cos(e),-Math.sin(e)*Math.cos(a)],toward:[Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e)]}
+}
+function tint(hex,m){return '#'+[1,3,5].map(i=>Math.min(255,Math.round(parseInt(hex.slice(i,i+2),16)*m)).toString(16).padStart(2,'0')).join('')}
+function projected(s){
+ const c=camera(s), scale=26*s.zoom/100;
+ const vec=p=>[p[0]-.75,p[1]-3.65,p[2]-.5];
+ const project=p=>[250+scale*dot(vec(p),c.right),250-scale*dot(vec(p),c.up)];
+ return faces.filter(f=>dot(dirs[f.i].n,c.toward)>1e-9).map(f=>({p:f.points.map(project),depth:f.points.reduce((a,p)=>a+dot(p,c.toward),0)/4,color:tint(palette[f.c],dirs[f.i].shade),face:f})).sort((a,b)=>a.depth-b.depth)
+}
+function render(s){return projected(s).map(f=>'<polygon points="'+f.p.map(p=>p.map(n=>n.toFixed(3)).join(',')).join(' ')+'" fill="'+f.color+'" stroke="'+f.color+'" stroke-width=".45" stroke-linejoin="round"/>').join('')}
+function direction(az){return ['front','front-right','right profile','back-right','back','back-left','left profile','front-left'][Math.floor(mod(az+22.5,360)/45)]}
+function describe(s){const d=direction(s.az);const details={front:'Round eyes, cream mouth and front of blue coat.','front-right':'The lantern and golden handle are visible on the near side.','right profile':'Lantern side, with the coat and pack behind.', 'back-right':'The brown backpack and lantern.','back':'The back of the blue coat and small brown backpack.','back-left':'Backpack from the opposite side.','left profile':'The unladen hand and the backpack.','front-left':'Wick’s cheek and coat front.'};return d+' · azimuth '+s.az+'° · elevation '+s.el+'° · zoom '+s.zoom+'%. '+details[d]}
+const keyboard={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down','+':'in','=':'in','-':'out',Home:'reset'};
+function keyAction(event){return event.ctrlKey||event.metaKey||event.altKey||event.isComposing?null:keyboard[event.key]||null}
+const api={voxels,faces,dirs,base,next,camera,dot,projected,render,describe,keyAction};if(typeof module!=='undefined')module.exports=api;else root.Wick=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script><script>(function(root){
+'use strict';
+const W=typeof module!=='undefined'?require('./orbit'):root.Wick;
+const directions=['Front','Lantern side','Back','Unladen side'];
+// Each view is cardinal and level. Screen right coordinates and camera depth are
+// exact integers (voxel centers), not sampled SVG pixels.
+const axes=[([x,y,z])=>[x,y,z],([x,y,z])=>[-z,y,x],([x,y,z])=>[-x,y,-z],([x,y,z])=>[z,y,-x]];
+const material={moss:'moss green',leaf:'leaf green',shade:'dark green',cream:'cream',ink:'ink',eye:'ivory',boot:'dark boot',coat:'blue coat',seam:'blue trim',bag:'brown backpack',brass:'brass',gold:'yellow lamp',glass:'pale lamp',base:'dark plinth',stone:'stone'};
+const colors={moss:'#68ad78',leaf:'#8dcd82',shade:'#40865c',cream:'#f4e7b2',ink:'#263a43',eye:'#fff1d4',boot:'#314c56',coat:'#477e93',seam:'#5e9ca8',bag:'#a57148',brass:'#c79243',gold:'#ffd36d',glass:'#ffe9a2',base:'#3c635e',stone:'#6d8782'};
+function project(dir){
+ const map=new Map(),cells=[];
+ for(const v of W.voxels.values()){
+  const [u,y,d]=axes[dir]([v.x,v.y,v.z]);cells.push([u,y,d,v.c]);
+  const k=u+','+y;if(!map.has(k)||map.get(k).d<d)map.set(k,{d,c:v.c})
+ }
+ const min=Math.min(...cells.map(v=>v[0])),max=Math.max(...cells.map(v=>v[0])),low=Math.min(...cells.map(v=>v[1])),high=Math.max(...cells.map(v=>v[1]));
+ const grid=Array.from({length:high-low+1},(_,r)=>Array.from({length:max-min+1},(_,c)=>map.get((min+c)+','+(high-r))?.c||null));
+ const pattern=g=>g.map(r=>r.map(v=>v?'#':'.').join('')).join('/');
+ const reflected=grid.map(r=>[...r].reverse());
+ // The clerk is allowed to turn the paper over. Use one deterministic,
+ // reflection-normalized orientation, retaining the material at each cell.
+ const flipped=pattern(reflected)<pattern(grid);
+ const normalized=flipped?reflected:grid;
+ return {dir,grid,normalized,flipped,signature:pattern(normalized),width:max-min+1,height:high-low+1}
+}
+const views=directions.map((_,i)=>project(i));
+function possible(signature,clues=[]){return views.filter(v=>v.signature===signature&&clues.every(q=>v.normalized[q.row]?.[q.col]===q.material)).map(v=>v.dir)}
+function clueOptions(dir){
+ const v=views[dir],prior=possible(v.signature);
+ return v.normalized.flatMap((r,row)=>r.flatMap((m,col)=>m?[{row,col,material:m}]:[])).filter(q=>possible(v.signature,[q]).length===1&&prior.length>1)
+}
+function chooseClue(dir){const c=clueOptions(dir);const priority=['bag','glass','gold','eye','cream','coat','brass','ink','seam','moss','leaf','boot','base','stone'];return c.sort((a,b)=>priority.indexOf(a.material)-priority.indexOf(b.material)||a.row-b.row||a.col-b.col)[0]}
+const cards=views.map(v=>({dir:v.dir,signature:v.signature,grid:v.normalized.map(r=>r.map(x=>!!x)),clue:chooseClue(v.dir)}));
+function maskSet(bits){return directions.map((_,i)=>i).filter(i=>bits&(1<<i))}
+function expected(card,withClue){return possible(card.signature,withClue?[card.clue]:[])}
+function matches(card,withClue,bits){const a=expected(card,withClue),b=maskSet(bits);return a.length===b.length&&a.every((x,i)=>x===b[i])}
+const api={directions,material,colors,axes,project,views,possible,clueOptions,chooseClue,cards,maskSet,expected,matches};if(typeof module!=='undefined')module.exports=api;else root.Shadow=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script><script>(function(){
+'use strict';
+const G=Shadow,el=id=>document.getElementById(id),buttons=Array.from(document.querySelectorAll('[data-dir]')),status=el('status');
+let index=0;const progress=G.cards.map(()=>({stage:0,bits:0}));
+const s=()=>progress[index],card=()=>G.cards[index];
+function mkGrid(grid,clue=null,material=false){return '<div class="grid" style="--cols:'+grid[0].length+'" aria-hidden="true">'+grid.flatMap((r,y)=>r.map((m,x)=>{
+ const sample=clue&&clue.row===y&&clue.col===x,fill=sample?G.colors[clue.material]:m?(material?G.colors[m]:'#1c4a49'):'#f5f3e8';
+ return '<span class="square'+(sample?' sample':'')+'" style="background:'+fill+'">'+(sample?'•':'')+'</span>'
+})).join('')+'</div>'}
+function rows(grid){return grid.map((r,i)=>'Row '+(i+1)+': '+r.map(v=>v?'■':'·').join('')+' — occupied columns '+(r.map((v,j)=>v?j+1:null).filter(Boolean).join(', ')||'none')).join('\n')}
+function materialRows(grid){return grid.map((r,i)=>'Row '+(i+1)+': '+r.map((v,j)=>v?(j+1)+' '+G.material[v]:null).filter(Boolean).join('; ')).join('\n')}
+function draw(){
+ const c=card(),p=s(),clue=p.stage>0?c.clue:null;
+ el('card').textContent='Card '+(index+1)+' / '+G.cards.length;
+ el('phase').textContent=p.stage===0?'1 · Match the shadow':p.stage===1?'2 · Match the material swatch':'Solved · '+G.directions[c.dir];
+ el('board').innerHTML=mkGrid(c.grid,clue);
+ el('rowtext').textContent=rows(c.grid);
+ el('clue').textContent=clue?'Swatch: row '+(clue.row+1)+', column '+(clue.col+1)+' is '+G.material[clue.material]+'.':'The material is covered. Select every direction still possible.';
+ buttons.forEach((b,i)=>{b.setAttribute('aria-pressed',String(Boolean(p.bits&(1<<i))));b.setAttribute('aria-disabled',String(p.stage===2))});
+ el('check').setAttribute('aria-disabled',String(p.stage===2));
+ el('progress').textContent=progress.filter(x=>x.stage===2).length+' / '+progress.length+' cards solved';
+}
+function message(t){status.textContent=t}
+function check(){
+ const p=s();if(p.stage===2){message('This card is already solved. Try another card or reset.');return}
+ if(!G.matches(card(),p.stage===1,p.bits)){message('Not quite. Select every matching direction, and no others.');return}
+ if(p.stage===0){p.stage=1;p.bits=0;draw();message('Correct. Two opposite directions fit this shadow. A single material swatch is now uncovered. Select the remaining possible direction.')}
+ else{p.stage=2;draw();message('Correct. The swatch distinguishes the two opposite directions. Card solved.')}
+}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{if(s().stage===2)return;s().bits^=1<<i;draw();message('Selection updated. '+G.maskSet(s().bits).length+' direction(s) selected.')}));
+el('check').addEventListener('click',check);
+el('next').addEventListener('click',()=>{index=(index+1)%progress.length;draw();message('Opened card '+(index+1)+'.')});
+el('previous').addEventListener('click',()=>{index=(index-1+progress.length)%progress.length;draw();message('Opened card '+(index+1)+'.')});
+el('reset').addEventListener('click',()=>{progress[index]={stage:0,bits:0};draw();message('Current card reset. Other cards retained.')});
+for(let i=0;i<G.views.length;i++){const v=G.views[i];el('ref'+i).innerHTML=mkGrid(v.normalized,null,true)+'<details><summary>Read material coordinates</summary><pre>'+materialRows(v.normalized)+'</pre></details>'}
+draw();
+})();
+</script></html>

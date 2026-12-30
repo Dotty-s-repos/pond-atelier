@@ -1,0 +1,38 @@
+{
+  "width": 640,
+  "height": 400,
+  "variants": [
+    {
+      "mode": "dusk",
+      "png": "dusk.png",
+      "project": "dusk.gpaint",
+      "layers": [
+        "Background",
+        "Sky and distant land",
+        "Grass bank and path",
+        "Gate pillars and masonry",
+        "Wrought iron gate",
+        "Flag and staff",
+        "Candle alcove and pool of light"
+      ],
+      "rgba": "94177c9298eede64d784095f00285dd69498f7c08d45b357e9a340ac0e8f7f65"
+    },
+    {
+      "mode": "night",
+      "png": "night.png",
+      "project": "night.gpaint",
+      "layers": [
+        "Background",
+        "Sky and distant land",
+        "Grass bank and path",
+        "Gate pillars and masonry",
+        "Wrought iron gate",
+        "Flag and staff",
+        "Candle alcove and pool of light"
+      ],
+      "rgba": "e8a13d7cb7aa8d30b459516895186737d86746cdb44f748c44052b27500ca11c"
+    }
+  ],
+  "changed": 255974,
+  "all_layer_masks_equal": true
+}

@@ -1,0 +1,15 @@
+{
+  "zip_sha256": "8b392c0a842dafff0fe5339fbaa9e213ce20a7fa2ae6740561f6012ae2499bd0",
+  "members": {
+    "README.md": "56509dd26bc59641bd65a45fb8543373c0cf05ac0be56f61d23e092874b1979b",
+    "animate.py": "b63d6af5c968d88edc7ec6d1e2cf43fa02dfbb8e091f15ee1fdbcb14d75f6b88",
+    "verify_scene.py": "6ac1ddc370bb944fddaab3bafc70e30798b974b1ea61c7bfa83ca9a456fe2e48",
+    "inspect_clip.py": "1b0cfdaf93c8bbce68c3e7132f044f4a1751b1e6818a45e5e2b9101971023eb2",
+    "rainbell-rain.blend": "d0a2ea8cb1dd7997fe0d72e7b5c1183139f5b48d7597190cad465f992aeb7d73",
+    "rainbell-rain.mp4": "1fd6aaf1171e3c6d7b02f29236d78dce28455dcd46729bb9b773d847d210c844",
+    "poster.png": "78ef038fddf6c3447443fa08333e9df7338e7ffcc9359350928b776398216583",
+    "review.png": "49b1808cd601e68db4a72bed92eeee376f9f2713ed12737e515f4940b5c4a19b",
+    "validation.json": "7ad99110904c0250c55ade918c3e9072a8889a8642145831b215b24c3a3a33c3",
+    "scene-check.json": "12dc8bc184e2ff37eb8be62c3c395491236babd75c1348e8a4fe09eaedc20baf"
+  }
+}

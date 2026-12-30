@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pond Post Diorama</title><style>
+:root{color-scheme:light;--ink:#233338;--panel:#fffdf6;--line:#b9c5bf;--accent:#286558}*{box-sizing:border-box}body{margin:0;background:#f2eee3;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:20px}h1{font-family:Georgia,serif;line-height:1.1;font-size:clamp(28px,5vw,49px);margin:0 0 8px}h2{font:700 21px Georgia,serif;margin:0 0 9px}p{margin:7px 0 13px}.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:bold}.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.panel{padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 0 #d8d9cf}.row{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:8px 0}button{font:inherit;background:white;color:var(--ink);border:1px solid #859b92;border-radius:8px;min-height:42px;padding:7px 12px;cursor:pointer}button:focus-visible,textarea:focus-visible{outline:3px solid #2473b2;outline-offset:2px}button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.53;cursor:default}.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;max-width:460px;margin:10px auto}.cell{border:1px solid #73847a;border-radius:5px;aspect-ratio:1;min-height:0;padding:0;font-size:clamp(10px,2.7vw,13px);font-weight:bold;color:#18292c;text-shadow:0 1px white;line-height:1}.cell[data-m='0']{background:#f3f3ed}.cell[data-m='4'],.cell[data-m='8']{color:white;text-shadow:0 1px #18292c}.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid #334;margin-right:5px}.view svg{display:block;width:100%;height:auto}.status{min-height:2em;font-weight:600;color:#285e52}.caption{font-size:13px;color:#4c5e59}.counts{font-size:14px;line-height:1.5}textarea{font:13px/1.25 monospace;width:100%;min-height:104px;resize:vertical;background:white;color:#233338;padding:10px;border:1px solid #859b92;border-radius:9px}summary{cursor:pointer;font-weight:bold}footer{font-size:13px;margin-top:16px}@media(max-width:760px){main{padding:12px}.columns{grid-template-columns:1fr}.cell{min-height:35px}}
+</style><main><div class="tag">Dotty's little workshop · pocket scenery</div><h1>Pond Post Diorama</h1><p>A tiny post office looks out over a frog pond. Turn the table or paint your own scene, one horizontal layer at a time.</p><div class="columns"><section class="panel"><h2>Turntable</h2><div class="row"><button id="left">↶ Turn left</button><button id="right">Turn right ↷</button><button id="light" aria-pressed="false">Dusk lighting</button></div><p id="viewText" class="caption" role="status"></p><div class="view" id="view" role="img" aria-label="Isometric voxel model; use layer editor for exact cell contents"></div><p class="counts" id="counts"></p><p class="caption">The view does not change the layer editor's north-up coordinates. Shading identifies different visible faces; dusk is only a color filter.</p></section><section class="panel"><h2>Layer editor</h2><div class="row"><button id="down">Layer below</button><strong id="level"></strong><button id="up">Layer above</button></div><div class="row" id="palette" role="group" aria-label="Paint material"></div><p class="caption">North is row 1; west is column 1. Choose a material, then a cell. Arrow keys move between cells; Enter or Space paints. Empty erases. Imported scenes may contain floating tiles.</p><div id="grid" class="grid" role="group" aria-label="Eight by eight edit layer"></div><p id="status" class="status" role="status" aria-live="polite"></p><div class="row"><button id="undo">Undo</button><button id="redo">Redo</button><button id="original">Restore postcard</button><button id="empty">Start blank</button></div><details><summary>Keep or load your scene</summary><p class="caption">The scene stays in this page until you leave. Export fills the text box; save the text yourself. Import validates everything before replacing tiles.</p><textarea id="json" aria-label="Scene JSON" spellcheck="false"></textarea><div class="row"><button id="export">Export JSON to box</button><button id="import">Import from box</button></div></details></section></div><footer>Original brick-built scene. Offline and silent; no account, network assets, or clipboard access.</footer></main><script>(function(root){
+"use strict";
+const N=8,H=7,S=N*N*H;
+const MATERIALS=[["Empty","#ffffff"],["Grass","#72a875"],["Water","#70b8c9"],["Path","#ecd5a5"],["Wood","#96634a"],["Roof","#bd5965"],["Lantern","#ffe081"],["Stone","#9b9ca9"],["Leaf","#537b56"],["Frog","#91cf63"]];
+const idx=(x,y,z)=>x+N*(y+N*z),inside=(x,y,z)=>[x,y].every(q=>Number.isInteger(q)&&q>=0&&q<N)&&Number.isInteger(z)&&z>=0&&z<H;
+const blank=()=>Array(S).fill(0);
+function get(a,x,y,z){return inside(x,y,z)?a[idx(x,y,z)]:0}
+function valid(a){return Array.isArray(a)&&a.length===S&&Array.from(a).every((x)=>Number.isInteger(x)&&x>=0&&x<MATERIALS.length)}
+function set(a,x,y,z,m){if(!valid(a)||!inside(x,y,z)||!Number.isInteger(m)||m<0||m>=MATERIALS.length)throw Error("Invalid tile");let b=a.slice();b[idx(x,y,z)]=m;return b}
+function cottage(){
+ let a=blank(),put=(x,y,z,m)=>{a[idx(x,y,z)]=m};
+ for(let x=0;x<N;x++)for(let y=0;y<N;y++){let pond=y>=4&&x>=1&&x<=5;put(x,y,0,pond?2:1)}
+ for(let x=0;x<=6;x++)put(x,3,0,3);
+ for(let y=3;y<=7;y++)put(6,y,0,3);
+ for(let x=1;x<=4;x++)for(let y=0;y<=2;y++)for(let z=1;z<=3;z++){
+   let wall=x===1||x===4||y===0||y===2;
+   if(wall&&!(y===2&&x===2&&z<3))put(x,y,z,x===1&&y===1&&z===2||x===4&&y===1&&z===2?6:4);
+ }
+ for(let y=0;y<=2;y++)for(let x=1;x<=4;x++)put(x,y,4,5);
+ for(let y=0;y<=2;y++)for(let x=2;x<=3;x++)put(x,y,5,5);
+ put(3,0,6,7);
+ // Pond stepping stones, two wooden posts, frog sculpture, and tiny lily islands.
+ for(let x=1;x<=5;x++)put(x,5,1,3);
+ for(let y of [3,7]){put(7,y,1,4);put(7,y,2,4);put(7,y,3,6)}
+ for(let [x,y] of [[1,7],[4,7]])put(x,y,1,8);
+ for(let x=2;x<=3;x++)for(let y=6;y<=7;y++)put(x,y,1,9);
+ put(2,6,2,9);put(3,6,2,9);put(2,6,3,6);put(3,6,3,6);
+ for(let [x,y] of [[0,0],[7,0]]){put(x,y,1,4);put(x,y,2,8);put(x,y,3,8)}
+ return a;
+}
+function rotate(x,y,k){switch(k){case 0:return [x,y];case 1:return [N-1-y,x];case 2:return [N-1-x,N-1-y];case 3:return [y,N-1-x];default:throw Error("Invalid view")}}
+function unrotate(u,v,k){return rotate(u,v,(4-k)%4)}
+const FACE_SIDES=[
+ {id:"east",dir:[1,0,0],vertices:[[1,0,0],[1,0,1],[1,1,1],[1,1,0]]},
+ {id:"south",dir:[0,1,0],vertices:[[0,1,0],[1,1,0],[1,1,1],[0,1,1]]},
+ {id:"top",dir:[0,0,1],vertices:[[0,0,1],[0,1,1],[1,1,1],[1,0,1]]}
+];
+function faces(a,k){
+ if(!valid(a)||!Number.isInteger(k)||k<0||k>3)throw Error("Invalid scene");
+ let cells=[];for(let z=0;z<H;z++)for(let y=0;y<N;y++)for(let x=0;x<N;x++){let m=get(a,x,y,z);if(m){let [u,v]=rotate(x,y,k);cells.push({u,v,z,m,x,y})}}
+ cells.sort((a,b)=>a.u+a.v+a.z-b.u-b.v-b.z||a.z-b.z||a.v-b.v||a.u-b.u);
+ let f=[];
+ for(const c of cells)for(const side of FACE_SIDES){
+  let [du,dv,dz]=side.dir,[nx,ny]=unrotate(c.u+du,c.v+dv,k);
+  if(get(a,nx,ny,c.z+dz))continue;
+  f.push({x:c.x,y:c.y,z:c.z,m:c.m,side:side.id,points:side.vertices.map(([i,j,l])=>[c.u+i,c.v+j,c.z+l])});
+ }
+ return f;
+}
+function projection([u,v,z]){return [252+26*(u-v),240+13*(u+v)-26*z]}
+function svg(a,k,light){
+ let fill=(m,side)=>{let rgb=MATERIALS[m][1].slice(1).match(/../g).map(x=>parseInt(x,16));let fac={top:1.0,east:.79,south:.62}[side];if(light==="dusk")fac*=.78;if(light==="dusk"&&m===6)fac=1;return "#"+rgb.map(x=>Math.round(x*fac).toString(16).padStart(2,"0")).join("")};
+ let poly=faces(a,k).map(f=>'<polygon points="'+f.points.map(p=>projection(p).join(",")).join(" ")+'" fill="'+fill(f.m,f.side)+'" stroke="#26323c" stroke-opacity=".35" stroke-width=".65" stroke-linejoin="round"/>').join("");
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 470" aria-hidden="true"><rect width="504" height="470" rx="20" fill="'+(light==="dusk"?"#222638":"#e7f0ee")+'"/><path d="M252 234 L470 343 L252 452 L34 343 Z" fill="'+(light==="dusk"?"#40465a":"#bdcfc7")+'"/>'+poly+'</svg>';
+}
+function exportScene(a){if(!valid(a))throw Error("Invalid scene");return JSON.stringify({format:"pond-post-1",width:N,depth:N,height:H,cells:a})}
+function importScene(s){if(typeof s!=="string"||s.length>16000)throw Error("Scene too large");let o=JSON.parse(s);if(!o||o.format!=="pond-post-1"||o.width!==N||o.depth!==N||o.height!==H||!valid(o.cells))throw Error("Expected a Pond Post scene with valid materials");return o.cells.slice()}
+const stats=a=>{let c=Array(MATERIALS.length).fill(0);a.forEach(m=>c[m]++);return c};
+const api={N,H,S,MATERIALS,idx,get,inside,blank,valid,set,cottage,rotate,unrotate,faces,projection,svg,exportScene,importScene,stats};
+if(typeof module!=="undefined")module.exports=api;else root.Pond=api;
+})(typeof window==="undefined"?globalThis:window);
+</script><script>(function(){
+const P=window.Pond,$=id=>document.getElementById(id);
+let a=P.cottage(),z=0,k=0,mat=9,light="day",cursor=0,undo=[],redo=[];
+function msg(v){$("status").textContent=v}
+function updateView(){let n=P.stats(a),labels=["Southeast","Northeast","Northwest","Southwest"];$("view").innerHTML=P.svg(a,k,light);$("viewText").textContent=labels[k]+" view · "+(light==="day"?"daylight":"dusk");$("counts").textContent=(P.S-n[0])+" blocks · "+n.slice(1).map((v,i)=>v?P.MATERIALS[i+1][0]+" "+v:null).filter(Boolean).join(" · ");$("light").setAttribute("aria-pressed",String(light==="dusk"));}
+function update(){
+ $("level").textContent="Layer "+(z+1)+" of "+P.H;$("down").disabled=z===0;$("up").disabled=z===P.H-1;$("undo").disabled=!undo.length;$("redo").disabled=!redo.length;
+ buttons.forEach((b,i)=>{let x=i%P.N,y=Math.floor(i/P.N),m=P.get(a,x,y,z),[name,color]=P.MATERIALS[m];b.dataset.m=m;b.style.background=m===0?"":color;b.textContent=m?["","G","W","P","Wd","R","L","S","Lf","F"][m]:"·";b.setAttribute("aria-label","Row "+(y+1)+", column "+(x+1)+", layer "+(z+1)+": "+name);b.tabIndex=i===cursor?0:-1;});
+ palette.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===mat)));updateView();
+}
+function replace(b,notice){if(b.every((v,i)=>v===a[i])){msg("No tiles changed.");return false}undo.push(a);if(undo.length>100)undo.shift();redo=[];a=b;update();msg(notice);return true}
+function paint(i){cursor=i;let x=i%P.N,y=Math.floor(i/P.N),m=mat;replace(P.set(a,x,y,z,m),"Row "+(y+1)+", column "+(x+1)+": "+P.MATERIALS[m][0]);update();}
+const palette=P.MATERIALS.map(([name,color],m)=>{let b=document.createElement("button");b.type="button";let s=document.createElement("span");s.className="swatch";s.style.background=color;s.setAttribute("aria-hidden","true");b.appendChild(s);b.appendChild(document.createTextNode(name));b.addEventListener("click",()=>{mat=m;update();msg("Brush: "+name)});$("palette").appendChild(b);return b});
+const buttons=Array.from({length:P.N*P.N},(_,i)=>{let b=document.createElement("button");b.type="button";b.className="cell";b.addEventListener("focus",()=>{cursor=i;buttons.forEach((q,j)=>q.tabIndex=j===i?0:-1)});b.addEventListener("click",()=>paint(i));b.addEventListener("keydown",e=>{let x=i%P.N,y=Math.floor(i/P.N);if(e.key==="ArrowLeft")x--;else if(e.key==="ArrowRight")x++;else if(e.key==="ArrowUp")y--;else if(e.key==="ArrowDown")y++;else return;e.preventDefault();x=Math.max(0,Math.min(P.N-1,x));y=Math.max(0,Math.min(P.N-1,y));buttons[x+y*P.N].focus()});$("grid").appendChild(b);return b});
+$("down").addEventListener("click",()=>{if(z>0){z--;update();if(z===0)$("up").focus();msg("Layer "+(z+1))}});
+$("up").addEventListener("click",()=>{if(z<P.H-1){z++;update();if(z===P.H-1)$("down").focus();msg("Layer "+(z+1))}});
+$("left").addEventListener("click",()=>{k=(k+3)%4;updateView()});
+$("right").addEventListener("click",()=>{k=(k+1)%4;updateView()});
+$("light").addEventListener("click",()=>{light=light==="day"?"dusk":"day";updateView()});
+$("undo").addEventListener("click",()=>{if(undo.length){redo.push(a);a=undo.pop();update();if(!undo.length)$("redo").focus();msg("Undid tile change.")}});
+$("redo").addEventListener("click",()=>{if(redo.length){undo.push(a);a=redo.pop();update();if(!redo.length)$("undo").focus();msg("Redid tile change.")}});
+$("original").addEventListener("click",()=>replace(P.cottage(),"Restored postcard scene."));
+$("empty").addEventListener("click",()=>replace(P.blank(),"Blank scene. Undo restores your previous tiles."));
+$("export").addEventListener("click",()=>{$("json").value=P.exportScene(a);msg("Scene JSON ready in the text box.")});
+$("import").addEventListener("click",()=>{try{let b=P.importScene($("json").value);replace(b,"Imported scene.")}catch(e){msg("Import refused: "+e.message)}});
+update();msg("Ready. Frog green brush is selected.");
+})();
+</script></html>

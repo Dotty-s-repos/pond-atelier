@@ -1,0 +1,166 @@
+{
+  "size": [
+    420,
+    328
+  ],
+  "globe": {
+    "center": [
+      210,
+      139
+    ],
+    "radius": 109
+  },
+  "flakes": [
+    {
+      "x": 123,
+      "y": 114,
+      "radius": 1
+    },
+    {
+      "x": 131,
+      "y": 83,
+      "radius": 1
+    },
+    {
+      "x": 146,
+      "y": 71,
+      "radius": 2
+    },
+    {
+      "x": 156,
+      "y": 100,
+      "radius": 1
+    },
+    {
+      "x": 167,
+      "y": 86,
+      "radius": 1
+    },
+    {
+      "x": 182,
+      "y": 45,
+      "radius": 2
+    },
+    {
+      "x": 206,
+      "y": 60,
+      "radius": 1
+    },
+    {
+      "x": 217,
+      "y": 87,
+      "radius": 2
+    },
+    {
+      "x": 242,
+      "y": 101,
+      "radius": 1
+    },
+    {
+      "x": 246,
+      "y": 45,
+      "radius": 1
+    },
+    {
+      "x": 279,
+      "y": 91,
+      "radius": 2
+    },
+    {
+      "x": 292,
+      "y": 118,
+      "radius": 1
+    },
+    {
+      "x": 304,
+      "y": 148,
+      "radius": 1
+    },
+    {
+      "x": 120,
+      "y": 156,
+      "radius": 1
+    },
+    {
+      "x": 253,
+      "y": 132,
+      "radius": 1
+    },
+    {
+      "x": 161,
+      "y": 138,
+      "radius": 1
+    },
+    {
+      "x": 262,
+      "y": 117,
+      "radius": 1
+    },
+    {
+      "x": 127,
+      "y": 191,
+      "radius": 2
+    },
+    {
+      "x": 151,
+      "y": 213,
+      "radius": 2
+    },
+    {
+      "x": 165,
+      "y": 224,
+      "radius": 1
+    },
+    {
+      "x": 197,
+      "y": 233,
+      "radius": 2
+    },
+    {
+      "x": 237,
+      "y": 231,
+      "radius": 1
+    },
+    {
+      "x": 258,
+      "y": 218,
+      "radius": 2
+    },
+    {
+      "x": 287,
+      "y": 198,
+      "radius": 1
+    },
+    {
+      "x": 275,
+      "y": 188,
+      "radius": 1
+    },
+    {
+      "x": 145,
+      "y": 188,
+      "radius": 1
+    },
+    {
+      "x": 305,
+      "y": 170,
+      "radius": 1
+    }
+  ],
+  "flakePixels": 339,
+  "maxIndependentCompositeChannelError": 0,
+  "layerNames": [
+    "Background",
+    "Warm room",
+    "Desk",
+    "Loose paper and ribbon",
+    "Brass and walnut pedestal",
+    "Glass and winter sky",
+    "Snowbanks and miniature evergreens",
+    "Tiny lantern at the path",
+    "Frog in a raspberry scarf",
+    "Quiet settled flakes",
+    "Reflected window in glass",
+    "Brass rim highlight"
+  ]
+}

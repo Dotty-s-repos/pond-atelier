@@ -1,0 +1,152 @@
+[
+  {
+    "form": "awning",
+    "palette": "moss",
+    "title": "Awning Sedgepost",
+    "story": "A broad scalloped seed-canopy spreads over its shoulders. It folds its legs under the brim when the summer rain arrives.",
+    "alt": "Broad mushroom-like canopy, two short legs, tiny pointed face, scalloped edge.",
+    "png": "awning-moss.png",
+    "project": "awning-moss.gpaint",
+    "alphaHash": "cad3404e2973cb7394ac398ad81943dce1e807cd2d3db7498453e07f8979df74",
+    "rgbaHash": "bf292b41e256c9a12ecdfca794c2e356d9e1e41f29b35933b03256827484ec0a",
+    "bounds": [
+      70,
+      46,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  },
+  {
+    "form": "awning",
+    "palette": "violet",
+    "title": "Awning Sedgepost",
+    "story": "A broad scalloped seed-canopy spreads over its shoulders. It folds its legs under the brim when the summer rain arrives.",
+    "alt": "Broad mushroom-like canopy, two short legs, tiny pointed face, scalloped edge.",
+    "png": "awning-violet.png",
+    "project": "awning-violet.gpaint",
+    "alphaHash": "cad3404e2973cb7394ac398ad81943dce1e807cd2d3db7498453e07f8979df74",
+    "rgbaHash": "0d3b7721e57da09b9129e0b0fe6a3ad2f78033c6ec931a770467ff3ac0d6c32e",
+    "bounds": [
+      70,
+      46,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  },
+  {
+    "form": "ferry",
+    "palette": "moss",
+    "title": "Ferry Sedgepost",
+    "story": "Its wide webbed paddle and flared tail push against the shallow current. It ferries lost seedpods across the reed channels.",
+    "alt": "Large three-lobed paddle extending left, swept-back fins, round seed body and pointed face.",
+    "png": "ferry-moss.png",
+    "project": "ferry-moss.gpaint",
+    "alphaHash": "146f91ac87600a9ec935e2b3b6567a2b5af21f90790d3cc86076a0dc856b6035",
+    "rgbaHash": "e6bc72375d6aa609a0d5dfb240091173a1720e8fc4315a3d2360b771c848c2b7",
+    "bounds": [
+      21,
+      112,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  },
+  {
+    "form": "ferry",
+    "palette": "violet",
+    "title": "Ferry Sedgepost",
+    "story": "Its wide webbed paddle and flared tail push against the shallow current. It ferries lost seedpods across the reed channels.",
+    "alt": "Large three-lobed paddle extending left, swept-back fins, round seed body and pointed face.",
+    "png": "ferry-violet.png",
+    "project": "ferry-violet.gpaint",
+    "alphaHash": "146f91ac87600a9ec935e2b3b6567a2b5af21f90790d3cc86076a0dc856b6035",
+    "rgbaHash": "0eab7125cf05a90114c9151bf572279c8dbacfb9887cd4289f12cafdeaecaa2a",
+    "bounds": [
+      21,
+      112,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  },
+  {
+    "form": "beacon",
+    "palette": "moss",
+    "title": "Beacon Sedgepost",
+    "story": "A long bent sprout carries a seed-glass lantern. Its two curled tendrils glow around the path at dusk, like tiny ear trumpets.",
+    "alt": "Tall curving sprout with faceted lantern overhead, twin curled tendrils, round body and short legs.",
+    "png": "beacon-moss.png",
+    "project": "beacon-moss.gpaint",
+    "alphaHash": "d9ce6f78b273ac1c20654524aff711f26ee17fa4dd863e83d7d86a47110c611b",
+    "rgbaHash": "785adb809ff124e8b4a22a7803ec2a66d412e74a5da2b8bbc1501bdfc01d7d35",
+    "bounds": [
+      62,
+      34,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  },
+  {
+    "form": "beacon",
+    "palette": "violet",
+    "title": "Beacon Sedgepost",
+    "story": "A long bent sprout carries a seed-glass lantern. Its two curled tendrils glow around the path at dusk, like tiny ear trumpets.",
+    "alt": "Tall curving sprout with faceted lantern overhead, twin curled tendrils, round body and short legs.",
+    "png": "beacon-violet.png",
+    "project": "beacon-violet.gpaint",
+    "alphaHash": "d9ce6f78b273ac1c20654524aff711f26ee17fa4dd863e83d7d86a47110c611b",
+    "rgbaHash": "dc17a1fc9be8fbfee29714dd70942d1988a1e05e77671295fee403c2ea640642",
+    "bounds": [
+      62,
+      34,
+      369,
+      327
+    ],
+    "layers": [
+      "Background",
+      "Rear adaptation",
+      "Webbed feet and body",
+      "Head and forelimb",
+      "Crown or forward adaptation",
+      "Seed marks and highlights"
+    ]
+  }
+]

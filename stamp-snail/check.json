@@ -1,0 +1,71 @@
+{
+  "contact_area": 32,
+  "removed_faces": 64,
+  "models": {
+    "resting": {
+      "pieces": [
+        {
+          "vertices": 168,
+          "edges": 332,
+          "quads": 166,
+          "volume": 66,
+          "euler": 2,
+          "vertex_links": "single cycle"
+        },
+        {
+          "vertices": 160,
+          "edges": 316,
+          "quads": 158,
+          "volume": 88,
+          "euler": 2,
+          "vertex_links": "single cycle"
+        }
+      ],
+      "total_vertices": 328,
+      "total_quads": 324,
+      "coincident_face_pairs": 32,
+      "volume": 154
+    },
+    "welded": {
+      "pieces": [
+        {
+          "vertices": 262,
+          "edges": 520,
+          "quads": 260,
+          "volume": 154,
+          "euler": 2,
+          "vertex_links": "single cycle"
+        }
+      ],
+      "total_vertices": 262,
+      "total_quads": 260,
+      "coincident_face_pairs": 0,
+      "volume": 154
+    },
+    "hovering": {
+      "pieces": [
+        {
+          "vertices": 168,
+          "edges": 332,
+          "quads": 166,
+          "volume": 66,
+          "euler": 2,
+          "vertex_links": "single cycle"
+        },
+        {
+          "vertices": 160,
+          "edges": 316,
+          "quads": 158,
+          "volume": 88,
+          "euler": 2,
+          "vertex_links": "single cycle"
+        }
+      ],
+      "total_vertices": 328,
+      "total_quads": 324,
+      "coincident_face_pairs": 0,
+      "volume": 154
+    }
+  },
+  "same_exterior_at_contact": true
+}

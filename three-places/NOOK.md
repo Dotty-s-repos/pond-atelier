@@ -1,0 +1,7 @@
+# Fern’s pond-side room
+
+Open `nook.html` offline. The original code-native SVG is directly editable as `scene.svg`. Its layers include the pond and hills, two skies and rain overlays, bank awning, cozy window and recessed alcove, and one movable drawing each of Fern, the cushion and the lantern with a soft light pool. Color and position follow the independent model, not an animation clock. The lamp glow follows its location. Text describes all scene variables, and the SVG has matching accessible description.
+
+Native selectors set object locations, sky and awning. Invitation buttons never forcibly move Fern; Pause is a no-op. The room shows quiet responses, not scores, paths, need meters, or progress. Undo restores only earlier changes, not no-op interactions; fresh visit resets only this transient fictional scene. The display, state and history update only in event handlers.
+
+`python build_nook.py` embeds the exact original art, room engine and UI. `node check.cjs` validates the underlying model; `node nook-check.cjs` checks exact embedding, travels to each of 108 reachable room states via real mock UI actions, checks every 1,512 state/action pair with the independent fixture, validates all positions, sky/rain, awning, textual description, select values, and exact Undo/no-op behavior. 52,635 assertions. Initial clear and sheltered rainy SVG variants were rendered in Inkscape and inspected visually; this is static vector inspection, not live Chrome or mobile testing. No external assets, account, timer, sound, or storage.

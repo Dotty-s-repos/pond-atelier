@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glass at the Lantern Bench</title>
+<style>
+:root{color-scheme:light;--ink:#253c3b;--paper:#fffaf0;--teal:#155f5b}*{box-sizing:border-box}body{margin:0;background:#dbe7df;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:880px;margin:auto;padding:1rem}header{padding:.8rem 0}h1{font:clamp(2rem,6vw,3.4rem)/1.05 Georgia,serif;margin:.25em 0}small{text-transform:uppercase;letter-spacing:.12em}.card{background:var(--paper);border:2px solid #a6b8a6;border-radius:12px;padding:1rem;margin-bottom:1rem}h2{font-size:1.4rem;margin:.2em 0 .5em}.choices{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end}button,select{font:inherit;padding:.55rem;border:2px solid #4d786b;border-radius:7px;background:white;color:var(--ink);min-height:44px}button:disabled{opacity:.5}button:focus-visible,select:focus-visible{outline:3px solid #9d3d12;outline-offset:2px}label select{display:block;max-width:100%}.workspace{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:1rem;align-items:start}@media(max-width:680px){.workspace{grid-template-columns:1fr}}.board{background:#283b39;border:6px solid #8a6c42;padding:5px;border-radius:10px;max-width:360px;margin:1rem auto}.row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-bottom:3px}.row:last-child{margin:0}.tile{aspect-ratio:1;min-width:0;min-height:0;border:2px solid #263935;border-radius:5px;padding:0;font-size:.8rem;font-weight:700;background:#e9ece1;color:#253c3b;position:relative}.tile[data-color=amber]{background:#e8b45c}.tile[data-color=teal]{background:#207b76;color:white}.tile[data-target=true]{box-shadow:inset 0 0 0 3px #694a91}.tile:focus-visible{outline:3px solid #fdf4be;outline-offset:1px;z-index:1}.status{background:#e0ece1;border-left:5px solid #437e6d;padding:.7rem;border-radius:4px}#event{min-height:3em}.counts{display:flex;gap:1rem;flex-wrap:wrap}.counts strong{display:block;font-size:1.6rem}dialog{border:2px solid #987343;background:#fcf8ee;color:var(--ink);border-radius:14px;max-width:min(92vw,420px);max-height:90vh;width:100%;padding:1.2rem}dialog::backdrop{background:#142522bb}#lantern{width:100%;height:auto;max-height:46vh;display:block}p{margin:.5em 0}.muted{font-size:.88rem}#targets{overflow-wrap:anywhere}
+</style>
+<main><header><small>Winter studio · silent tile design</small><h1>Glass at the Lantern Bench</h1><p>Fit a little window of colored glass. Each stroke can fold itself into reflections or rotations.</p></header>
+<section class="card"><h2>Choose a brush</h2><div class="choices"><label>Glass color<select id="color"><option value="0">Clear</option><option value="1" selected>Amber</option><option value="2">Teal</option></select></label><label>Symmetry for next stroke<select id="mode"><option value="single">Single square</option><option value="mirror">Left-right mirror</option><option value="quarter">Quarter-turn</option><option value="eight" selected>Eight-way</option></select></label></div><p>Changing the brush does not recolor the board. A full stroke is one edit, even when it paints several panes.</p></section>
+<section class="card workspace"><div><h2>Glass window</h2><p id="keys">Tab to the grid, use arrow keys to move, and Enter or Space to paint. Home/End move to the row ends. Tap/click any pane to paint directly.</p>
+<div id="board" class="board" role="group" aria-label="7 by 7 glass window" aria-describedby="keys"><div class="row"><button type="button" id="cell0" class="tile" tabindex="-1">1</button><button type="button" id="cell1" class="tile" tabindex="-1">1</button><button type="button" id="cell2" class="tile" tabindex="-1">1</button><button type="button" id="cell3" class="tile" tabindex="-1">1</button><button type="button" id="cell4" class="tile" tabindex="-1">1</button><button type="button" id="cell5" class="tile" tabindex="-1">1</button><button type="button" id="cell6" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell7" class="tile" tabindex="-1">1</button><button type="button" id="cell8" class="tile" tabindex="-1">1</button><button type="button" id="cell9" class="tile" tabindex="-1">1</button><button type="button" id="cell10" class="tile" tabindex="-1">1</button><button type="button" id="cell11" class="tile" tabindex="-1">1</button><button type="button" id="cell12" class="tile" tabindex="-1">1</button><button type="button" id="cell13" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell14" class="tile" tabindex="-1">1</button><button type="button" id="cell15" class="tile" tabindex="-1">1</button><button type="button" id="cell16" class="tile" tabindex="-1">1</button><button type="button" id="cell17" class="tile" tabindex="-1">1</button><button type="button" id="cell18" class="tile" tabindex="-1">1</button><button type="button" id="cell19" class="tile" tabindex="-1">1</button><button type="button" id="cell20" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell21" class="tile" tabindex="-1">1</button><button type="button" id="cell22" class="tile" tabindex="-1">1</button><button type="button" id="cell23" class="tile" tabindex="-1">1</button><button type="button" id="cell24" class="tile" tabindex="0">1</button><button type="button" id="cell25" class="tile" tabindex="-1">1</button><button type="button" id="cell26" class="tile" tabindex="-1">1</button><button type="button" id="cell27" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell28" class="tile" tabindex="-1">1</button><button type="button" id="cell29" class="tile" tabindex="-1">1</button><button type="button" id="cell30" class="tile" tabindex="-1">1</button><button type="button" id="cell31" class="tile" tabindex="-1">1</button><button type="button" id="cell32" class="tile" tabindex="-1">1</button><button type="button" id="cell33" class="tile" tabindex="-1">1</button><button type="button" id="cell34" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell35" class="tile" tabindex="-1">1</button><button type="button" id="cell36" class="tile" tabindex="-1">1</button><button type="button" id="cell37" class="tile" tabindex="-1">1</button><button type="button" id="cell38" class="tile" tabindex="-1">1</button><button type="button" id="cell39" class="tile" tabindex="-1">1</button><button type="button" id="cell40" class="tile" tabindex="-1">1</button><button type="button" id="cell41" class="tile" tabindex="-1">1</button></div><div class="row"><button type="button" id="cell42" class="tile" tabindex="-1">1</button><button type="button" id="cell43" class="tile" tabindex="-1">1</button><button type="button" id="cell44" class="tile" tabindex="-1">1</button><button type="button" id="cell45" class="tile" tabindex="-1">1</button><button type="button" id="cell46" class="tile" tabindex="-1">1</button><button type="button" id="cell47" class="tile" tabindex="-1">1</button><button type="button" id="cell48" class="tile" tabindex="-1">1</button></div></div>
+<div class="choices"><label>Column<select id="column"><option>A</option><option>B</option><option>C</option><option selected>D</option><option>E</option><option>F</option><option>G</option></select></label><label>Row<select id="row"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option></select></label><button id="paint">Paint selected pane</button></div><p class="muted">The coordinate selectors offer larger touch targets and the same stroke preview.</p><div class="choices"><button id="undo">Undo</button><button id="redo">Redo</button><button id="clear">Clear window</button><button id="frame">View framed lantern</button></div></div>
+<div><h2>Stroke preview</h2><div class="status"><p id="selection"></p><p id="targets"></p><p id="matching"></p></div><p id="event" aria-live="polite" role="status">Ready to paint.</p><div class="counts"><div>Clear<strong id="clearCount">49</strong></div><div>Amber<strong id="amberCount">0</strong></div><div>Teal<strong id="tealCount">0</strong></div></div><p id="symmetry"></p><p id="possibilities"></p><p class="muted">Purple inner borders show the affected squares; letters C, A and T distinguish glass types without depending on color.</p></div></section>
+<section class="card"><h2>About the folds</h2><p>Eight-way symmetry joins every rotation and reflection. A 7×7 sheet has only 10 independent groups of panes, rather than 49. Choose freely among three glass colors to make 59,049 different fully eight-way symmetric windows.</p></section>
+</main><dialog id="modal" aria-labelledby="modal-title"><h2 id="modal-title">Your framed lantern</h2><svg id="lantern" viewBox="0 0 340 360" aria-hidden="true"></svg><p id="modal-summary"></p><button id="close" autofocus>Back to the bench</button></dialog><script>'use strict';
+const Lantern=(()=>{
+ const modes=['single','mirror','quarter','eight'],colors=['clear','amber','teal'];
+ const coord=(n,i)=>[Math.floor(i/n),i%n], index=(n,r,c)=>r*n+c;
+ function orbit(n,i,mode){
+   if(!Number.isInteger(n)||n<1||!Number.isInteger(i)||i<0||i>=n*n||!modes.includes(mode))throw Error('invalid orbit');
+   let [r,c]=coord(n,i), points=[[r,c]];
+   if(mode==='mirror')points.push([r,n-1-c]);
+   if(mode==='quarter'||mode==='eight'){
+     for(let k=0;k<3;k++){[r,c]=[c,n-1-r];points.push([r,c])}
+     if(mode==='eight')points.push(...points.map(([a,b])=>[a,n-1-b]));
+   }
+   return [...new Set(points.map(([r,c])=>index(n,r,c)))].sort((a,b)=>a-b);
+ }
+ function classes(n,mode){const unseen=new Set(Array.from({length:n*n},(_,i)=>i)),out=[];
+   while(unseen.size){const o=orbit(n,unseen.values().next().value,mode);out.push(o);o.forEach(i=>unseen.delete(i))}
+   return out;
+ }
+ function paint(board,n,i,mode,color){
+   if(![0,1,2].includes(color)||board.length!==n*n)throw Error('invalid board or color');
+   const targets=orbit(n,i,mode),changed=targets.filter(j=>board[j]!==color),next=board.slice();
+   changed.forEach(j=>next[j]=color);
+   return {next,targets,changed};
+ }
+ function symmetry(board,n,mode){return classes(n,mode).every(o=>o.every(i=>board[i]===board[o[0]]))}
+ function counts(board){const a=[0,0,0];for(const v of board)a[v]++;return a}
+ function journal(n){
+   let board=Array(n*n).fill(0),past=[],future=[];
+   const commit=next=>{if(board.every((v,i)=>v===next[i]))return false;past.push(board);board=next.slice();future=[];return true};
+   return {
+     get board(){return board.slice()},get undos(){return past.length},get redos(){return future.length},
+     paint(i,mode,color){const result=paint(board,n,i,mode,color);commit(result.next);return result},
+     clear(){return commit(Array(n*n).fill(0))},
+     undo(){if(!past.length)return false;future.push(board);board=past.pop();return true},
+     redo(){if(!future.length)return false;past.push(board);board=future.pop();return true}
+   }
+ }
+ return {modes,colors,coord,index,orbit,classes,paint,symmetry,counts,journal};
+})();
+if(typeof module!=='undefined')module.exports=Lantern;
+</script><script>'use strict';
+const $=id=>document.getElementById(id),n=7,j=Lantern.journal(n),letters='ABCDEFG';
+const modes={single:'Single-square',mirror:'Left-right mirror',quarter:'Quarter-turn',eight:'Eight-way'};
+const palette=['#e9ece1','#e8b45c','#207b76'],labels=['C','A','T'];
+let active=24,notice='Ready to paint.';
+function name(i){const [r,c]=Lantern.coord(n,i);return letters[c]+(r+1)}
+function state(){return {b:j.board,mode:$('mode').value,color:Number($('color').value)}}
+function render(){
+ const {b,mode,color}=state(),v=Lantern.paint(b,n,active,mode,color);
+ const [r,c]=Lantern.coord(n,active);$('column').value=letters[c];$('row').value=String(r+1);
+ for(let i=0;i<n*n;i++){
+  const x=$('cell'+i);
+  x.tabIndex=i===active?0:-1;
+  x.textContent=labels[b[i]];x.setAttribute('data-color',Lantern.colors[b[i]]);
+  x.setAttribute('data-target',String(v.targets.includes(i)));
+  x.setAttribute('aria-label',name(i)+', '+Lantern.colors[b[i]]);
+ }
+ $('selection').textContent='Selected '+name(active)+' · '+Lantern.colors[b[active]]+' glass.';
+ $('targets').textContent='Paint '+Lantern.colors[color]+' to '+v.targets.map(name).join(', ')+'.';
+ $('matching').textContent=v.changed.length+' of '+v.targets.length+' panes would change.';
+ $('event').textContent=notice;
+ ['clearCount','amberCount','tealCount'].forEach((x,i)=>$(x).textContent=Lantern.counts(b)[i]);
+ $('symmetry').textContent='Window '+(Lantern.symmetry(b,n,mode)?'already matches':'does not yet match')+' '+modes[mode]+' symmetry.';
+ const k=Lantern.classes(n,mode).length;
+ $('possibilities').textContent=k+' independent pane groups · '+(3n**BigInt(k)).toLocaleString('en-US')+' possible symmetric windows.';
+ $('undo').disabled=!j.undos;$('redo').disabled=!j.redos;$('clear').disabled=b.every(x=>x===0);
+}
+function select(i,focus=false){active=i;render();if(focus)$('cell'+i).focus()}
+function paint(i){
+ active=i;const {mode,color}=state();const v=j.paint(i,mode,color);
+ notice=v.changed.length?'Painted '+v.changed.map(name).join(', ')+' '+Lantern.colors[color]+'.':'No change: selected panes already '+Lantern.colors[color]+'.';render();
+}
+function focusCell(){ $('cell'+active).focus() }
+for(let i=0;i<n*n;i++){
+ const x=$('cell'+i);
+ x.addEventListener('focus',()=>select(i));
+ x.addEventListener('click',()=>paint(i));
+ x.addEventListener('keydown',e=>{
+  let [r,c]=Lantern.coord(n,i),changed=true;
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  switch(e.key){case 'ArrowLeft':c=Math.max(0,c-1);break;case 'ArrowRight':c=Math.min(n-1,c+1);break;case 'ArrowUp':r=Math.max(0,r-1);break;case 'ArrowDown':r=Math.min(n-1,r+1);break;case 'Home':c=0;break;case 'End':c=n-1;break;default:changed=false}
+  if(changed){e.preventDefault();select(Lantern.index(n,r,c),true)}
+ });
+}
+for(const id of ['column','row'])$(id).addEventListener('change',()=>select((Number($('row').value)-1)*n+letters.indexOf($('column').value)));
+$('paint').addEventListener('click',()=>paint(active));
+for(const id of ['mode','color'])$(id).addEventListener('change',()=>{notice='Brush changed; window unchanged.';render()});
+$('undo').addEventListener('click',()=>{if(j.undo()){notice='Undid one whole stroke.';render();if($('undo').disabled)focusCell()}});
+$('redo').addEventListener('click',()=>{if(j.redo()){notice='Redid one whole stroke.';render();if($('redo').disabled)focusCell()}});
+$('clear').addEventListener('click',()=>{if(j.clear()){notice='Cleared window in one undoable edit.';render();focusCell()}});
+function drawFrame(b){
+ let svg='<rect width="340" height="360" rx="15" fill="#1d3337"/><path d="M146 52V34Q146 12 170 12Q194 12 194 34V52" fill="none" stroke="#cb9958" stroke-width="8"/><path d="M65 90L105 52H235L275 90Z" fill="#ba8c4c" stroke="#5b4831" stroke-width="4"/><rect x="57" y="89" width="226" height="226" rx="8" fill="#a17d48" stroke="#382f2a" stroke-width="4"/>';
+ for(let i=0;i<n*n;i++){const [r,c]=Lantern.coord(n,i);svg+='<rect x="'+(65+c*30)+'" y="'+(97+r*30)+'" width="30" height="30" rx="2" fill="'+palette[b[i]]+'" stroke="#273d39" stroke-width="2"/><path d="M'+(69+c*30)+' '+(104+r*30)+'l7 -4" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>'}
+ svg+='<path d="M57 315H283L300 331H40Z" fill="#ba8c4c" stroke="#574632" stroke-width="4"/><ellipse cx="170" cy="345" rx="93" ry="5" fill="#101f22"/>';
+ $('lantern').innerHTML=svg;
+ const [a,b2,c]=Lantern.counts(b);$('modal-summary').textContent='Window: '+a+' clear, '+b2+' amber and '+c+' teal panes. Return to edit any square.';
+}
+$('frame').addEventListener('click',()=>{drawFrame(j.board);$('modal').showModal();$('close').focus()});
+$('close').addEventListener('click',()=>$('modal').close());
+$('modal').addEventListener('close',()=>$('frame').focus());
+render();
+</script></html>

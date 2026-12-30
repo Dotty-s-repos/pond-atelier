@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wick · A little lamp keeper</title>
+<style>
+:root{color-scheme:light;--ink:#183c3b;--water:#dce9df;--paper:#f8f7ee;--line:#8bada0;--accent:#bf751f}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--paper);color:var(--ink)}main{max-width:1100px;margin:auto;padding:24px}header{display:flex;align-items:flex-start;gap:16px;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}h1{font:clamp(2rem,5vw,3rem)/1.05 Georgia,serif;margin:7px 0}small{font-weight:700;letter-spacing:.12em;text-transform:uppercase}header p{margin:0;max-width:48ch}.badge{border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff}
+.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(265px,.8fr);gap:24px;align-items:start}
+#field{border:2px solid var(--line);border-radius:18px;min-width:0;background:radial-gradient(circle at 50% 42%,#ecf5e9,var(--water));padding:0;display:block;overflow:hidden}
+#field:focus-visible,button:focus-visible{outline:4px solid var(--accent);outline-offset:4px}svg{display:block;width:100%;height:auto;aspect-ratio:1}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}h2{font-size:1.1rem;margin:0 0 8px}p{margin:8px 0 14px}fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}legend{font-weight:700;margin:0 0 6px}
+.buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}button{min-height:46px;min-width:0;font:inherit;font-weight:650;color:var(--ink);background:#ecf4ed;border:1px solid var(--line);border-radius:9px;cursor:pointer;padding:8px}button:hover{background:#e0eddf}button[aria-disabled="true"]{opacity:.66;cursor:default}#readout{padding:12px;background:var(--water);border-radius:9px;margin:0 0 18px;font-weight:550}aside p{font-size:.95rem}footer{margin-top:16px;font-size:.92rem}
+@media(max-width:700px){main{padding:14px}.layout{grid-template-columns:1fr;gap:12px}.panel{padding:14px}header{margin-bottom:12px}#field{max-height:none}}
+</style>
+<main><header><div><small>Little lamp keepers · exhibit 01</small><h1>Wick</h1><p>A frog lamplighter with two bright eyes, a cream bib, a blue coat, dark boots, a brass lantern and a small brown backpack.</p></div><span class="badge">Voxel sculpture · silent</span></header>
+<div class="layout">
+<div><div id="field" role="region" tabindex="0" aria-label="Interactive orbit view of Wick" aria-describedby="keys"><svg id="art" aria-hidden="true" focusable="false" viewBox="0 0 500 500"></svg></div>
+<footer id="keys">When the view has focus: arrow keys turn or tilt, + and − zoom, Home resets. The same controls are available as buttons. Press Tab to leave the view.</footer></div>
+<aside class="panel" aria-label="Camera controls"><h2>Current view</h2><p role="status" aria-live="polite" aria-atomic="true" id="readout"></p>
+<fieldset><legend>Turn &amp; tilt</legend><div class="buttons"><button type="button" data-action="left">← Turn left</button><button type="button" data-action="right">Turn right →</button><button type="button" data-action="up">↑ Tilt up</button><button type="button" data-action="down">Tilt down ↓</button></div></fieldset>
+<fieldset><legend>Zoom</legend><div class="buttons"><button type="button" data-action="out">− Zoom out</button><button type="button" data-action="in">+ Zoom in</button></div></fieldset>
+<fieldset><legend>Views</legend><div class="buttons"><button type="button" data-action="front">Front</button><button type="button" data-action="back">Back</button><button type="button" data-action="top">High view</button><button type="button" data-action="reset">Reset</button></div></fieldset>
+<p>Front shows the eyes and bib. Back reveals the backpack. Turn right to see the lantern carried at Wick’s side. Zooming in can crop the sculpture’s edges. There is no automatic movement or time limit.</p></aside>
+</div></main>
+<script>(function(root){
+'use strict';
+const key=(x,y,z)=>[x,y,z].join(',');
+const palette={moss:'#68ad78',leaf:'#8dcd82',shade:'#40865c',cream:'#f4e7b2',ink:'#263a43',eye:'#fff1d4',boot:'#314c56',coat:'#477e93',seam:'#5e9ca8',bag:'#a57148',brass:'#c79243',gold:'#ffd36d',glass:'#ffe9a2',base:'#3c635e',stone:'#6d8782'};
+const voxels=new Map();
+function put(x,y,z,c){voxels.set(key(x,y,z),{x,y,z,c})}
+function block(x0,x1,y0,y1,z0,z1,c){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++)put(x,y,z,c)}
+// Original sculpture: Wick, a tiny frog lamplighter, on a clipped stone plinth.
+for(let x=-5;x<=6;x++)for(let z=-4;z<=4;z++)if(Math.abs(x-.5)+Math.abs(z)<8)put(x,-1,z,'base');
+block(-4,5,0,0,-3,-3,'stone');block(-4,5,0,0,3,3,'stone');
+block(-2,-1,0,1,0,2,'boot');block(1,2,0,1,0,2,'boot');
+block(-2,2,2,4,-1,1,'coat');block(-1,1,3,4,2,2,'cream');
+block(-2,2,2,2,2,2,'seam');block(-3,-3,2,4,0,1,'moss');block(3,3,2,4,0,1,'moss');
+put(-3,2,2,'leaf');put(3,3,2,'leaf');block(-1,1,3,4,-2,-2,'bag');
+block(-1,1,4,4,-3,-3,'bag');put(0,4,-4,'brass');put(0,3,-3,'brass');
+block(-2,2,5,6,-1,2,'moss');block(-3,3,6,6,0,1,'leaf');block(-2,2,5,5,3,3,'cream');
+put(-1,5,3,'ink');put(0,5,3,'ink');put(1,5,3,'ink');put(-2,6,2,'leaf');put(2,6,2,'leaf');
+for(const x of [-3,1]){block(x,x+1,7,8,0,1,'leaf');block(x,x+1,7,8,2,2,'eye');put(x+1,7,2,'ink')}
+block(4,5,1,1,1,2,'brass');block(4,5,3,3,1,2,'brass');block(4,5,2,2,1,2,'glass');
+put(4,2,3,'brass');put(5,2,3,'gold');put(4,4,1,'brass');put(4,4,2,'brass');put(3,4,2,'brass');
+const dirs=[
+ {n:[1,0,0],c:[[1,0,0],[1,1,0],[1,1,1],[1,0,1]],shade:.83},
+ {n:[-1,0,0],c:[[0,0,1],[0,1,1],[0,1,0],[0,0,0]],shade:.66},
+ {n:[0,1,0],c:[[0,1,1],[1,1,1],[1,1,0],[0,1,0]],shade:1.1},
+ {n:[0,-1,0],c:[[0,0,0],[1,0,0],[1,0,1],[0,0,1]],shade:.53},
+ {n:[0,0,1],c:[[0,0,1],[1,0,1],[1,1,1],[0,1,1]],shade:.96},
+ {n:[0,0,-1],c:[[1,0,0],[0,0,0],[0,1,0],[1,1,0]],shade:.76}
+];
+const faces=[];
+for(const v of voxels.values())for(let i=0;i<dirs.length;i++){const d=dirs[i];if(!voxels.has(key(v.x+d.n[0],v.y+d.n[1],v.z+d.n[2])))faces.push({i,c:v.c,cell:[v.x,v.y,v.z],points:d.c.map(([x,y,z])=>[v.x+x,v.y+y,v.z+z])})}
+const mod=(a,b)=>(a%b+b)%b,clamp=(n,l,h)=>Math.max(l,Math.min(h,n));
+const base={az:30,el:15,zoom:100};
+function next(s,action){switch(action){
+case 'left':return {...s,az:mod(s.az-15,360)};
+case 'right':return {...s,az:mod(s.az+15,360)};
+case 'up':return {...s,el:clamp(s.el+15,0,60)};
+case 'down':return {...s,el:clamp(s.el-15,0,60)};
+case 'in':return {...s,zoom:clamp(s.zoom+10,70,150)};
+case 'out':return {...s,zoom:clamp(s.zoom-10,70,150)};
+case 'front':return {az:0,el:0,zoom:100};
+case 'back':return {az:180,el:0,zoom:100};
+case 'top':return {az:30,el:60,zoom:80};
+case 'reset':return {...base};
+default:return s}}
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function camera(s){
+ const a=s.az*Math.PI/180,e=s.el*Math.PI/180;
+ return {right:[Math.cos(a),0,-Math.sin(a)],up:[-Math.sin(e)*Math.sin(a),Math.cos(e),-Math.sin(e)*Math.cos(a)],toward:[Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e)]}
+}
+function tint(hex,m){return '#'+[1,3,5].map(i=>Math.min(255,Math.round(parseInt(hex.slice(i,i+2),16)*m)).toString(16).padStart(2,'0')).join('')}
+function projected(s){
+ const c=camera(s), scale=26*s.zoom/100;
+ const vec=p=>[p[0]-.75,p[1]-3.65,p[2]-.5];
+ const project=p=>[250+scale*dot(vec(p),c.right),250-scale*dot(vec(p),c.up)];
+ return faces.filter(f=>dot(dirs[f.i].n,c.toward)>1e-9).map(f=>({p:f.points.map(project),depth:f.points.reduce((a,p)=>a+dot(p,c.toward),0)/4,color:tint(palette[f.c],dirs[f.i].shade),face:f})).sort((a,b)=>a.depth-b.depth)
+}
+function render(s){return projected(s).map(f=>'<polygon points="'+f.p.map(p=>p.map(n=>n.toFixed(3)).join(',')).join(' ')+'" fill="'+f.color+'" stroke="'+f.color+'" stroke-width=".45" stroke-linejoin="round"/>').join('')}
+function direction(az){return ['front','front-right','right profile','back-right','back','back-left','left profile','front-left'][Math.floor(mod(az+22.5,360)/45)]}
+function describe(s){const d=direction(s.az);const details={front:'Round eyes, cream mouth and front of blue coat.','front-right':'The lantern and golden handle are visible on the near side.','right profile':'Lantern side, with the coat and pack behind.', 'back-right':'The brown backpack and lantern.','back':'The back of the blue coat and small brown backpack.','back-left':'Backpack from the opposite side.','left profile':'The unladen hand and the backpack.','front-left':'Wick’s cheek and coat front.'};return d+' · azimuth '+s.az+'° · elevation '+s.el+'° · zoom '+s.zoom+'%. '+details[d]}
+const keyboard={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down','+':'in','=':'in','-':'out',Home:'reset'};
+function keyAction(event){return event.ctrlKey||event.metaKey||event.altKey||event.isComposing?null:keyboard[event.key]||null}
+const api={voxels,faces,dirs,base,next,camera,dot,projected,render,describe,keyAction};if(typeof module!=='undefined')module.exports=api;else root.Wick=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script><script>(function(){
+'use strict';
+let state={...Wick.base};
+const field=document.getElementById('field'),art=document.getElementById('art'),readout=document.getElementById('readout');
+const controls=Array.from(document.querySelectorAll('[data-action]'));
+function draw(){
+ art.innerHTML=Wick.render(state);
+ readout.textContent=Wick.describe(state);
+ for(const e of controls){let a=e.dataset.action;const blocked=(a==='up'&&state.el===60)||(a==='down'&&state.el===0)||(a==='in'&&state.zoom===150)||(a==='out'&&state.zoom===70);e.setAttribute('aria-disabled',String(blocked))}
+}
+function act(a){const n=Wick.next(state,a);if(n.az!==state.az||n.el!==state.el||n.zoom!==state.zoom){state=n;draw()}}
+for(const b of controls)b.addEventListener('click',()=>act(b.dataset.action));
+field.addEventListener('keydown',e=>{if(e.target!==field)return;const a=Wick.keyAction(e);if(a){e.preventDefault();act(a)}});
+draw();
+})();
+</script>
+</html>

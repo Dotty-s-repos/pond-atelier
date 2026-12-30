@@ -1,0 +1,156 @@
+{
+  "title": "The Museum of Things That Nearly Happened",
+  "subtitle": "A tiny curatorial adventure in five rooms.",
+  "intro": "At nine in the morning, the museum sign falls off the wall. It lands face-up: GRAND OPENING IN FIVE MINUTES. No one remembers arranging a grand opening. Behind you, the director, a very square receipt named Stub, clears his throat. \"Excellent,\" he says. \"We have four empty plinths and a visitor with a hat. We are essentially a museum.\"",
+  "rooms": [
+    {
+      "id": "foyer",
+      "title": "The Foyer",
+      "narration": "Stub has made a plaque reading IMPORTANT OBJECTS. It is almost the size of the foyer. A moth in a tiny hat introduces herself as Nettle, then looks at you expectantly. \"Is this place finished?\" she asks. The plaque has started to fall over.",
+      "choices": [
+        {
+          "id": "honest",
+          "label": "Turn the plaque around: NOT QUITE READY.",
+          "result": "The moth relaxes. \"Oh, good. I am not quite ready either.\" She asks if she can see you work. Stub writes NOT QUITE on a receipt and underlines it.",
+          "exhibit": "The plaque that admitted a problem",
+          "caption": "A grand opening can contain a small apology.",
+          "guest": "Nettle points at the first plaque. \"This was my favourite part. I didn't have to pretend I knew what I was doing.\""
+        },
+        {
+          "id": "magnify",
+          "label": "Make the plaque the first exhibit.",
+          "result": "You prop it on a cushion. Stub solemnly announces the world's largest object in the category of labels larger than their subject. Nettle claps once, then checks whether she is allowed to clap again.",
+          "exhibit": "The largest label for the smallest museum",
+          "caption": "Its subject could be almost anything.",
+          "guest": "Nettle suggests you give the plaque a smaller plaque. Stub begins an alarming chain of stationery purchases."
+        },
+        {
+          "id": "arrow",
+          "label": "Rotate the plaque into one enormous arrow.",
+          "result": "It points directly into the next room. Nettle follows it, delighted. Stub declares that at least one part of the museum now has a purpose. You lean it against a brick so it will not acquire a second purpose.",
+          "exhibit": "The arrow that used to be a plaque",
+          "caption": "It is useful now, but not very good at indicating what.",
+          "guest": "A late visitor follows the arrow, then turns around to thank it personally."
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "The Map Room",
+      "narration": "A folded map lies on the floor. Its title is MAP OF A PLACE WE ALMOST BUILT. The paths stop in the middle of the page. A beetle with a pencil under each arm, Sedge, says he drew it before the budget ran out. \"I'm rather fond of the roads that go nowhere.\"",
+      "choices": [
+        {
+          "id": "pencils",
+          "label": "Hang the map with pencils for visitors to finish it.",
+          "result": "Sedge looks horrified until Nettle draws a pond shaped like a shoe. He adds a bridge to the toe. Soon the museum has a whole imaginary suburb called Upper Boot.",
+          "exhibit": "A town no one has finished drawing",
+          "caption": "Please add a street. Please do not add a motorway through the pond.",
+          "guest": "Someone has connected Upper Boot to a station named Here-ish. Sedge is delighted, if slightly worried about the timetable."
+        },
+        {
+          "id": "boat",
+          "label": "Fold a photocopy into a little boat; keep the original flat.",
+          "result": "You write the names of the unfinished roads along its sides. Sedge floats the boat in the museum's washing-up bowl. \"Well,\" he says, \"the town has finally got somewhere.\" The original map stays safe.",
+          "exhibit": "The portable town",
+          "caption": "Paper ferry, route: wherever you put the bowl.",
+          "guest": "The little boat has circled the bowl three times. Nettle asks for a return ticket to the imaginary harbour."
+        },
+        {
+          "id": "frame",
+          "label": "Frame the unfinished original, blank corners included.",
+          "result": "Sedge traces a dead-ending road with one finger. \"That's where there would have been a bakery.\" You make a tiny sign: NOTHING MISSING HERE. He grins, because for once no one asks him to complete the map.",
+          "exhibit": "The map with four perfectly blank corners",
+          "caption": "An unfinished place is still a place.",
+          "guest": "A visitor studies the blank corner for ten minutes and announces that the view from there is spectacular."
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "title": "The Bell Room",
+      "narration": "You find a doorbell with no door. It is not connected to anything, but the brass is polished. A snail called Ferrule peers up at it. \"I bought that for a house I never moved into,\" he says. \"I used to practice knocking anyway.\"",
+      "choices": [
+        {
+          "id": "knock",
+          "label": "Add a wooden door next to the unconnected bell.",
+          "result": "Ferrule knocks on the new door. Stub goes behind it and says, \"Just a minute!\" They do this six times. On the seventh, Ferrule answers his own knock and invites himself in.",
+          "exhibit": "A doorbell and a door that never met",
+          "caption": "Knock if you want. Someone may invent an answer.",
+          "guest": "Ferrule is now answering imaginary callers from the other side of the exhibit. He has made a place for the hat rack."
+        },
+        {
+          "id": "quiet",
+          "label": "Give the bell a quiet plinth, with its story.",
+          "result": "Ferrule dusts the brass. The bell remains wonderfully unhelpful. Nettle leans in to read the label and whispers, \"I think this is the first doorbell I've ever been grateful not to hear.\"",
+          "exhibit": "The bell that wasn't rung",
+          "caption": "Nothing happened. It took a great deal of planning.",
+          "guest": "Two visitors have sat beside the silent bell. They seem to be having an extremely productive rest."
+        },
+        {
+          "id": "loan",
+          "label": "Lend the bell to the museum's imaginary front desk.",
+          "result": "Stub sets it on the desk with a card: IN CASE OF QUESTIONS, MAKE A DOORBELL NOISE YOURSELF. Ferrule tries ding-dong, then sneezes. Nettle awards him high marks for originality.",
+          "exhibit": "The bell that delegated its job",
+          "caption": "Please supply your own sound effects.",
+          "guest": "The front desk has developed three distinct doorbell accents. Stub refuses to classify them."
+        }
+      ]
+    },
+    {
+      "id": "cup",
+      "title": "The Cup Room",
+      "narration": "In a glass case stands a teacup, empty except for a folded note: THIS TEA WAS GOING TO BE VERY NICE. It has a hairline crack, and next to it is a packet of unopened paper stars. A tiny curator named Pip is sitting under the case. \"It was going to be my birthday tea,\" Pip says. \"Then I got a better idea and went to the pond.\"",
+      "choices": [
+        {
+          "id": "stars",
+          "label": "Fill the cup with the paper stars.",
+          "result": "Pip sorts the gold stars from the blue ones, then tips them all in. \"That's much better than tea,\" says Pip. \"You can put your face right in it and not get wet.\" The stars clatter softly against the china.",
+          "exhibit": "A cup of the night sky, not tea",
+          "caption": "Serving suggestion: look up.",
+          "guest": "A visitor asks whether the cup can hold all the sky. Pip replies, \"Only the part with stars you can pick up.\""
+        },
+        {
+          "id": "plant",
+          "label": "Place a little potted sprout inside the dry cup.",
+          "result": "Pip finds a tiny pot that fits neatly inside. You do not pour water into the cracked china. \"There,\" says Pip. \"It's a garden that used to be a party.\"",
+          "exhibit": "A birthday garden",
+          "caption": "The pot lifts out for watering. The party has been postponed indefinitely.",
+          "guest": "Someone tells Pip the sprout looks a day taller. Pip insists this is precisely how birthdays work."
+        },
+        {
+          "id": "empty",
+          "label": "Leave the cup empty and put the note next to it.",
+          "result": "Pip reads the note twice, then laughs. \"I remember thinking that! The pond was nicer, though.\" You add a second note: THE TEA IS NOT REQUIRED FOR YOUR ADMISSION.",
+          "exhibit": "Tea that didn't need to happen",
+          "caption": "The note is the exhibit. The cup is an excellent supporting actor.",
+          "guest": "A visitor asks what flavour the tea was supposed to be. Pip says, \"Unspecified, with a hint of freedom.\""
+        }
+      ]
+    }
+  ],
+  "final": {
+    "id": "exit",
+    "title": "The Exit",
+    "narration": "All four plinths have something on them. The visitor count is now seven, although Stub insists the sign counts as one. Stub turns the sign from GRAND OPENING to GRAND ENDING. \"What should the museum do tomorrow?\" he asks. The guests wait by the door.",
+    "choices": [
+      {
+        "id": "open",
+        "label": "Leave the doors open for a second unfinished exhibition.",
+        "ending": "The Museum of Next Tries",
+        "result": "You hang a blank card in the window: SOMETHING ELSE WILL NEARLY HAPPEN HERE TOMORROW. Nettle offers to bring a hat she nearly bought. Sedge draws a road to the window and Ferrule starts practising his welcome knock. Stub has already made an appointment for the museum to be surprised again."
+      },
+      {
+        "id": "borrow",
+        "label": "Let each visitor borrow the idea of one exhibit, not the object.",
+        "ending": "The Museum That Left the Building",
+        "result": "You stamp four blank receipts: IDEAS ONLY; OBJECTS STAY HERE. Outside, people sketch roads, invent doorbell sounds and plan non-birthday parties. Stub checks the inventory. All four objects are present, but the museum appears to be spreading down the street."
+      },
+      {
+        "id": "rest",
+        "label": "Close for the afternoon and hold a very small tea break.",
+        "ending": "The Museum of Enough",
+        "result": "You flip the sign to CLOSED FOR NOTHING IN PARTICULAR. Everyone sits around the washing-up bowl. Stub starts to write a schedule for the tea break but turns the paper over and draws the hat. The museum has exactly as much to do as it wants to do today."
+      }
+    ]
+  }
+}

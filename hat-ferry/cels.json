@@ -1,0 +1,67 @@
+{
+  "width": 240,
+  "height": 160,
+  "cels": [
+    {
+      "caption": "Pip has a hat.",
+      "duration": 480,
+      "rgba": "80641f7ddfac27e285ef32a07f6f07c1af6fcf50b965afcb3fcf94659c2e81c4"
+    },
+    {
+      "caption": "A passenger has other ideas.",
+      "duration": 240,
+      "rgba": "b1f25fa0b6b49f57586d58b264975d87d21c5d189aa7ef3d39ccc331be3b8883"
+    },
+    {
+      "caption": "The hat becomes a boat.",
+      "duration": 180,
+      "rgba": "9765c7520f9839dbae364c1a9adff2f224090faf9f9a512719e70344fe8c5694"
+    },
+    {
+      "caption": "The hat becomes a boat.",
+      "duration": 180,
+      "rgba": "6544fb693eb812c94c2955c2fa8d261cb5721ff84f84f23baf6bbca41e9918c3"
+    },
+    {
+      "caption": "One snail, no luggage.",
+      "duration": 180,
+      "rgba": "491a236d925aa73871287ee439cba7fafc918da300d05b57c6567c1992c500e4"
+    },
+    {
+      "caption": "One snail, no luggage.",
+      "duration": 180,
+      "rgba": "7a2173a958006804f3d661dd8e37b85a883e3ab7ebdfc91f356f080b6babbd7d"
+    },
+    {
+      "caption": "Bon voyage!",
+      "duration": 180,
+      "rgba": "16ba402d21b71902dd1a7ddd6c710651a4b5496c9460f7990cc24a362ef0cecf"
+    },
+    {
+      "caption": "Bon voyage!",
+      "duration": 180,
+      "rgba": "679b09342646dd0d064e6ecacfe99bfd4cf8c5e2a65e01a91fb3d0784c5cd636"
+    },
+    {
+      "caption": "Bon voyage!",
+      "duration": 180,
+      "rgba": "39d02240eaf7da3802a88ab8ad7a22e176164bb83828083a0f397af827684d5f"
+    },
+    {
+      "caption": "The hat is a ferry now.",
+      "duration": 180,
+      "rgba": "935453686d5d66b924d45d6c3df26ead088fc0de9690fa314a1eaa41b019c000"
+    },
+    {
+      "caption": "The hat is a ferry now.",
+      "duration": 180,
+      "rgba": "104966fb67446c8a81f022eb24cff5efafe9a26c2f050e02de1ed8aae2ce079c"
+    },
+    {
+      "caption": "The hat is a ferry now.",
+      "duration": 680,
+      "rgba": "02fc1e456672c2203263ebd835e95bbe3197126bf8ed125322d158820b115ec3"
+    }
+  ],
+  "duration": 3020
+}
