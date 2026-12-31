@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');const data=require('./catalog.json');
 const source=fs.readFileSync(__dirname+'/gallery.js','utf8');
 const start=source.indexOf('const norm=');const end=source.indexOf('function card(');
-const block=source.slice(start,end).replace('const pageSize=24;let category=\'\',limit=pageSize,matches=[];','').replace('const allCats=[\'\',...Object.keys(TYPES)];','');
+const block=source.slice(start,end).replace('const pageSize=24;let category=\'\',limit=pageSize,matches=[],pickId=null;','').replace('const allCats=[\'\',...Object.keys(TYPES)];','');
 // Pure filtering code uses the same data and exact implementation as the deployed gallery.
 let ctx={};vm.createContext(ctx);vm.runInContext(block+';this.filter=filter;',ctx);
 const run=(o={})=>ctx.filter(data,{query:'',category:'',format:'',era:'',sort:'az',...o});
